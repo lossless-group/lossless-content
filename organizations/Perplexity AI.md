@@ -1,15 +1,38 @@
 ---
 url: https://www.perplexity.ai/
-tags: [Model-Producers, Foundation-Models, AI-Powered-Research, AI-Research-Labs, Conversational-AI, Must-Have, API-Agents, API-Integrations]
+tags:
+  - Model-Producers
+  - Foundation-Models
+  - AI-Powered-Research
+  - AI-Research-Labs
+  - Conversational-AI
+  - Must-Have
+  - API-Agents
+  - API-Integrations
+  - Lossless-Toolkit
+  - Chat-Interfaces
 mcp_server: https://github.com/ppl-ai/modelcontextprotocol/tree/main
 date_created: 2025-04-25
-date_modified: 2026-06-08
-aliases: [Perplexity, perplexity.ai]
+date_modified: 2026-11-27
+aliases:
+  - Perplexity
+  - perplexity.ai
 og_title: Perplexity
 og_description: Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.
 og_image: https://ppl-ai-public.s3.amazonaws.com/static/img/pplx-default-preview.png
 og_favicon: https://www.perplexity.ai/favicon.svg
 og_last_fetch: 2026-04-29T22:29:14.785Z
+docs_url: https://www.perplexity.ai/help-center/en
+site_uuid: 33591439-dc17-4916-bbb8-446631f5f2ea
+publish: true
+title: Perplexity AI
+slug: perplexity-ai
+at_semantic_version: 0.0.1.1
+for_clients:
+  - Laerdal
+  - FullStackVC
+  - Lossless
+  - Edviro
 ---
 [[organizations/Perplexity AI|Perplexity AI]] focuses on the "search" use case for AI, to some degree performing realtime search, focusing on the quality of information sources, and embedding and citing its own sources.  
 
@@ -22,7 +45,7 @@ https://youtu.be/p8eYHO07o6E?si=ddKUdNlWSm9vO-ZS
 https://youtu.be/p8eYHO07o6E?si=4QQ-QLuQB0RWrRna
 ## Perplexity API
 
-A [[REST API]], returning [[projects/Emergent-Innovation/Standards/JSON|JSON]] objects.
+A [[REST API]], returning [[Sources/Standards-and-Specs/JSON|JSON]] objects.
 
 https://youtu.be/c35IPbZ_qbk?si=26pMg1TY4jwgVeEi
 
@@ -53,9 +76,10 @@ https://youtu.be/21XeSfqzpfI?si=ocMcPdYpR5DrXKHM
 
 ![Relevant diagram or illustration related to the topic](https://cdn.shopaccino.com/igmguru/images/perplexity-ai-use-cases-6467837750987401.jpg)
 
-**Main Content**
 
 At its core, **Perplexity AI** combines advanced large language models (LLMs)—such as Sonar (an in-house modification of Meta’s Llama 3), OpenAI’s GPT-4o, and Anthropic’s Claude 3.5 Sonnet—with sophisticated web crawling and information retrieval techniques. [^vq1tez] [^75ribt] Unlike traditional search engines that provide users with a list of links, Perplexity AI synthesizes information from a vast array of sources, including news sites, academic journals, and industry reports, to generate direct, citation-backed answers in conversational language. [^vq1tez] [^9g5vb4] [^oni00y] [^7xcq13]
+
+## Features
 
 A key feature is its **source citation**: every generated answer includes references and links to original sources, allowing users to verify information and pursue deeper research. [^vq1tez] [^9g5vb4] [^3wwnh0] For example, when asked, “Who is Selena Gomez?”, Perplexity generates a concise yet comprehensive answer, organizes information into logical sections, and cites news, profiles, and official sites, then suggests relevant follow-up questions to continue the dialogue. [^vq1tez]
 
@@ -72,9 +96,10 @@ The **benefits** are notable:
 
 **Challenges** remain. As with all generative AI, results may inherit biases from training data or live web sources, and “hallucinations” (plausible but inaccurate information) are possible. [^vq1tez] [^9g5vb4] Legal concerns regarding content usage, as well as privacy and security when handling proprietary documents, are still evolving considerations. [^vq1tez] [^9g5vb4]
 
-![Practical example or use case visualization](https://cdn.shopaccino.com/igmguru/images/perplexity-features-6466356299449270.jpg)
+## Premium Data Sources
+https://www.perplexity.ai/help-center/en/articles/12870803-premium-data-sources
 
-**Current State and Trends**
+## **Current State and Trends**
 
 Since its founding in 2022, **Perplexity AI** has rapidly gained traction with individuals, educators, and Fortune 500 companies alike. [^9g5vb4] [^7xcq13] It offers free and paid (Pro, Enterprise Pro) tiers, providing everyone—from students to enterprises—access to its advanced AI infrastructure. [^vq1tez] [^7xcq13] Users can select among LLMs (including GPT-4o, Claude 3, Sonar Large, DeepSeek R1, and more), optimizing accuracy or speed as needed. [^vq1tez] [^75ribt] Recent features, such as multimodal search, document uploads, and collaborative folders, further differentiate it from traditional search tools. [^vq1tez] [^9g5vb4] [^7xcq13]
 
@@ -82,11 +107,11 @@ Since its founding in 2022, **Perplexity AI** has rapidly gained traction with i
 
 ![Additional supporting visual content](https://cdn.shopaccino.com/igmguru/articles/what-is-perplexity-6465259389791520_l.jpg?v=532)
 
-**Future Outlook**
+## **Future Outlook**
 
 The future of **Perplexity AI** points toward even deeper personalization, integration with more business tools, real-time cross-modal intelligence (text, voice, image, and video), and improved safeguards against misinformation and data misuse. As organizations and individuals increasingly demand trustworthy, explainable AI, solutions like Perplexity are poised to redefine digital knowledge work, empowering users with faster insight and unprecedented transparency. [^vq1tez] [^9g5vb4] [^75ribt]
 
-**Conclusion**
+# **Conclusion**
 
 Perplexity AI is transforming information retrieval by leveraging advanced language models and real-time web search to deliver fast, sourced answers for diverse needs. [^vq1tez] [^9g5vb4] Its evolution promises not just smarter search—but a new era of dialogue, discovery, and digital trust.
 
