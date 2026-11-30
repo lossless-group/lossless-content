@@ -33,7 +33,7 @@ The best way to learn about [[AI Models|Models]] is [[Hugging Face]].
 
 Independent organizations creating models include:
 - [[OpenAI]], maintaining [[GPT-Series Models]] and [[O-Series Models]]. 
-- [[Anthropic]], maintaining [[Tooling/AI-Toolkit/Models/Claude|Claude]], [[Haiku]], [[Fable]]
+- [[Anthropic]], maintaining [[Tooling/AI-Toolkit/Models/Claude|Claude]], [[Tooling/AI-Toolkit/Models/Haiku]], [[Fable]]
 - [[Cognition AI]], maintaining [[Devin]].
 - [[DeepSeek]], maintaining [[DeepSeek]] and [[r1]].
 - [[Tooling/AI-Toolkit/Model Producers/Mistral|Mistral]], maintaining [[Small]]. 

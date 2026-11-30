@@ -11,7 +11,7 @@ tags:
 ---
 [[Vocabulary/Cognitive Load|Cognitive Load]]
 [[Sources/Books/Deep Work|Deep Work]]
-[[Personal Productivity AI]]
+[[concepts/Market-Categories/Personal AI]]
 [[concepts/Market-Categories/Personal AI]]
 [[concepts/The Attention Economy|The Attention Economy]]
 

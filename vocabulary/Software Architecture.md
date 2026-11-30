@@ -1,5 +1,5 @@
 ---
-date_modified: 2026-06-15
+date_modified: 2026-11-27
 site_uuid: 010f53ff-60db-4190-99ec-57b5b1cb43a0
 date_created: 2025-04-06
 publish: true
@@ -16,6 +16,8 @@ tags:
   - Context-Engineering
 ---
 ![Scalable Software Architecture future trends or technology visualization](https://testrigor.com/wp-content/uploads/2025/07/System-Design-vs-Software-Architecture-Article-Banner.jpeg) 
+
+https://youtu.be/2malNzTrMN0?si=zlziGTXTajyqmpwa
 
 https://youtube.com/shorts/nZuWCo52wTg?is=Ovr6q6qqW55B7_JP
 

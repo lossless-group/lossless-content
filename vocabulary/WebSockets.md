@@ -59,7 +59,7 @@ WebSockets apply when a product needs live, event-driven interaction—such as t
 A **WebSocket API** is a product-specific interface exposed over the WebSocket protocol for streaming or bidirectional integration. [^7hezdn] [^2d92vj] [^gz85l2]
 
 - ThingsBoard describes a “WebSocket API” that lets clients subscribe to telemetry, entity data changes, alarm events, and notifications, with updates pushed instantly. [^7hezdn]
-- LSEG describes a “Websocket API” as a server-side interface for direct WebSocket access to market-content streams using [[projects/Emergent-Innovation/Standards/JSON|JSON]] and WebSocket protocols. [^2d92vj]
+- LSEG describes a “Websocket API” as a server-side interface for direct WebSocket access to market-content streams using [[Sources/Standards-and-Specs/JSON|JSON]] and WebSocket protocols. [^2d92vj]
 - Palantir’s “WebSocket listeners” route incoming data to compute modules and are designed for bidirectional workflows, especially real-time audio and telephony. [^gz85l2]
 - In innovation contexts, this is the practical implementation layer, not a separate protocol concept. [^7hezdn] [^2d92vj] [^gz85l2]
 

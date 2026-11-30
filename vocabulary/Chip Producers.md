@@ -18,7 +18,7 @@ cf_last_run_model: Perplexity sonar-pro
 ---
 
 
-[[organizations/AMD|AMD]], [[organizations/Intel|Intel]], [[Sources/Standards-and-Specs/ARM|ARM]], [[organizations/Nvidia|Nvidia]], [[organizations/Texas Instruments|Texas Instruments]], [[organizations/Broadcom|Broadcom]], [[Micron]], [[organizations/Qualcomm|Qualcomm]], [[organizations/TSMC|TSMC]], [[organizations/Samsung|Samsung]]
+[[organizations/AMD|AMD]], [[organizations/Intel|Intel]], [[Sources/Standards-and-Specs/ARM|ARM]], [[organizations/Nvidia|Nvidia]], [[organizations/Texas Instruments|Texas Instruments]], [[vertical-toolkits/ChipTech/Broadcom|Broadcom]], [[Micron]], [[organizations/Qualcomm|Qualcomm]], [[organizations/TSMC|TSMC]], [[organizations/Samsung|Samsung]]
 
 https://youtu.be/dX9CGRZwD-w?si=pV9ArWlq2FuSDZOK
 

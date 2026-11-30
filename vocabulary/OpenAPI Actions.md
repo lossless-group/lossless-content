@@ -18,7 +18,7 @@ OpenAPI actions connect artificial intelligence [[Vocabulary/AI Models|Models]] 
 To configure and use OpenAPI actions, review the core components, setup workflow, and integration examples below. [^d9v0gt] [^va6wof]  
 Core Components 
 
-• Schema: A [[projects/Emergent-Innovation/Standards/JSON|JSON]] or [[projects/Emergent-Innovation/Standards/YAML|YAML]] document defining available endpoints, parameters, methods, and expected responses. 
+• Schema: A [[Sources/Standards-and-Specs/JSON|JSON]] or [[projects/Emergent-Innovation/Standards/YAML|YAML]] document defining available endpoints, parameters, methods, and expected responses. 
 • Authentication: Security protocols like API keys, [[concepts/Explainers for Tooling/Bearer Tokens]], or [[projects/Emergent-Innovation/Standards/OAuth|OAuth]] used to safely access private servers. 
 • Instructions: Natural language text telling the AI agent when and how to call the specific action. [^va6wof] [^e9mlrh] [^g0kpye] [^v0zwi3] [^p0nrcc] [^s7onl2]  
 

@@ -1,6 +1,6 @@
 ---
 date_created: 2024-06-22
-date_modified: 2025-08-17
+date_modified: 2026-11-27
 site_uuid: daec85a9-302b-4ad9-805d-ebb994e40d04
 publish: true
 title: UI Design
@@ -9,8 +9,14 @@ at_semantic_version: 0.0.1.0
 authors:
   - Michael Staton
 augmented_with: Perplexity AI
-aliases: [UI Designers]
-tags: [UI-Design]
+aliases:
+  - UI Designers
+  - User Interface (UI) Design
+  - User Interface Design
+tags:
+  - UI-Design
+  - Future-Proof-Skills
+  - Software-Development
 ---
 
 

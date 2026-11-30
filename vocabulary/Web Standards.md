@@ -165,7 +165,7 @@ aliases:
 >     
 > - **Maintainer**:
 >     
->     - **[[organizations/ECMA International]]** standardized [[projects/Emergent-Innovation/Standards/JSON]] in **ECMA-404**.
+>     - **[[organizations/ECMA International]]** standardized [[Sources/Standards-and-Specs/JSON]] in **ECMA-404**.
 > 
 > ---
 > 

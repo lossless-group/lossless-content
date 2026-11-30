@@ -7,7 +7,7 @@ aliases:
 ---
 
 [[Mermaid.js]]
-[[projects/Emergent-Innovation/Standards/JSON]]
+[[Sources/Standards-and-Specs/JSON]]
 [[projects/Emergent-Innovation/Standards/JSON Canvas]]
 
 > [!NOTE] [[organizations/Perplexity AI]] explains [[Data Standard|Data Standards]]
@@ -29,8 +29,8 @@ aliases:
 > 
 > ### **Important Data Standards in Technology**
 > Key examples include:
-> - **Technical Standards:** [[projects/Emergent-Innovation/Standards/JSON]], [[projects/Emergent-Innovation/Standards/Extensible Markup Language]] (data formats), [[projects/Emergent-Innovation/Standards/HTTPS]] (protocols)[4].
-> - **Semantic Standards:** [[organizations/HL7]] in healthcare for patient data sharing[4].
+> - **Technical Standards:** [[Sources/Standards-and-Specs/JSON]], [[projects/Emergent-Innovation/Standards/Extensible Markup Language]] (data formats), [[projects/Emergent-Innovation/Standards/HTTPS]] (protocols)[4].
+> - **Semantic Standards:** [[organizations/Health Level 7]] in healthcare for patient data sharing[4].
 > - **Industry-Specific Standards:** SWIFT for financial transactions, ISO 27001 for information security management[4][5].
 > 
 > These standards are vital for fostering innovation, ensuring compliance, and enabling efficient operations in the tech industry.

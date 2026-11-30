@@ -23,7 +23,7 @@ As opposed to [[Vocabulary/Chip Producers|Chip Producers]] and [[Fabs]]
 [[organizations/Apple|Apple]]
 [[organizations/Nvidia|NVIDIA]]
 [[organizations/AMD|AMD]]
-[[content-areas/AI-Factories-Datacenters/Organizations/Mythic|Mythic]]
+[[vertical-toolkits/ChipTech/Mythic|Mythic]]
 
 
 # Defining and Describing Chip Designers

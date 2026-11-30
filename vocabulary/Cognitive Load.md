@@ -30,7 +30,7 @@ aliases:
 
 [[concepts/Organizational Change Management|Change Management]]
 [[Vocabulary/Performance Monitors|Performance Monitors]]
-[[Personal Productivity AI]]
+[[concepts/Market-Categories/Personal AI]]
 [[concepts/Explainers for AI/Inbox AI|Inbox AI]]
 [[Cognitive Offloading]]
 

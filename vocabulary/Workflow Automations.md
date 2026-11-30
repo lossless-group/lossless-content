@@ -1,5 +1,5 @@
 ---
-date_modified: 2025-10-21
+date_modified: 2026-11-30
 site_uuid: 564994a2-a7ec-46ef-8778-c23b2b53c223
 date_created: 2025-04-06
 aliases: [Workflow Automation]
@@ -18,6 +18,9 @@ Workflow automation tools and software automate manual processes and repetitive 
 [[Tooling/Software Development/Lego-Kit Engineering Tools/Backend-as-a-Service/Xano]]
 [[Tooling/AI-Toolkit/Agentic AI/Agentic Workspaces/Dynamiq AI|Dynamiq AI]]
 :::
+
+[[Time Savers]]
+
 
 
 https://youtu.be/7Y8Ppin12r4?si=oQ48evQjKJlw18X2
