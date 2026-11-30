@@ -23,7 +23,7 @@ at_semantic_version: 0.0.0.1
 YANG (Yet Another Next Generation) is a hierarchical data modeling language used to model configuration data, operational state data, Remote Procedure Calls (RPCs), and notifications for network devices. Maintained by the IETF and defined primarily in RFC 7950 (YANG 1.1), it acts as a structured blueprint or schema that dictates how data must be formatted without containing the data values themselves. [^5ybd01] [^3mjvld] [^pw29bx] [^67rbdv]  
 Key Characteristics 
 
-• Protocol Independent: YANG defines the structure, but the data can be serialized into multiple formats like [[projects/Emergent-Innovation/Standards/Extensible Markup Language|XML]], [[projects/Emergent-Innovation/Standards/JSON|JSON]], or [[CBOR]]. 
+• Protocol Independent: YANG defines the structure, but the data can be serialized into multiple formats like [[projects/Emergent-Innovation/Standards/Extensible Markup Language|XML]], [[Sources/Standards-and-Specs/JSON|JSON]], or [[CBOR]]. 
 • Separation of Data: It explicitly distinguishes between configuration data (read-write settings) and state data (read-only system metrics like packet counters). 
 • Network Automation Core: It serves as the data schema layer for network management protocols like NETCONF, RESTCONF, and gNMI. [^5ybd01] [^3mjvld] [^1lv6wq] [^1wfzha] [^1pho9m]  
 

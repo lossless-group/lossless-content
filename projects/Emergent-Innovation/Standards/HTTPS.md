@@ -1,11 +1,13 @@
 ---
-url: "https://en.wikipedia.org/wiki/HTTPS"
-expanded-acronym: "Hypertext Transfer Protocol Secure"
+url: https://en.wikipedia.org/wiki/HTTPS
+expanded_acronym: Hypertext Transfer Protocol Secure
 date_created: 2025-09-05
-date_modified: 2026-10-13
-cf_last_run: "2026-10-13T20:06:37.008Z"
-cf_last_run_model: "Perplexity sonar-pro"
-tags: [Open-Specifications, API-Standards]
+date_modified: 2026-11-30
+cf_last_run: 2026-10-13T20:06:37.008Z
+cf_last_run_model: Perplexity sonar-pro
+tags:
+  - Open-Specifications
+  - API-Standards
 site_uuid: 9721f1e9-2e37-4ba0-8a04-56448a5e85ed
 publish: true
 title: HTTPS

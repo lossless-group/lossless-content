@@ -6,10 +6,10 @@ date_created: 2025-02-23
 date_modified: 2026-10-05
 ---
 
-##### An [[Data Standard]] for applying [[projects/Emergent-Innovation/Standards/JSON]] syntax in [[Canvas]] [[User Interface|UI]], created by [[Tooling/Productivity/Advanced Documents/Obsidian]]
+##### An [[Data Standard]] for applying [[Sources/Standards-and-Specs/JSON]] syntax in [[Canvas]] [[User Interface|UI]], created by [[Tooling/Productivity/Advanced Documents/Obsidian]]
 ![[Screenshot 2025-02-23 at 4.13.31 AM_JSON-Canvas--Hero.png]]
 
-##### [[projects/Emergent-Innovation/Standards/JSON Canvas]] uses [[projects/Emergent-Innovation/Standards/JSON]] syntax. 
+##### [[projects/Emergent-Innovation/Standards/JSON Canvas]] uses [[Sources/Standards-and-Specs/JSON]] syntax. 
 ```json
 {
 	"nodes":[
