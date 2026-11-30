@@ -1,6 +1,6 @@
 ---
 date_created: 2024-08-02
-date_modified: 2025-06-05
+date_modified: 2026-11-27
 site_uuid: 4dd251ea-2d66-42ca-ab35-1f5641f14396
 title: Back to the Future
 lede: "Old-school, textbook approaches are the secret to mastering the future of AI — sometimes, progress means going back to proven basics."
@@ -18,6 +18,11 @@ authors:
   - Michael Staton
 ---
 ![](https://i.imgur.com/Kdb5uZ3.png)
+
+[[System Design]]
+[[Systems Thinking]]
+[[concepts/Documentation First Development|Spec-Driven Development]]
+
 
 We are entering an era where knowledge work will reorganize from the "workshop" model to an "assembly line" model. 
 

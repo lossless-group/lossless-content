@@ -30,7 +30,7 @@ Everyday citizens can now be rest assured that the wild-west of the Internet has
 
 
 
-The Online Certificate Status Protocol (OCSP) [[projects/Emergent-Innovation/Standards/OCSP]] standard was published February 2013. This protocol is managed by a non-profit Trust called "[The Internet Society](https://www.internetsociety.org/)", and among the several umbrella efforts of theirs includes [Extending Encryption](https://www.internetsociety.org/action-plan/encryption/) and [Securing Global Routing](https://www.internetsociety.org/action-plan/securing-global-routing/)
+The Online Certificate Status Protocol (OCSP) [[projects/Emergent-Innovation/Standards/Online Certificate Status Protocol]] standard was published February 2013. This protocol is managed by a non-profit Trust called "[The Internet Society](https://www.internetsociety.org/)", and among the several umbrella efforts of theirs includes [Extending Encryption](https://www.internetsociety.org/action-plan/encryption/) and [Securing Global Routing](https://www.internetsociety.org/action-plan/securing-global-routing/)
 The protocols that govern routing are managed by [The Global Cyber Alliance](https://globalcyberalliance.org/).  The [Internet Engineering Task Force](https://www.ietf.org/).
 
 As of August 2018, all browsers were "notified" that any cipher without perfect forward secrecy would no longer need to be supported, nor would they be supported.  The TLS Specification for 1.3 was released on August 2018

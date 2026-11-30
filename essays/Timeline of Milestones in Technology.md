@@ -74,7 +74,7 @@ https://youtu.be/OFS90-FX6pg?si=59krfZlRM21AkqLB
 
 2010, Dec. 2nd specification on Color published by the [[organizations/ISO]] ISO 15076-1:2010
 
-2013, Feb. Online Certificate Status Protocol [[projects/Emergent-Innovation/Standards/OCSP]] standard was published. 
+2013, Feb. Online Certificate Status Protocol [[projects/Emergent-Innovation/Standards/Online Certificate Status Protocol]] standard was published. 
 
 2016, AlphaGo by [[organizations/DeepMind]] wins 
 
