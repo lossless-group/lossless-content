@@ -18,6 +18,11 @@ publisher_city: New York
 year_first_published: 1996
 annotation: Applies game theory to show how companies can compete and cooperate at the same time to grow the whole market.
 our_take: ''
+isbn_13: "9780006387244"
+isbn_10: "0006387241"
+open_library_url: "https://openlibrary.org/works/OL13538117W"
+goodreads_url: "https://www.goodreads.com/book/show/3108483"
+cover_image: "https://covers.openlibrary.org/b/id/240947-L.jpg"
 ---
 
 ***

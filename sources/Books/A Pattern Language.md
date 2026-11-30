@@ -24,6 +24,11 @@ publisher_city: New York
 year_first_published: 1977
 annotation: Catalogs 253 reusable design patterns for living spaces, the idea that later shaped software design patterns and design systems.
 our_take: ''
+isbn_13: "9780195019193"
+isbn_10: "0195019199"
+open_library_url: "https://openlibrary.org/works/OL3923600W"
+goodreads_url: "https://www.goodreads.com/book/show/79766"
+cover_image: "https://covers.openlibrary.org/b/id/15225289-L.jpg"
 ---
 
 # A Pattern Language

@@ -13,6 +13,14 @@ slug: without-their-permission
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-06T20:55:45.509Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9781455520022"
+isbn_10: "1455520020"
+subtitle: "how the 21st century will be made, not managed"
+book_authors:
+  - "Alexis Ohanian"
+year_first_published: 2013
+open_library_url: "https://openlibrary.org/works/OL19662746W"
+cover_image: "https://covers.openlibrary.org/b/id/9507072-L.jpg"
 ---
 
 [[Sources/People/Alexis Ohanion|Alexis Ohanion]]

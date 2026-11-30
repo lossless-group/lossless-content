@@ -1,20 +1,24 @@
 ---
-url: "https://www.playbigger.com/emt"
+url: https://www.playbigger.com/emt
 date_created: 2026-06-15
-date_modified: 2026-10-29
-youtube_channel_url: "https://www.youtube.com/@playbiggervideos"
-google_books_url: "https://www.google.com/books/edition/The_Existing_Market_Trap/CDxY0QEACAAJ?hl=en&sa=X&ved=2ahUKEwj45Ymu_ImVAxVKlWoFHTs5LXkQiqUDegQIDhAC"
-amazon_url: "https://a.co/d/00pXXrfj"
-cf_last_run: "2026-06-15T19:35:58.659Z"
-cf_last_run_model: "Perplexity sonar-pro"
-tags: [Lossless-Thinking, Investment-Categories, Reading]
+date_modified: 2026-11-27
+youtube_channel_url: https://www.youtube.com/@playbiggervideos
+google_books_url: https://www.google.com/books/edition/The_Existing_Market_Trap/CDxY0QEACAAJ?hl=en&sa=X&ved=2ahUKEwj45Ymu_ImVAxVKlWoFHTs5LXkQiqUDegQIDhAC
+amazon_url: https://a.co/d/00pXXrfj
+cf_last_run: 2026-06-15T19:35:58.659Z
+cf_last_run_model: Perplexity sonar-pro
+tags:
+  - Lossless-Thinking
+  - Investment-Categories
+  - Reading
+  - Founder-Advice
 for_clients:
   - Laerdal
   - Tonguc
   - Param
 site_uuid: 1aa4b85e-5f0d-4bd6-bb34-b58e8b5f1f3b
 publish: true
-title: "The Existing Market Trap"
+title: The Existing Market Trap
 slug: the-existing-market-trap
 at_semantic_version: 0.0.1.1
 format: book
@@ -25,7 +29,7 @@ book_authors:
 publisher: Play Bigger Press
 year_first_published: 2025
 annotation: Names thirteen ways companies building new categories get pulled back into competing in old ones.
-our_take: ''
+our_take: ""
 ---
 
 # The Existing Market Trap

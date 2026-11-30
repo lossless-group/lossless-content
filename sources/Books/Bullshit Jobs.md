@@ -14,6 +14,11 @@ publisher_city: New York
 year_first_published: 2018
 annotation: Argues that a large share of modern work is pointless even to those doing it, and examines why.
 our_take: ''
+isbn_13: "9781501143342"
+isbn_10: "1501143344"
+open_library_url: "https://openlibrary.org/works/OL20153626W"
+goodreads_url: "https://www.goodreads.com/book/show/38745698"
+cover_image: "https://covers.openlibrary.org/b/id/10720625-L.jpg"
 ---
 The meme of [[Bullshit Jobs]] burst onto the Internet in 2013.  A term coined by anthropologist and political activist [[David Graeber]], described what a surprisingly large number of knowledge workers were feeling -- that they themselves and many people they knew secretly believe their role and their job do not need to exist at all. They in no way contributes to either organizational value creation or have any positive impact to society.
 

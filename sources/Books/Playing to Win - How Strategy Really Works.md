@@ -27,6 +27,10 @@ publisher_city: Boston
 year_first_published: 2013
 annotation: Defines strategy as five linked choices, starting with where to play and how to win, drawn from Procter & Gamble.
 our_take: ''
+isbn_13: "9781422187395"
+isbn_10: "142218739X"
+open_library_url: "https://openlibrary.org/works/OL19963678W"
+cover_image: "https://covers.openlibrary.org/b/id/15265038-L.jpg"
 ---
 
 [[Sources/Media/Harvard Business Review|HBR]]

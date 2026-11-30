@@ -2,9 +2,12 @@
 cf_last_run: 2026-05-25T20:59:01.038Z
 cf_last_run_model: Perplexity sonar-pro
 date_created: 2025-05-14
-date_modified: 2026-05-25
+date_modified: 2026-11-27
+aliases:
+  - Andy Grove
+  - Andy Grove (Intel)
 ---
-[[Sources/Books/Only the Paranoid Survive (Andy Grove)]]
+[[Sources/Books/Only the Paranoid Survive|Only the Paranoid Survive]]
 
 # Andy Grove (Intel)
 
@@ -74,7 +77,7 @@ Key public artifacts and ideas from Andy Grove, in rough chronological order:
 
 # Adjacent Sources
 
-- [[Sources/Books/Only the Paranoid Survive (Andy Grove)]] (if cataloged separately as a book)
+- [[Sources/Books/Only the Paranoid Survive]] (if cataloged separately as a book)
 - [[Andrew Grove – High Output Management]]
 - [[Intel Corporation (company history)]]
 - [[concepts/Objectives and Key Results (OKRs)]]

@@ -15,6 +15,11 @@ publisher_city: New York
 year_first_published: 2012
 annotation: Describes systems that get stronger from shocks and volatility, and how to build them.
 our_take: ''
+isbn_13: "9780812979688"
+isbn_10: "0812979680"
+open_library_url: "https://openlibrary.org/works/OL16726829W"
+goodreads_url: "https://www.goodreads.com/book/show/13530973"
+cover_image: "https://covers.openlibrary.org/b/id/12954259-L.jpg"
 ---
 
 # Antifragile

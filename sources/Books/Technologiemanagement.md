@@ -23,6 +23,12 @@ edition_year: 2011
 language: de
 annotation: A German handbook on managing technology in manufacturing companies, built on the St. Gallen Management Model.
 our_take: ''
+isbn_13: "9783540234425"
+isbn_10: "354023442X"
+book_authors:
+  - "Thomas Friedli"
+open_library_url: "https://openlibrary.org/works/OL9185860W"
+cover_image: "https://covers.openlibrary.org/b/id/2219547-L.jpg"
 ---
 
 ## Chapter 1: The Framework for Production and Management

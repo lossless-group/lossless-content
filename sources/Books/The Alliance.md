@@ -13,4 +13,8 @@ publisher_city: Boston
 year_first_published: 2014
 annotation: Reframes employment as a mutually beneficial "tour of duty" between company and employee.
 our_take: ''
+isbn_13: "9781625275776"
+isbn_10: "1625275773"
+open_library_url: "https://openlibrary.org/works/OL17066714W"
+cover_image: "https://covers.openlibrary.org/b/id/7308976-L.jpg"
 ---

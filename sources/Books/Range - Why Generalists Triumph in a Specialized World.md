@@ -15,6 +15,11 @@ publisher_city: New York
 year_first_published: 2019
 annotation: Argues that broad experience and late specialization often beat early, narrow expertise in complex fields.
 our_take: ''
+isbn_13: "9781509843527"
+isbn_10: "1509843523"
+open_library_url: "https://openlibrary.org/works/OL20803380W"
+goodreads_url: "https://www.goodreads.com/book/show/41795733"
+cover_image: "https://covers.openlibrary.org/b/id/14371600-L.jpg"
 ---
 https://youtu.be/ZtbriAhl2UU?is=M5FqFHh0qhytD6f7
 

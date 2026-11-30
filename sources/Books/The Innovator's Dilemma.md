@@ -14,6 +14,11 @@ publisher_city: Boston
 year_first_published: 1997
 annotation: 'Introduces disruptive innovation: well-run incumbents lose because serving their best customers blinds them to cheaper, simpler entrants.'
 our_take: ''
+isbn_13: "9781565114159"
+isbn_10: "1565114159"
+open_library_url: "https://openlibrary.org/works/OL1999873W"
+goodreads_url: "https://www.goodreads.com/book/show/1709567"
+cover_image: "https://covers.openlibrary.org/b/id/802912-L.jpg"
 ---
 
 [[Vocabulary/Disruptive Innovation|Disruptive Innovation]]

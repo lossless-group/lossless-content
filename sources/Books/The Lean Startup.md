@@ -17,6 +17,11 @@ publisher_city: New York
 year_first_published: 2011
 annotation: 'Build, measure, learn: using minimum viable products and validated learning to reduce startup risk.'
 our_take: ''
+isbn_13: "9780670921607"
+isbn_10: "0670921602"
+open_library_url: "https://openlibrary.org/works/OL16086010W"
+goodreads_url: "https://www.goodreads.com/book/show/10127019"
+cover_image: "https://covers.openlibrary.org/b/id/15277299-L.jpg"
 ---
 [[concepts/Minimum Viable Product|Minimum Viable Product]]
 

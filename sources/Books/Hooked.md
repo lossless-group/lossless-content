@@ -19,6 +19,10 @@ publisher_city: New York
 year_first_published: 2014
 annotation: Lays out the trigger, action, reward and investment loop behind products people use without thinking.
 our_take: ''
+isbn_13: "9781591847786"
+isbn_10: "1591847788"
+open_library_url: "https://openlibrary.org/works/OL19992071W"
+cover_image: "https://covers.openlibrary.org/b/id/15208776-L.jpg"
 ---
 
 Popularizes [[concepts/Persuasive Technology|Persuasive Technology]]

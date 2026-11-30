@@ -20,6 +20,10 @@ publisher_city: Shelter Island, NY
 year_first_published: 2022
 annotation: Simplifies software by separating code from data and treating data as immutable, generic structures.
 our_take: ''
+isbn_13: "9781617298578"
+isbn_10: "1617298573"
+open_library_url: "https://openlibrary.org/works/OL26086095W"
+cover_image: "https://covers.openlibrary.org/b/id/13730124-L.jpg"
 ---
 
 [[organizations/Manning Press|Manning Press]]

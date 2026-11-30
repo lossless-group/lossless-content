@@ -29,6 +29,10 @@ publisher_city: West Hollywood, CA
 year_first_published: 2011
 annotation: The outbound sales model from Salesforce, built on specialized sales roles.
 our_take: ''
+isbn_13: "9780984380213"
+isbn_10: "0984380213"
+open_library_url: "https://openlibrary.org/works/OL17363382W"
+cover_image: "https://covers.openlibrary.org/b/id/7441152-L.jpg"
 ---
 
 Part of [[concepts/Demand Generation|Demand Generation]], introduces the necessity of [[client-content/Laerdal/Sources/Laerdal Entities/Sales Support|Sales Support]].  [[Vocabulary/Sales Development Representatives|Sales Development Representatives]]. 

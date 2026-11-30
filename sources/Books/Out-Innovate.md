@@ -14,6 +14,15 @@ at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-06T19:47:11.029Z
 cf_last_run_model: Perplexity sonar-pro
 google_books_url: https://books.google.com/books?id=9j3SDwAAQBAJ
+isbn_13: "9781633697584"
+isbn_10: "1633697584"
+subtitle: "How Global Entrepreneurs--from Delhi to Detroit--Are Rewriting the Rules of Silicon Valley"
+book_authors:
+  - "Alexandre \"Alex\" Lazarow"
+publisher: "Harvard Business Review Press"
+year_first_published: 2020
+open_library_url: "https://openlibrary.org/works/OL20870402W"
+cover_image: "https://covers.openlibrary.org/b/id/10189892-L.jpg"
 ---
 
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Cathay Innovation|Cathay Innovation]]

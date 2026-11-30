@@ -17,6 +17,10 @@ publisher_city: New York
 year_first_published: 2018
 annotation: Explains when and how to prioritize speed over efficiency to win winner-take-most markets.
 our_take: ''
+isbn_13: "9781524761417"
+isbn_10: "1524761419"
+open_library_url: "https://openlibrary.org/works/OL18027210W"
+cover_image: "https://covers.openlibrary.org/b/id/8294642-L.jpg"
 ---
 
 ***

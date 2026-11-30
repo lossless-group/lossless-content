@@ -12,6 +12,10 @@ publisher_city: Dallas
 year_first_published: 2019
 annotation: 'The counterpart to Hooked: practical methods for managing distraction and protecting focus.'
 our_take: ''
+isbn_13: "9781948836531"
+isbn_10: "194883653X"
+open_library_url: "https://openlibrary.org/works/OL20464319W"
+cover_image: "https://covers.openlibrary.org/b/id/9129784-L.jpg"
 ---
 Similar to [[Deep Work]]
 

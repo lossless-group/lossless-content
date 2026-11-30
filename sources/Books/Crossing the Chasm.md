@@ -19,6 +19,11 @@ year_first_published: 1991
 annotation: Identifies the gap between early adopters and the mainstream market and how technology companies get across it.
 our_take: ""
 author: "[[Sources/People/Geoffrey Moore]]"
+isbn_13: "9781841120638"
+isbn_10: "1841120634"
+open_library_url: "https://openlibrary.org/works/OL30695W"
+goodreads_url: "https://www.goodreads.com/book/show/61331"
+cover_image: "https://covers.openlibrary.org/b/id/884793-L.jpg"
 ---
 Crossing the Chasm: Marketing and Selling High-Tech Products to Mainstream Customers.
 

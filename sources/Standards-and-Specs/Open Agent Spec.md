@@ -1,7 +1,7 @@
 ---
 url: https://www.openagentspec.dev/
 date_created: 2026-11-22
-date_modified: 2026-11-22
+date_modified: 2026-11-27
 og_title: Declarative standard for AI agents
 og_description: Define AI agents in YAML. Validate, generate, and run in the browser.
 og_image: "[]"
@@ -20,4 +20,7 @@ at_semantic_version: 0.0.0.1
 github_repo_url: https://github.com/prime-vector/open-agent-spec
 ---
 [Prime Vector](https://primevector.com.au/)
+[[concepts/Open Specifications|Open Specifications]]
+[[concepts/Emergent Innovation|Emergent Innovation]]
+
 

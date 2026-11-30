@@ -15,6 +15,11 @@ publisher_city: New York
 year_first_published: 2009
 annotation: Argues that as digital costs approach zero, giving things away becomes a viable business model rather than a gimmick.
 our_take: ''
+isbn_13: "9781401322908"
+isbn_10: "1401322905"
+open_library_url: "https://openlibrary.org/works/OL13558553W"
+goodreads_url: "https://www.goodreads.com/book/show/6150530"
+cover_image: "https://covers.openlibrary.org/b/id/6150904-L.jpg"
 ---
 [[Vocabulary/Freemium|Freemium]]
 # Free - The Future of a Radical Price

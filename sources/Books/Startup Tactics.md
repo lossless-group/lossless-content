@@ -11,6 +11,9 @@ publisher_city: Hoboken, NJ
 year_first_published: 2024
 annotation: The companion toolkit to Disciplined Entrepreneurship, covering execution once the strategy is set.
 our_take: ''
+isbn_13: "9781394223350"
+isbn_10: "1394223358"
+open_library_url: "https://openlibrary.org/works/OL37568517W"
 ---
 
 A companion "toolkit" to the book [[Disciplined Entrepreneurship]] by [[Bill Aulet]].

@@ -12,5 +12,9 @@ publisher_city: New York
 year_first_published: 2010
 annotation: Short, contrarian essays from the founders of 37signals on building a business with less planning, funding and process.
 our_take: ''
+isbn_13: "9780307463746"
+isbn_10: "0307463745"
+open_library_url: "https://openlibrary.org/works/OL15168112W"
+cover_image: "https://covers.openlibrary.org/b/id/15213355-L.jpg"
 ---
 "What you really need to do is stop talking and start working. This book shows you the way. You'll learn how to be more productive, how to get exposure without breaking the bank, and tons more counterintuitive ideas that will inspire and provoke you."

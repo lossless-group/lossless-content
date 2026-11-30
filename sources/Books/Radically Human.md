@@ -11,6 +11,15 @@ slug: radically-human
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-14T02:40:30.378Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9781647821081"
+book_authors:
+  - "Paul Daugherty"
+  - "H. James Wilson"
+year_first_published: 2022
+open_library_url: "https://openlibrary.org/works/OL25329499W"
+isbn_10: "1647821088"
+subtitle: "How New Technology Is Transforming Business and Shaping Our Future"
+publisher: "Harvard Business Review Press"
 ---
 
 [^3dhnci]: 2025, Apr 29. "[Radically Human | Accenture](https://www.accenture.com/en/insights/technology/radically-human-book)". 5X.. [Accenture](https://www.accenture.com).

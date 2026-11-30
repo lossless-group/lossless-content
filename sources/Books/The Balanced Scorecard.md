@@ -22,6 +22,11 @@ publisher_city: Boston
 year_first_published: 1996
 annotation: Measures performance across financial, customer, process and learning dimensions to link strategy to action.
 our_take: ''
+isbn_13: "9780875846514"
+isbn_10: "0875846513"
+open_library_url: "https://openlibrary.org/works/OL2692071W"
+goodreads_url: "https://www.goodreads.com/book/show/109623"
+cover_image: "https://covers.openlibrary.org/b/id/6280833-L.jpg"
 ---
 
 # The Balanced Scorecard

@@ -20,6 +20,11 @@ publisher_city: Boston
 year_first_published: 2001
 annotation: Treats attention, not information, as the scarce resource that businesses must measure and manage.
 our_take: ''
+isbn_13: "9781578514410"
+isbn_10: "157851441X"
+open_library_url: "https://openlibrary.org/works/OL18151293W"
+goodreads_url: "https://www.goodreads.com/book/show/2177345"
+cover_image: "https://covers.openlibrary.org/b/id/834763-L.jpg"
 ---
 
 [[Thomas H. Davenport]]

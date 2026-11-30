@@ -14,6 +14,9 @@ tags:
   - Founder-Advice
 cf_last_run: 2026-11-07T07:52:17.220Z
 cf_last_run_model: Perplexity sonar-pro
+publisher: "Harper business;"
+year_first_published: 2006
+open_library_url: "https://openlibrary.org/works/OL20831927W"
 ---
 
 # The Effective Executive

@@ -18,6 +18,11 @@ publisher_city: New York
 year_first_published: 2008
 annotation: Shows through experiments that people deviate from rational choice in consistent, predictable ways.
 our_take: ''
+isbn_13: "9780061958724"
+isbn_10: "0061958727"
+open_library_url: "https://openlibrary.org/works/OL9302660W"
+goodreads_url: "https://www.goodreads.com/book/show/1713424"
+cover_image: "https://covers.openlibrary.org/b/id/2314080-L.jpg"
 ---
 
 

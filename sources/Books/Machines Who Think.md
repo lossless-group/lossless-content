@@ -18,6 +18,11 @@ edition: 2nd
 edition_year: 2004
 annotation: A history of artificial intelligence, its founders and the long human ambition behind it.
 our_take: ''
+isbn_13: "9780716710721"
+isbn_10: "0716710722"
+open_library_url: "https://openlibrary.org/works/OL2980144W"
+goodreads_url: "https://www.goodreads.com/book/show/3531067"
+cover_image: "https://covers.openlibrary.org/b/id/6627673-L.jpg"
 ---
 
 Machines Who Think: A Personal Inquiry into the History and Prospects of Artificial Intelligence

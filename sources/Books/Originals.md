@@ -14,6 +14,11 @@ publisher_city: New York
 year_first_published: 2016
 annotation: Studies how original thinkers generate, champion and time ideas that go against the grain.
 our_take: ''
+isbn_13: "9780525429562"
+isbn_10: "0525429565"
+open_library_url: "https://openlibrary.org/works/OL17915494W"
+goodreads_url: "https://www.goodreads.com/book/show/25947237"
+cover_image: "https://covers.openlibrary.org/b/id/8237054-L.jpg"
 ---
 >[!RELATED] Related Content:
 >[[Vocabulary/Divas|Divas]], [[essays/Embrace Pirates or See Mutiny|Embrace Pirates or See Mutiny]], [[concepts/Contrarian Talent|Contrarian Talent]]

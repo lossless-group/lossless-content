@@ -19,6 +19,10 @@ publisher_city: Hoboken, NJ
 year_first_published: 2007
 annotation: Argues that in a connected world, how a company behaves is its main source of advantage.
 our_take: ''
+isbn_13: "9781283273046"
+isbn_10: "1283273047"
+open_library_url: "https://openlibrary.org/works/OL19975644W"
+cover_image: "https://covers.openlibrary.org/b/id/12683944-L.jpg"
 ---
 
 # How - Why How We Do Anything Means Everything

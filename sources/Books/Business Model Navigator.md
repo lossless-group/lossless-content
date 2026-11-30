@@ -17,6 +17,10 @@ publisher_city: Harlow, UK
 year_first_published: 2014
 annotation: Shows that most business model innovation recombines 55 recurring patterns, and how to apply them.
 our_take: ''
+isbn_13: "9781292065816"
+isbn_10: "1292065818"
+open_library_url: "https://openlibrary.org/works/OL20000913W"
+cover_image: "https://covers.openlibrary.org/b/id/12416768-L.jpg"
 ---
 
 # Business Model Navigator

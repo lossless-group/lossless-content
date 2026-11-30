@@ -16,6 +16,10 @@ publisher_city: Hoboken, NJ
 year_first_published: 2013
 annotation: MIT's step-by-step framework for turning an idea into a company, from market segmentation to scaling.
 our_take: ''
+isbn_13: "9781118720882"
+isbn_10: "1118720881"
+open_library_url: "https://openlibrary.org/works/OL21508040W"
+cover_image: "https://covers.openlibrary.org/b/id/14861363-L.jpg"
 ---
 
 # Disciplined Entrepreneurship: 24 Steps to a Successful Startup

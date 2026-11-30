@@ -19,6 +19,10 @@ publisher_city: New York
 year_first_published: 2019
 annotation: Lessons from Bill Campbell, who coached leaders at Google, Apple and elsewhere on putting people and teams first.
 our_take: ''
+isbn_13: "9781473675988"
+isbn_10: "1473675987"
+open_library_url: "https://openlibrary.org/works/OL20152976W"
+cover_image: "https://covers.openlibrary.org/b/id/13874493-L.jpg"
 ---
 
 # Trillion Dollar Coach

@@ -19,4 +19,8 @@ publisher_city: Reading, MA
 year_first_published: 1975
 annotation: Explains why adding people to a late software project makes it later, and other lasting truths about building software in teams.
 our_take: ''
+isbn_13: "9780132100694"
+open_library_url: "https://openlibrary.org/works/OL3510570W"
+goodreads_url: "https://www.goodreads.com/book/show/1904149"
+cover_image: "https://covers.openlibrary.org/b/id/6915361-L.jpg"
 ---

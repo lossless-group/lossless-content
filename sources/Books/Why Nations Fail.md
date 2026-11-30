@@ -9,6 +9,16 @@ tags:
   - Influential-Business-Books
 cf_last_run: 2026-11-06T19:51:57.895Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9780307719218"
+isbn_10: "0307719219"
+subtitle: "The Origins of Power, Prosperity, and Poverty"
+book_authors:
+  - "Daron Acemoglu"
+  - "James A. Robinson"
+publisher: "Crown Business"
+year_first_published: 2012
+open_library_url: "https://openlibrary.org/works/OL16568759W"
+cover_image: "https://covers.openlibrary.org/b/id/7150615-L.jpg"
 ---
 
 [[organizations/The Water Foundation|The Water Foundation]]

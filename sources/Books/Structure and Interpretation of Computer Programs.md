@@ -24,6 +24,9 @@ publisher_city: Cambridge, MA
 year_first_published: 1985
 annotation: Teaches programming as the building of abstractions, using Scheme to show how complex systems are composed from simple parts.
 our_take: ''
+isbn_13: "9780262510462"
+isbn_10: "0262510464"
+open_library_url: "https://openlibrary.org/works/OL39109952W"
 ---
 
 https://web.mit.edu/6.001/6.037/sicp.pdf

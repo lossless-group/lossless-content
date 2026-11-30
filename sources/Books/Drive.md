@@ -17,6 +17,15 @@ slug: drive
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-07T06:58:09.774Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9781594488849"
+isbn_10: "1594488843"
+subtitle: "the surprising truth about what motivates us"
+book_authors:
+  - "Daniel H. Pink"
+publisher: "Riverhead Books"
+year_first_published: 2009
+open_library_url: "https://openlibrary.org/works/OL15016965W"
+cover_image: "https://covers.openlibrary.org/b/id/14649541-L.jpg"
 ---
 
 # Drive

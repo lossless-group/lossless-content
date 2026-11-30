@@ -15,6 +15,11 @@ publisher_city: Cheltenham, UK
 year_first_published: 2008
 annotation: Research showing expert entrepreneurs start from the means they have rather than from a fixed goal.
 our_take: ''
+isbn_13: "9781843766803"
+isbn_10: "1843766809"
+open_library_url: "https://openlibrary.org/works/OL9791861W"
+goodreads_url: "https://www.goodreads.com/book/show/3008520"
+cover_image: "https://covers.openlibrary.org/b/id/2992296-L.jpg"
 ---
 
 [[Saras Sarasvathy]]

@@ -21,6 +21,9 @@ publisher_city: New York
 year_first_published: 2018
 annotation: A venture investor argues that AI and rented platforms let small, focused companies beat large incumbents.
 our_take: ''
+isbn_13: "9781610398121"
+isbn_10: "1610398122"
+open_library_url: "https://openlibrary.org/works/OL19743079W"
 ---
 
 # Unscaled

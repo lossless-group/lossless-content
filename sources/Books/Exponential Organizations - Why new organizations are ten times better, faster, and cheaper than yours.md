@@ -31,6 +31,10 @@ publisher_city: New York
 year_first_published: 2014
 annotation: Describes organizations that use technology and outside resources to grow far faster than their headcount.
 our_take: ''
+isbn_13: "9781511308694"
+isbn_10: "1511308699"
+open_library_url: "https://openlibrary.org/works/OL25037631W"
+cover_image: "https://covers.openlibrary.org/b/id/11948248-L.jpg"
 ---
 [[Vocabulary/Exponential Organizations|Exponential Organizations]]
 [[concepts/Exponential Technologies|Exponential Technologies]]

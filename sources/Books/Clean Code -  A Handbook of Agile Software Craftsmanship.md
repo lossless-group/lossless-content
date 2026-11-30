@@ -22,6 +22,16 @@ cf_last_run_model: Perplexity sonar-pro
 aliases:
   - "Clean Code: A Handbook Of Agile Software Craftsmanship"
   - Clean Code
+isbn_13: "9780132350884"
+isbn_10: "0132350882"
+subtitle: "A Handbook of Agile Software Craftsmanship"
+book_authors:
+  - "Robert C. Martin"
+publisher: "Prentice Hall"
+year_first_published: 2008
+open_library_url: "https://openlibrary.org/works/OL17618370W"
+goodreads_url: "https://www.goodreads.com/book/show/3735293"
+cover_image: "https://covers.openlibrary.org/b/id/15126503-L.jpg"
 ---
 
 # Clean Code - A Handbook of Agile Software Craftsmanship

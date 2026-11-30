@@ -17,6 +17,10 @@ publisher_city: New York
 year_first_published: 2014
 annotation: Argues that the most valuable companies create something new and build monopolies rather than compete.
 our_take: ''
+isbn_13: "9780553418286"
+open_library_url: "https://openlibrary.org/works/OL17078706W"
+goodreads_url: "https://www.goodreads.com/book/show/18050143"
+cover_image: "https://covers.openlibrary.org/b/id/9002334-L.jpg"
 ---
 # Zero to One
 

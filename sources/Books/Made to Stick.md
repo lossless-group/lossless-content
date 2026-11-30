@@ -25,6 +25,11 @@ publisher_city: New York
 year_first_published: 2007
 annotation: 'Six principles that make ideas memorable: simple, unexpected, concrete, credible, emotional and told as stories.'
 our_take: ''
+isbn_13: "9781588365965"
+isbn_10: "1588365964"
+open_library_url: "https://openlibrary.org/works/OL8423528W"
+goodreads_url: "https://www.goodreads.com/book/show/7017711"
+cover_image: "https://covers.openlibrary.org/b/id/6419334-L.jpg"
 ---
 
 # Made to Stick

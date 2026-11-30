@@ -22,6 +22,10 @@ publisher: Deep Strategy
 year_first_published: 2016
 annotation: Identifies seven sources of durable competitive advantage, each pairing a benefit with a barrier.
 our_take: ''
+isbn_13: "9780998116303"
+isbn_10: "0998116300"
+open_library_url: "https://openlibrary.org/works/OL20883142W"
+cover_image: "https://covers.openlibrary.org/b/id/10470287-L.jpg"
 ---
 
 

@@ -16,6 +16,11 @@ publisher_city: Cambridge, MA
 year_first_published: 1999
 annotation: Expands the 1997 Wired cover story forecasting decades of technology-driven growth.
 our_take: ''
+isbn_13: "9781587990403"
+isbn_10: "1587990407"
+open_library_url: "https://openlibrary.org/works/OL514577W"
+goodreads_url: "https://www.goodreads.com/book/show/1894127"
+cover_image: "https://covers.openlibrary.org/b/id/855778-L.jpg"
 ---
 
 # The Long Boom

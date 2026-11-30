@@ -46,7 +46,7 @@ wikipedia_url: https://en.wikipedia.org/wiki/Ben_Horowitz
 - [[The Hard Thing About Hard Things]] — His flagship book; primary artifact of his thinking.
 - [[What You Do Is Who You Are]] — Second book; extends culture frameworks.
 - [[Sources/People/Influencers/Paul Graham]] — Y Combinator essays on startup hardship; similar founder advice, often cited in tandem.
-- [[Sources/People/Andy Grove (Intel)]] — Intel paranoia framework; influences Horowitz's "wartime" leadership model.
+- [[Sources/People/Andy Grove]] — Intel paranoia framework; influences Horowitz's "wartime" leadership model.
 - [[Wartime CEO]] — Core idea popularized by Horowitz's writings.
 
 

@@ -23,6 +23,10 @@ publisher_city: New York
 year_first_published: 2016
 annotation: 'Introduces category design: the biggest winners define and own a new market category.'
 our_take: ''
+isbn_13: "9780062407610"
+isbn_10: "0062407619"
+open_library_url: "https://openlibrary.org/works/OL20039913W"
+cover_image: "https://covers.openlibrary.org/b/id/14374658-L.jpg"
 ---
 
 https://www.playbigger.com/book

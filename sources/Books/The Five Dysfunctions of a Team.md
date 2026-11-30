@@ -1,7 +1,7 @@
 ---
 wikipedia_url: https://en.wikipedia.org/wiki/The_Five_Dysfunctions_of_a_Team
 date_created: 2026-11-14
-date_modified: 2026-11-14
+date_modified: 2026-11-27
 amazon_url: https://a.co/d/048kXQBZ
 site_uuid: 2643761d-8fce-4997-9f37-245f2083f365
 publish: true
@@ -12,6 +12,7 @@ tags:
   - Influential-Business-Books
   - Management-Concepts
   - Lossless-Thinking
+  - Founder-Advice
 for_clients:
   - Lossless
   - Laerdal
@@ -19,6 +20,16 @@ for_clients:
 cf_last_run: 2026-11-14T19:50:46.008Z
 cf_last_run_model: Perplexity sonar-pro
 google_books_url: https://books.google.com/books?id=vyXT0AEACAAJ
+isbn_13: "9780787986186"
+isbn_10: "0787986186"
+subtitle: "Team Assessment"
+book_authors:
+  - "Patrick Lencioni"
+publisher: "Pfeiffer"
+year_first_published: 2007
+open_library_url: "https://openlibrary.org/works/OL19956925W"
+goodreads_url: "https://www.goodreads.com/book/show/203596"
+cover_image: "https://covers.openlibrary.org/b/id/549590-L.jpg"
 ---
 
 # The Five Dysfunctions of a Team

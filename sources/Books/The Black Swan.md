@@ -15,6 +15,11 @@ publisher_city: New York
 year_first_published: 2007
 annotation: Shows how rare, unpredictable events drive history and why we underestimate them.
 our_take: ''
+isbn_13: "9781501258961"
+isbn_10: "1501258966"
+open_library_url: "https://openlibrary.org/works/OL3295030W"
+goodreads_url: "https://www.goodreads.com/book/show/1922929"
+cover_image: "https://covers.openlibrary.org/b/id/10648739-L.jpg"
 ---
 
 # The Black Swan

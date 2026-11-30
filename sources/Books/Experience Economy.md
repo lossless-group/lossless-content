@@ -23,6 +23,12 @@ edition: Updated
 edition_year: 2011
 annotation: Argues that staged experiences, not goods or services, are the next source of economic value.
 our_take: ''
+isbn_13: "9780875848198"
+isbn_10: "0875848192"
+subtitle: "Work Is Theater & Every Business a Stage"
+open_library_url: "https://openlibrary.org/works/OL16277833W"
+goodreads_url: "https://www.goodreads.com/book/show/619718"
+cover_image: "https://covers.openlibrary.org/b/id/668140-L.jpg"
 ---
 
 # Experience Economy

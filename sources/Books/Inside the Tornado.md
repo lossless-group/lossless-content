@@ -15,6 +15,14 @@ tags:
   - Lossless-Thinking
 cf_last_run: 2026-11-18T21:26:54.782Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9781900961585"
+isbn_10: "190096158X"
+book_authors:
+  - "Geoffrey A. Moore"
+publisher: "Capstone Publishing Ltd"
+year_first_published: 1995
+open_library_url: "https://openlibrary.org/works/OL30693W"
+cover_image: "https://covers.openlibrary.org/b/id/947005-L.jpg"
 ---
 
 https://geoffreyamoore.com/book/inside-the-tornado/

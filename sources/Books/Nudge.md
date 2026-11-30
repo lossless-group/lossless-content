@@ -20,6 +20,11 @@ publisher_city: New Haven, CT
 year_first_published: 2008
 annotation: Shows how the design of choices can steer people toward better decisions without restricting them.
 our_take: ''
+isbn_13: "9780300146813"
+isbn_10: "0300146817"
+open_library_url: "https://openlibrary.org/works/OL3936258W"
+goodreads_url: "https://www.goodreads.com/book/show/2527900"
+cover_image: "https://covers.openlibrary.org/b/id/6402116-L.jpg"
 ---
 [[concepts/Persuasive Technology|Persuasive Technology]]
 

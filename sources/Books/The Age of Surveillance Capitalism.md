@@ -21,6 +21,10 @@ publisher_city: New York
 year_first_published: 2019
 annotation: Describes an economic order built on collecting and selling predictions of human behavior.
 our_take: ''
+isbn_13: "9781610395694"
+isbn_10: "1610395697"
+open_library_url: "https://openlibrary.org/works/OL18201749W"
+cover_image: "https://covers.openlibrary.org/b/id/10838731-L.jpg"
 ---
 
 # The Age of Surveillance Capitalism

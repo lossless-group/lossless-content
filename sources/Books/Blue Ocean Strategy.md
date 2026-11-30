@@ -19,6 +19,11 @@ publisher_city: Boston
 year_first_published: 2005
 annotation: Argues for creating new market space rather than fighting rivals in crowded existing markets.
 our_take: ''
+isbn_13: "9781591396192"
+isbn_10: "1591396190"
+open_library_url: "https://openlibrary.org/works/OL8980380W"
+goodreads_url: "https://www.goodreads.com/book/show/4898"
+cover_image: "https://covers.openlibrary.org/b/id/15103376-L.jpg"
 ---
 
 [[concepts/Asymmetric Competition|Asymmetric Competition]]

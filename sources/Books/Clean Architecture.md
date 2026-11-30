@@ -15,6 +15,10 @@ publisher_city: Boston
 year_first_published: 2017
 annotation: Principles for structuring software so business rules stay independent of frameworks, databases and interfaces.
 our_take: ''
+isbn_13: "9780134494326"
+isbn_10: "0134494326"
+open_library_url: "https://openlibrary.org/works/OL19809141W"
+cover_image: "https://covers.openlibrary.org/b/id/15093860-L.jpg"
 ---
 
 # Clean Architecture

@@ -17,6 +17,10 @@ publisher_city: Chicago
 year_first_published: 2006
 annotation: Argues for small teams, fewer features and shipping early when building software products.
 our_take: ''
+isbn_13: "9780578012810"
+isbn_10: "0578012812"
+open_library_url: "https://openlibrary.org/works/OL24207590W"
+cover_image: "https://covers.openlibrary.org/b/id/10653467-L.jpg"
 ---
 
 # Getting Real

@@ -15,6 +15,9 @@ publisher_city: New York
 year_first_published: 2012
 annotation: A history of Bell Labs and how it organized people and research to invent much of modern technology.
 our_take: ''
+isbn_13: "9781594203282"
+open_library_url: "https://openlibrary.org/works/OL16184356W"
+cover_image: "https://covers.openlibrary.org/b/id/7272459-L.jpg"
 ---
 
 # The Idea Factory

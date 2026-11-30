@@ -15,6 +15,11 @@ publisher_city: New York
 year_first_published: 2010
 annotation: Frames technology as an evolving system, the "technium," with its own long-term tendencies.
 our_take: ''
+isbn_13: "9780670022151"
+isbn_10: "0670022152"
+open_library_url: "https://openlibrary.org/works/OL16327712W"
+goodreads_url: "https://www.goodreads.com/book/show/7954936"
+cover_image: "https://covers.openlibrary.org/b/id/8598310-L.jpg"
 ---
 
 

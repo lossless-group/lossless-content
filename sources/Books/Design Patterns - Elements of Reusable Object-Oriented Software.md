@@ -29,6 +29,11 @@ publisher_city: Reading, MA
 year_first_published: 1994
 annotation: The "Gang of Four" catalog of 23 reusable solutions to recurring problems in object-oriented design.
 our_take: ''
+isbn_13: "9780201485370"
+isbn_10: "0201485370"
+open_library_url: "https://openlibrary.org/works/OL6030812W"
+goodreads_url: "https://www.goodreads.com/book/show/1065749"
+cover_image: "https://covers.openlibrary.org/b/id/6601119-L.jpg"
 ---
 https://youtu.be/BJatgOiiht4?is=-05qB6xatlBDLMjY
 

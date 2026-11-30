@@ -13,6 +13,11 @@ publisher_city: New York
 year_first_published: 2011
 annotation: A Nobel laureate's account of the two systems of thought and the biases that come from relying on the fast one.
 our_take: ''
+isbn_13: "9780385676519"
+isbn_10: "0385676514"
+open_library_url: "https://openlibrary.org/works/OL15992072W"
+goodreads_url: "https://www.goodreads.com/book/show/14062004"
+cover_image: "https://covers.openlibrary.org/b/id/15129456-L.jpg"
 ---
 
 # Thinking, Fast and Slow

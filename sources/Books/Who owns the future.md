@@ -16,6 +16,10 @@ publisher_city: New York
 year_first_published: 2013
 annotation: Argues that digital networks concentrate wealth and proposes paying people for the data they create.
 our_take: ''
+isbn_13: "9781451654967"
+isbn_10: "1451654960"
+open_library_url: "https://openlibrary.org/works/OL16801714W"
+cover_image: "https://covers.openlibrary.org/b/id/8598274-L.jpg"
 ---
 [[vertical-toolkits/FinTech/Spaceport]]
 ***

@@ -22,6 +22,10 @@ publisher_city: Boston
 year_first_published: 2018
 annotation: Argues the biggest gains from AI come from people and machines working together, not from replacing people.
 our_take: ''
+isbn_13: "9781633693869"
+isbn_10: "1633693864"
+open_library_url: "https://openlibrary.org/works/OL17993541W"
+cover_image: "https://covers.openlibrary.org/b/id/8275870-L.jpg"
 ---
 
 # Human + Machine

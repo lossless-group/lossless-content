@@ -13,4 +13,10 @@ subtitle: The Power of an Annual Review
 book_authors:
   - Tiago Forte
 our_take: ''
+isbn_13: "9781805224051"
+isbn_10: "1805224050"
+publisher: "Profile Books"
+year_first_published: 2026
+open_library_url: "https://openlibrary.org/works/OL46326914W"
+cover_image: "https://covers.openlibrary.org/b/id/15276111-L.jpg"
 ---

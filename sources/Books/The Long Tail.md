@@ -15,6 +15,14 @@ slug: the-long-tail
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-03T02:57:22.073Z
 cf_last_run_model: Perplexity sonar-pro
+isbn_13: "9781401309664"
+isbn_10: "1401309666"
+book_authors:
+  - "Chris Anderson"
+publisher: "Hyperion"
+year_first_published: 2006
+open_library_url: "https://openlibrary.org/works/OL4091759W"
+cover_image: "https://covers.openlibrary.org/b/id/6980043-L.jpg"
 ---
 
 [[Vocabulary/Disruptive Innovation|Disruptive Innovation]]

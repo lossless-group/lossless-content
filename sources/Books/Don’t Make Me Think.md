@@ -28,6 +28,11 @@ publisher_city: Indianapolis
 year_first_published: 2000
 annotation: The classic short guide to designing websites people can use without effort.
 our_take: ''
+isbn_13: "9780789723109"
+isbn_10: "0789723107"
+open_library_url: "https://openlibrary.org/works/OL8578577W"
+goodreads_url: "https://www.goodreads.com/book/show/259070"
+cover_image: "https://covers.openlibrary.org/b/id/554640-L.jpg"
 ---
 
 # Don’t Make Me Think

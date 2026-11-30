@@ -14,6 +14,15 @@ cf_last_run_model: Perplexity sonar-pro
 tags:
   - Conceptual-Frameworks
   - Influential-Business-Books
+isbn_13: "9781436210232"
+isbn_10: "1436210232"
+book_authors:
+  - "Clay Shirky"
+publisher: "Penguin Group USA, Inc."
+year_first_published: 2008
+open_library_url: "https://openlibrary.org/works/OL3085104W"
+goodreads_url: "https://www.goodreads.com/book/show/1998185"
+cover_image: "https://covers.openlibrary.org/b/id/6420829-L.jpg"
 ---
 [[Vocabulary/Disruptive Innovation|Disruptive Innovation]]
 [[Free]]

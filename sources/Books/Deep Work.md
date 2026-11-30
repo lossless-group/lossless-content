@@ -17,6 +17,10 @@ publisher_city: New York
 year_first_published: 2016
 annotation: Argues that sustained, undistracted concentration is rare, valuable and trainable.
 our_take: ''
+isbn_13: "9780349411910"
+isbn_10: "0349411913"
+open_library_url: "https://openlibrary.org/works/OL17713267W"
+cover_image: "https://covers.openlibrary.org/b/id/15150797-L.jpg"
 ---
 
 Basically, minimize [[concepts/Drag (on Productivity)]] and allocate large blocks of time to focus.  

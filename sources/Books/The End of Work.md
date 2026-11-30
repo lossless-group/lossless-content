@@ -13,6 +13,11 @@ publisher_city: New York
 year_first_published: 1995
 annotation: Predicts that automation will steadily reduce the need for human labor.
 our_take: ''
+isbn_13: "9780874778243"
+isbn_10: "0874778247"
+open_library_url: "https://openlibrary.org/works/OL2737729W"
+goodreads_url: "https://www.goodreads.com/book/show/3399607"
+cover_image: "https://covers.openlibrary.org/b/id/666134-L.jpg"
 ---
 
 https://youtu.be/_wL9DI9pNuc?si=CJKQu780bI5wq7kT

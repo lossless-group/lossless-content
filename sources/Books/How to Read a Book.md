@@ -15,6 +15,16 @@ at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-14T19:04:35.668Z
 cf_last_run_model: Perplexity sonar-pro
 og_image_url: https://media.licdn.com/dms/image/v2/C4D12AQGIqw0Lz9EK1w/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1538461085170?e=2147483647&v=beta&t=dSzrfEVxz7qWtQabD_YoeYK___Lbj18C2wUejAMg1Bw
+isbn_13: "9780786110483"
+isbn_10: "1567310109"
+subtitle: "The Art of Getting a Liberal Education"
+book_authors:
+  - "Mortimer J. Adler"
+publisher: "Simon and Schuster"
+year_first_published: 1940
+open_library_url: "https://openlibrary.org/works/OL487444W"
+goodreads_url: "https://www.goodreads.com/book/show/5851417"
+cover_image: "https://covers.openlibrary.org/b/id/15265864-L.jpg"
 ---
 
 # How to Read a Book

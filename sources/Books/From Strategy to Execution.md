@@ -13,6 +13,13 @@ publisher: Springer
 publisher_city: Berlin
 year_first_published: 2008
 our_take: ''
+isbn_13: "9783540718802"
+isbn_10: "354071880X"
+book_authors:
+  - "Daniel Pantaleo"
+  - "Nirmal Pal"
+open_library_url: "https://openlibrary.org/works/OL20900294W"
+cover_image: "https://covers.openlibrary.org/b/id/10237433-L.jpg"
 ---
 
 

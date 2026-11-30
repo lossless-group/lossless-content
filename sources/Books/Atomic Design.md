@@ -17,6 +17,10 @@ publisher_city: Pittsburgh
 year_first_published: 2016
 annotation: Codifies building interfaces from atoms to molecules, organisms, templates and pages, the basis of modern design systems.
 our_take: ''
+isbn_13: "9780998296609"
+isbn_10: "0998296600"
+open_library_url: "https://openlibrary.org/works/OL22297494W"
+cover_image: "https://covers.openlibrary.org/b/id/12750057-L.jpg"
 ---
 Codified the ideas now known as [[concepts/Atomic Design|Atomic Design]], written by [[Sources/People/Brad Frost|Brad Frost]]
 

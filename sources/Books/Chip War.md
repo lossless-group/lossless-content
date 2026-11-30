@@ -21,6 +21,10 @@ publisher_city: New York
 year_first_published: 2022
 annotation: How semiconductors became the center of the global economy and of great-power rivalry.
 our_take: ''
+isbn_13: "9781398504127"
+isbn_10: "1398504122"
+open_library_url: "https://openlibrary.org/works/OL27846746W"
+cover_image: "https://covers.openlibrary.org/b/id/15244340-L.jpg"
 ---
 
 [[Vocabulary/Chip Designers|Chip Designers]]

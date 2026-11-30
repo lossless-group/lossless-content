@@ -19,6 +19,10 @@ publisher_city: New York
 year_first_published: 2012
 annotation: Makes the case that exponential technologies will meet basic human needs faster than most people expect.
 our_take: ''
+isbn_13: "9781451614213"
+isbn_10: "1451614217"
+open_library_url: "https://openlibrary.org/works/OL16263026W"
+cover_image: "https://covers.openlibrary.org/b/id/7105433-L.jpg"
 ---
 
 

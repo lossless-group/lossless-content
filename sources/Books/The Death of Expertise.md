@@ -15,6 +15,9 @@ publisher_city: New York
 year_first_published: 2017
 annotation: Examines the public's growing distrust of experts and its consequences.
 our_take: ''
+isbn_13: "9780190469412"
+open_library_url: "https://openlibrary.org/works/OL20051851W"
+cover_image: "https://covers.openlibrary.org/b/id/14456978-L.jpg"
 ---
 
 # The Death of Expertise

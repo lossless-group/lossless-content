@@ -17,6 +17,10 @@ publisher_city: Hoboken, NJ
 year_first_published: 2016
 annotation: A framework for building repeatable, fast revenue growth in software companies.
 our_take: ''
+isbn_13: "9781119166719"
+isbn_10: "1119166713"
+open_library_url: "https://openlibrary.org/works/OL20033094W"
+cover_image: "https://covers.openlibrary.org/b/id/13288766-L.jpg"
 ---
 *![Relevant diagram or illustration related to the topic](https://i.ytimg.com/vi/7IASvRzfBvY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDYWdzw3zoEMKluFPrELIiSLJ1tEQ)*
 

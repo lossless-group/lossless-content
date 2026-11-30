@@ -16,6 +16,10 @@ publisher_city: New York
 year_first_published: 2022
 annotation: A system for capturing and organizing notes so that ideas can be found and reused in creative work.
 our_take: ''
+isbn_13: "9781982167387"
+isbn_10: "1982167386"
+open_library_url: "https://openlibrary.org/works/OL26417584W"
+cover_image: "https://covers.openlibrary.org/b/id/14840507-L.jpg"
 ---
 
 

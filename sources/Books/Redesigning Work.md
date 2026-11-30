@@ -23,6 +23,9 @@ publisher_city: Cambridge, MA
 year_first_published: 2022
 annotation: A practical framework for rethinking jobs, teams and workplaces for hybrid work.
 our_take: ''
+isbn_13: "9780241558188"
+isbn_10: "0241558182"
+open_library_url: "https://openlibrary.org/works/OL25810095W"
 ---
 
 2022, May 03.

@@ -19,6 +19,11 @@ publisher_city: New York
 year_first_published: 2013
 annotation: A four-step process for countering the biases that derail decisions.
 our_take: ''
+isbn_13: "9780307361134"
+isbn_10: "0307361136"
+open_library_url: "https://openlibrary.org/works/OL19624251W"
+goodreads_url: "https://www.goodreads.com/book/show/15798078"
+cover_image: "https://covers.openlibrary.org/b/id/12857980-L.jpg"
 ---
 
 # Decisive: _How to Make Better Choices in Life and Work_

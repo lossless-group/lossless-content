@@ -17,6 +17,11 @@ publisher_city: Reading, MA
 year_first_published: 1999
 annotation: Practical habits and principles for writing maintainable software and growing as a developer.
 our_take: ''
+isbn_13: "9780201616224"
+isbn_10: "020161622X"
+open_library_url: "https://openlibrary.org/works/OL5748544W"
+goodreads_url: "https://www.goodreads.com/book/show/4099"
+cover_image: "https://covers.openlibrary.org/b/id/15136784-L.jpg"
 ---
 
 

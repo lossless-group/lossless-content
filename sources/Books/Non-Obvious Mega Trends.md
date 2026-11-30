@@ -12,4 +12,7 @@ publisher_city: Washington, DC
 year_first_published: 2020
 annotation: Offers a method for spotting long-running trends by connecting weak signals across industries.
 our_take: ''
+isbn_13: "9781940858968"
+isbn_10: "1940858968"
+open_library_url: "https://openlibrary.org/works/OL20758668W"
 ---

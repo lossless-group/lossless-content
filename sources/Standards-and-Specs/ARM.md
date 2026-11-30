@@ -14,7 +14,7 @@ at_semantic_version: 0.0.1.1
 
 An [[Instruction Set Architecture]] focused on Low Power. 
 
-[[organizations/Arm Holdings|Arm Holdings]]
+[[vertical-toolkits/ChipTech/Arm Holdings|Arm Holdings]]
 
 
 https://youtu.be/Zr09I5OlOjs?is=nireiDFBjVpWnpFh

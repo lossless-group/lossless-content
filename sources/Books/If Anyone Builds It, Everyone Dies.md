@@ -20,6 +20,10 @@ publisher_city: New York
 year_first_published: 2025
 annotation: Argues that building superintelligent AI with current methods would end humanity.
 our_take: ''
+isbn_13: "9781847928931"
+isbn_10: "1847928935"
+open_library_url: "https://openlibrary.org/works/OL42542608W"
+cover_image: "https://covers.openlibrary.org/b/id/15149102-L.jpg"
 ---
 
 [[concepts/Explainers for AI/AI Doomerism|AI Doomerism]]

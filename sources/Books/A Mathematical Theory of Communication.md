@@ -1,6 +1,6 @@
 ---
 date_created: 2026-06-17
-date_modified: 2026-10-29
+date_modified: 2026-11-27
 cf_last_run: "2026-07-20T21:34:30.221Z"
 cf_last_run_model: "Perplexity sonar-pro"
 tags: [Influential-Publications, Lossless-Thinking]
@@ -101,7 +101,7 @@ Below are key components and arguments within *A Mathematical Theory of Communic
 
 - **Explains how to communicate reliably in the presence of noise.** The **noisy channel coding theorem** shows that with appropriate coding, near-error-free communication is possible below capacity, inspiring error-correcting codes, robust wireless standards, and resilient protocols — essential for designing reliable systems in adverse conditions (e.g., IoT, space communications, edge networks). [^53thkm] [^lfnq62] [^s7bw2k] [^yjzr24]  
 
-- **Introduces the “bit” as a universal abstraction for information.** By showing that any message can be encoded as sequences of bits, Shannon’s work enables a unified, technology-agnostic view of information, which is at the core of digital [[Platform Thinking]] and the design of systems that flexibly handle text, audio, video, and sensor data alike. [^lfnq62] [^s7bw2k] [^yjzr24]  
+- **Introduces the “bit” as a universal abstraction for information.** By showing that any message can be encoded as sequences of bits, Shannon’s work enables a unified, technology-agnostic view of information, which is at the core of the design of systems that flexibly handle text, audio, video, and sensor data alike. [^lfnq62] [^s7bw2k] [^yjzr24]  
 
 - **Installs a probabilistic mindset for data-rich innovation.** Shannon models communication using probability distributions over message ensembles, encouraging innovators to think in terms of **uncertainty, statistics, and information gain** — crucial mental models for fields like [[Vocabulary/Machine Learning|Machine Learning]], A/B testing, and adaptive systems. [^53thkm] [^lfnq62] [^s7bw2k] [^yjzr24]  
 
@@ -122,8 +122,6 @@ Below are key components and arguments within *A Mathematical Theory of Communic
 ## Adjacent Sources
 
 - [[Sources/People/Claude Shannon|Claude Shannon]] — For broader context on Shannon’s life, other works (e.g., Boolean circuit theory), and his role in shaping digital communication and computing.  
-- [[sources/Information Theory textbooks]] — Modern treatments that build on Shannon’s work, offering updated examples and applications in coding, compression, and networks.  
-- [[sources/Coding Theory and Error-Correcting Codes]] — Sources focusing on practical code constructions that realize Shannon’s noisy channel coding theorem in real systems.  
 - [[sources/Digital Communication Systems]] — Engineering-focused treatments applying Shannon’s concepts to modems, wireless systems, and network protocols.  
 - [[Information Theory]] — Concept entry unpacking entropy, uncertainty, and information gain for innovators working in analytics, ML, and data-driven product design.  
 
