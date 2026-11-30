@@ -1,6 +1,6 @@
 ---
 date_created: 2026-07-24
-date_modified: 2026-07-25
+date_modified: 2026-11-26
 tags:
   - Market-Standard-Tools
   - Solutions-For-Scale
@@ -19,8 +19,11 @@ cf_last_run_model: Perplexity sonar-pro
 ---
 
 [[SecretSpec]]
-[[Tooling/Productivity/1Password]]
+[[Tooling/Productivity/1Password|1Password]]
 [[Dashlane]]
+[[Tooling/Enterprise Jobs-to-be-Done/Doppler]]
+
+
 
 https://youtu.be/BqekRTA6VCs?si=M8TBlGbLUoAPzmKQ
 

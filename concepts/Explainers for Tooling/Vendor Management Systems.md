@@ -1,6 +1,6 @@
 ---
 date_created: 2025-11-26
-date_modified: 2025-11-26
+date_modified: 2026-11-24
 site_uuid: e9834f30-1f21-480f-b01d-77cad25dfbd3
 publish: true
 title: Vendor Management Systems
@@ -10,6 +10,8 @@ tags: [Explainers, Compliance-Tools, Enterprise-Wide-Tools, Enterprise-Jobs-To-B
 ---
 
 [[Tooling/AI-Toolkit/AI Interfaces/AI Workspaces/Vertical Wrappers/BRM AI|BRM AI]]
+
+[[Procurement AI]]
 
 ***
 > [!info] **Perplexity Query** (2025-11-26T11:19:51.772Z)

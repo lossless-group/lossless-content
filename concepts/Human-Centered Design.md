@@ -7,14 +7,17 @@ title: Human-Centered Design
 slug: human-centered-design
 at_semantic_version: 0.0.1.1
 date_created: 2025-06-14
-date_modified: 2026-05-28
+date_modified: 2026-11-30
 tags:
   - Conceptual-Frameworks
   - Best-Practices
 for_clients:
   - Tonguc
   - Laerdal
+  - AI-Camp
+  - Colearn
 ---
+![Human-Cnetered Design from the Education Design Lab](https://i.imgur.com/rEves4t.png)
 
 # Defining and Describing Human-Centered Design
 

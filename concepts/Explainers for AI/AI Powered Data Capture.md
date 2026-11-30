@@ -106,7 +106,7 @@ Computer vision enables businesses to analyze and interpret visual data (e.g., i
 
 ## **3. Sense-Making in [[Vocabulary/Semi-Structured Data|Semi-Structured Data]]**
 
-Semi-structured data (e.g., [[projects/Emergent-Innovation/Standards/JSON|JSON]], [[projects/Emergent-Innovation/Standards/Extensible Markup Language|XML]], emails) often lacks the uniformity of structured data, making it harder to process. AI can interpret this data and convert it into structured formats.
+Semi-structured data (e.g., [[Sources/Standards-and-Specs/JSON|JSON]], [[projects/Emergent-Innovation/Standards/Extensible Markup Language|XML]], emails) often lacks the uniformity of structured data, making it harder to process. AI can interpret this data and convert it into structured formats.
 
 - **Capabilities:**
     

@@ -51,7 +51,7 @@ F --> B
 
 ### Origins
 
-- The modern KM literature is commonly associated with Karl Wiig’s *[[Knowledge Management Foundations]]* (1993), which examined how people and organizations create, represent, and use knowledge, and with Ikujiro Nonaka and Hirotaka Takeuchi’s *[[The Knowledge-Creating Company]]* (1995). [^dapcd1]
+- The modern KM literature is commonly associated with Karl Wiig’s *[[Knowledge Management Foundations]]* (1993), which examined how people and organizations create, represent, and use knowledge, and with Ikujiro Nonaka and Hirotaka Takeuchi’s *[[Sources/Books/The Knowledge-Creating Company]]* (1995). [^dapcd1]
 - Nonaka and Takeuchi developed the SECI model, describing organizational knowledge creation as the continual transformation of tacit and explicit knowledge. [^88utxh]
 - The concept did not originate from a single discipline or institution; its development reflects converging work on organizational learning, tacit knowledge, information management, cognition, and innovation. [^e0e3v0] [^88utxh]
 

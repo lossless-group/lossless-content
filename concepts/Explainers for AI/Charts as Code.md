@@ -17,7 +17,7 @@ for_clients:
 ## Key Open Data & Chart Formats 
 
 • [[Vocabulary/Comma-Separated Values|CSV]] (Comma Separated Values): The most standard, machine-readable format for raw chart data. 
-• [[projects/Emergent-Innovation/Standards/JSON|JSON]] (JavaScript Object Notation): Common for structured metadata, web APIs, and configuring chart specifications (e.g., in Google Sheets API). 
+• [[Sources/Standards-and-Specs/JSON|JSON]] (JavaScript Object Notation): Common for structured metadata, web APIs, and configuring chart specifications (e.g., in Google Sheets API). 
 • ODF ([[Open Data Format]]): Uses CSV for data and [[projects/Emergent-Innovation/Standards/Extensible Markup Language|XML]] for metadata, packaged together, supporting statistical software exchange. 
 • .odc ([[OpenDocument Chart]]): Part of the [[organizations/OASIS Open|OASIS Open]] OpenDocument (ODF) technical specification, specifically for charts.  
 • S57/000: An open, standard format for maritime vector charts. 

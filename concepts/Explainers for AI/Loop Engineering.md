@@ -5,7 +5,7 @@ title: Loop Engineering
 slug: loop-engineering
 at_semantic_version: 0.0.0.1
 date_created: 2026-08-09
-date_modified: 2026-08-23
+date_modified: 2026-11-27
 cf_last_run: 2026-08-18T02:47:40.779Z
 cf_last_run_model: Perplexity sonar-pro
 tags:
@@ -17,6 +17,8 @@ tags:
   - Influencer-Favorites
 ---
 https://youtu.be/xgkjtF89-44?is=QHnojxJd0SzZ5Qv5
+
+https://youtu.be/Kmw6xeq_650?si=u9oXzXCyOA5AHXl3
 
 _Loop engineering is the craft of designing the *loop* that tells an AI agent what to do next over and over, so you no longer have to sit there typing prompts yourself.[^h6odua][^hgyfn2][^wgy8gq]_
 

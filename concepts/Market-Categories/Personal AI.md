@@ -1,5 +1,5 @@
 ---
-date_created: 2026-10-13
+date_created: 2026-08-13
 date_modified: 2026-11-24
 site_uuid: 8eeee545-4832-4752-abb7-b23e99ea1dc4
 publish: true
@@ -11,10 +11,13 @@ tags:
   - AI-Personal-Assistants
 cf_last_run: 2026-10-30T02:41:22.076Z
 cf_last_run_model: Perplexity sonar-reasoning-pro
-image_prompt: "A friendly pocket-sized assistant sits on a person's shoulder holding a tiny notebook full of their favorite foods, friends' birthdays, and unfinished emails, whispering reminders as they walk through a busy day."
+image_prompt: A friendly pocket-sized assistant sits on a person's shoulder holding a tiny notebook full of their favorite foods, friends' birthdays, and unfinished emails, whispering reminders as they walk through a busy day.
 banner_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Personal_AI_banner_image_1794972350829_Ds9hemFgK.webp
 portrait_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Personal_AI_portrait_image_1794972359427_NwIxkzhWX.webp
-lede: "An assistant that remembers everything you have said, read, and done. The question is who gets to keep that memory."
+lede: An assistant that remembers everything you have said, read, and done. The question is who gets to keep that memory.
+for_clients:
+  - Lossless
+  - FullStackVC
 ---
 
 
@@ -23,7 +26,8 @@ lede: "An assistant that remembers everything you have said, read, and done. The
 - [[Tooling/AI-Toolkit/Data Augmenters/Plaud AI|Plaud AI]]
 - [[Tooling/AI-Toolkit/GrokBot|GrokBot]]
 - [[Tooling/AI-Toolkit/Knowledge AI/Muse|Muse]]
-- [[Tooling/AI-Toolkit/Hark]]
+- [[Tooling/AI-Toolkit/Hark|Hark]]
+- [[Tooling/AI-Toolkit/Agentic AI/Town|Town]]
 :::
 
 
@@ -88,7 +92,7 @@ The boundary is disputed at both edges: some operators include AI search and bro
 
 - The largest capital pools are flowing to **foundation-model challengers** that can become personal-AI platforms: Anthropic’s $13 billion Series F was led by ICONIQ, following its $3.5 billion Series E at a $61.5 billion valuation. [^qvi9fv] [^h9t6js]
 
-- **OpenAI** remains the highest-distribution challenger because ChatGPT combines a large consumer base with multimodal, memory, and agent ambitions; Reuters reported approximately $12 billion in annualized revenue and approximately 700 million weekly active users in 2025. [^qfo9m9]
+- **[[Tooling/AI-Toolkit/Model Producers/OpenAI|OpenAI]]** remains the highest-distribution challenger because ChatGPT combines a large consumer base with multimodal, memory, and agent ambitions; Reuters reported approximately $12 billion in annualized revenue and approximately 700 million weekly active users in 2025. [^qfo9m9]
 
 - **Perplexity** is concentrating capital around AI-native search and browser agency. It reportedly secured $200 million at a $20 billion valuation in September 2025, while its Comet browser can perform certain tasks on a user’s behalf. [^ne5yon]
 

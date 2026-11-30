@@ -1,7 +1,7 @@
 ---
 site_uuid: 7a43f934-fdfc-453d-b17b-da7c8eba6dda
 aliases: [MCP]
-date_modified: 2026-11-15
+date_modified: 2026-11-30
 date_created: 2025-03-30
 tags: [Agentic-AI]
 github_profile_url: https://github.com/modelcontextprotocol
@@ -196,3 +196,5 @@ MCP’s core value is its **open, standardized, and extensible architecture**, m
 
 [^4kz5n4]: Aug 2025. "[Design Systems And AI: Why MCP Servers Are The Unlock](https://www.figma.com/blog/design-systems-ai-mcp/)". [Figma Blog](https://www.figma.com/blog/). [Figma](https://www.figma.com).
 - Transcript: [[MCP Was Wrong From The Start (They Just Fixed It)]] — source: https://youtu.be/f4mI3d-nTrI?is=kkIpNiMtv8cL88Og
+
+![Diagram showing users, processes, and services receiving only task-specific permissions](https://imgv2-1-f.scribdassets.com/img/document/1015290871/original/7f49b7e114/1?v=1)
