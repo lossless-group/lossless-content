@@ -1,15 +1,14 @@
 ---
-title: "Notebooks for Every Plain-Text Format"
-lede: "Obsidian-style notebooks treat Markdown as the only real note. Agents now write YAML, TOML, Lua, recfiles and AsciiDoc just as fluently, so the notebook should let people view and touch up all of them."
+title: Notebooks for Every Plain-Text Format
+lede: Obsidian-style notebooks treat Markdown as the only real note. Agents now write YAML, TOML, Lua, recfiles and AsciiDoc just as fluently, so the notebook should let people view and touch up all of them.
 date_created: 2026-11-28
-date_modified: 2026-11-28
+date_modified: 2026-11-30
 date_authored_initial_draft: 2026-11-28
 date_authored_current_draft: 2026-11-28
 date_first_published: 2026-11-28
 categories:
   - Open Specifications
 tags:
-  - Open-Specs
   - Notebooks
   - Plain-Text
   - Structured-Data

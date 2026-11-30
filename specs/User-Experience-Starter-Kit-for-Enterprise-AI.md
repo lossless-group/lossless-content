@@ -11,7 +11,7 @@ augmented_with:
   - Claude Code on Claude Opus 5.5
 category: Open-Specification
 date_created: 2026-11-22
-date_modified: 2026-11-24
+date_modified: 2026-11-26
 status: Stub
 publish: true
 site_uuid: 6a57fa42-9160-4f27-87a0-925a9fb310c4
@@ -37,7 +37,7 @@ banner_image_taller: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/User-Exp
 
 SaaS companies usually pick a vendor, often several, for each of these:
 
-- Product marketing
+- Product marketing, including release notes (see [[specs/Changelog-Release-Autogeneration-at-Product-Marketing-Polish|Changelog Release Autogeneration at Product Marketing Polish]])
 - Onboarding
 - User documentation
 - Product walkthroughs
@@ -62,3 +62,6 @@ Picture a utility kit in the style of shadcn/ui or Astro Starlight for all of th
 - Which utilities come first, and which ones depend on each other (analytics, notifications, identity)?
 - Should it work like shadcn (copy the source into your repo) or like Starlight (a configurable package)?
 - How do contributions flow back once each adopter has changed their copy?
+
+![WixStudio_Screenshot 2026-11-21 at 4.37.06 PM.png](https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-05/WixStudio_Screenshot_2026-11-21_at_4.37.06_PM_yBme9Oleb.webp)
+
