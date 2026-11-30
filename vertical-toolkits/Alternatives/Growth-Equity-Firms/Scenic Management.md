@@ -17,4 +17,4 @@ title: Scenic Management
 slug: scenic-management
 at_semantic_version: 0.0.0.1
 ---
-[[ClassDojo]]
+[[vertical-toolkits/EdTech/ClassDojo]]
