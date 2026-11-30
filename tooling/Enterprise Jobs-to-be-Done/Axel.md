@@ -21,7 +21,7 @@ cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-11-19T06:52:45.769Z
 ---
 
-[[Personal Productivity AI]]
+[[concepts/Market-Categories/Personal AI]]
 
 
 

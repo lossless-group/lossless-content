@@ -33,7 +33,7 @@ MongoDB is a **modern database platform** centered on flexible, document-oriente
 
 Core product features include a **flexible document model** for complex and fast-moving data, which MongoDB highlights as useful for modern AI applications and application iteration. [^xiy0x0] MongoDB Atlas also emphasizes **global distribution** and **multi-cloud** operation, indicating built-in support for deploying across regions and cloud providers. [^no5tvs]
 
-- **Document model** for [[projects/Emergent-Innovation/Standards/JSON|JSON]]-like application data. [^69t0cj] [^xiy0x0]
+- **Document model** for [[Sources/Standards-and-Specs/JSON|JSON]]-like application data. [^69t0cj] [^xiy0x0]
 - **Multi-cloud deployment** via MongoDB Atlas. [^no5tvs]
 - **Global distribution** for geographically dispersed workloads. [^no5tvs]
 - **Flexible schema** to adapt quickly to changing application requirements. [^xiy0x0]

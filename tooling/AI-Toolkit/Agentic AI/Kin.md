@@ -23,7 +23,7 @@ cf_last_run_retrieval: 2026-10-30T02:43:58.529Z
 [[Self-Training AI]]
 [[concepts/Market-Categories/Personal AI]]
 
-[[Personal Productivity AI]]
+[[concepts/Market-Categories/Personal AI]]
 
 [[Tooling/AI-Toolkit/Agentic AI/Town]]
 [[Parslee AI]]

@@ -1,9 +1,9 @@
 ---
 github_repo_url: https://github.com/colbymchenry/codegraph
 date_created: 2026-07-24
-date_modified: 2026-11-17
+date_modified: 2026-11-25
 url: https://code-graph.pro/
-og_title: CodeGraph — Semantic Code Intelligence for AI Coding Agents
+og_title: Semantic Code Intelligence for AI Coding Agents
 og_description: CodeGraph is a local code knowledge graph for Claude Code, Cursor, Codex, Gemini, OpenCode, Kiro, and other AI coding agents. Understand codebases faster with fewer tokens and fewer tool calls.
 og_image: https://code-graph.pro/favicon.svg
 og_favicon: https://code-graph.pro/favicon.svg
@@ -21,7 +21,6 @@ tags:
   - AI-Toolkit
 site_uuid: 4465e7e9-773c-4cb0-9fe8-351d275a0738
 publish: true
-title: CodeGraph
 slug: codegraph
 at_semantic_version: 0.0.0.1
 for_clients:
@@ -31,6 +30,7 @@ for_clients:
   - Tonguc
 cf_last_run: 2026-11-07T05:45:34.103Z
 cf_last_run_model: Perplexity sonar-pro
+site_name: CodeGraph
 ---
 
 [[concepts/Code Intelligence|Code Intelligence]]

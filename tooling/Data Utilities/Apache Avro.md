@@ -102,7 +102,7 @@ It is not ideal for teams that primarily need **human-readable formats** (e.g., 
 ## Viable Alternatives
 
 - **Protocol Buffers ([[Protobuf]])** – A binary serialization format from Google with an [[concepts/Interface Description Language|Interface Definition Language]] (IDL), strong typing, and wide use in microservice RPC; often chosen for gRPC and service‑to‑service communication. [^eej3cn]  
-- **JSON Schema + JSON** – Human-readable [[projects/Emergent-Innovation/Standards/JSON|JSON]] documents validated against JSON Schema, favored when ease of inspection and debugging outweighs binary compactness. [^eej3cn]  
+- **JSON Schema + JSON** – Human-readable [[Sources/Standards-and-Specs/JSON|JSON]] documents validated against JSON Schema, favored when ease of inspection and debugging outweighs binary compactness. [^eej3cn]  
 - **Apache [[projects/Emergent-Innovation/Standards/Parquet File Format|Parquet]]** – A columnar storage format optimized for analytics queries over large datasets, preferred in lakehouses and [[Vocabulary/Data Warehouses|Data Warehouses]] for scan-heavy workloads. [^jl3ipe]  
 - **Apache ORC** – Another columnar format for big data analytics with strong compression and predicate pushdown, competing with Parquet at the storage layer. [^jl3ipe]  
 

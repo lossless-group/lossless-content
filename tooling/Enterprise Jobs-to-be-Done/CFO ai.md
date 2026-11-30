@@ -55,7 +55,7 @@ CFO.ai is an AI finance coworker centered on **Ari**, which answers business que
 - **Live financial model:** Represents variables, dimensions, formulas, pages, actuals, forecasts, and scenarios in an editable model. [^7ng8x2]
 - **Accounting [[Vocabulary/API Integrations|integrations]]:** Connects QuickBooks, Xero, NetSuite, and Rillet to import actuals. [^0suhh4]
 - **Spreadsheet migration:** Rebuilds an existing workbook as a live model and checks that it ties out. [^0suhh4]
-- **[[Forecasting]]\:** Models revenue, expenses, cash runway, headcount, budgets, and financial statements. [^pe302t]
+- **[[Vocabulary/Forecasting]]\:** Models revenue, expenses, cash runway, headcount, budgets, and financial statements. [^pe302t]
 - **Scenario planning:** Tests decisions without changing the approved plan and preserves alternative versions. [^0suhh4] [^pe302t]
 - **Reporting and sharing:** Produces reports and read-only links for investors, boards, and other stakeholders. [^0suhh4]
 - **Automation:** Skills and Triggers let Ari repeat workflows on a schedule. [^7ng8x2] [^pe302t]

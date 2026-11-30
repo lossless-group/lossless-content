@@ -7,7 +7,7 @@ for_clients:
   - Alpha Partners
   - Humain
 date_created: 2026-10-11
-date_modified: 2026-11-06
+date_modified: 2026-11-27
 site_uuid: 786d6bab-c372-44c0-921f-c8e4893f0f3a
 publish: true
 title: Durance AI
@@ -56,9 +56,9 @@ It is not clearly positioned for general-purpose cloud AI workloads, consumer ch
 
 - **[BrainChip Akida](https://brainchip.com/)** — neuromorphic edge-AI technology for low-power inference.
 - **[Sony IMX500](https://www.sony-semicon.com/)** — image sensors with integrated AI processing.
-- **[Qualcomm RB5](https://www.qualcomm.com/)** — robotics platform combining edge compute, vision, and connectivity.
+- **[Qualcomm RB5](https://www.qualcomm.com/)** — [[organizations/Qualcomm|Qualcomm]] — robotics platform combining edge compute, vision, and connectivity.
 - **[NVIDIA Jetson](https://www.nvidia.com/)** — embedded GPU platforms for robotics and edge AI.
-- **[Intel Movidius](https://www.intel.com/)** — low-power vision-processing hardware for edge applications.
+- **[Intel Movidius](https://www.intel.com/)** — [[organizations/Intel|Intel]] — low-power vision-processing hardware for edge applications.
 
 ## Competitor Table
 

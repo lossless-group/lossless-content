@@ -30,7 +30,7 @@ https://youtu.be/4RVAO9WdbkY?si=MBZ24qIhiPuQdb83
 Agent-Reach is a read-only CLI that gives coding agents structured access to internet sources that ordinary web search and page readers often cannot reach, including social platforms, video transcripts, Chinese platforms, job listings, and GitHub issues. [^uz36c6] It uses a uniform command model across channels and supports agents such as Claude Code, Codex, Hermes Agent, and OpenClaw. [^uz36c6]
 
 - **Multi-platform search and reading:** Supports web, [[Sources/Media/YouTube|YouTube]], GitHub, Bilibili, V2EX, [[organizations/Reddit|Reddit]], X, [[organizations/LinkedIn|LinkedIn]], Xiaohongshu, Xueqiu, Facebook, and Instagram channels. [^uz36c6]
-- **[[concepts/Explainers for AI/Structured Outputs|Structured Outputs]]:** Returns platform content in structured [[projects/Emergent-Innovation/Standards/JSON|JSON]] for agent consumption. [^cin8c2]
+- **[[concepts/Explainers for AI/Structured Outputs|Structured Outputs]]:** Returns platform content in structured [[Sources/Standards-and-Specs/JSON|JSON]] for agent consumption. [^cin8c2]
 - **Uniform CLI:** Uses commands such as `agent-reach <channel> <action> [args]` and `agent-reach read <url>`. [^cin8c2]
 - **Video and podcast transcription:** Provides subtitles or speech-to-text through YouTube tooling and optional Groq or OpenAI keys. [^uz36c6] [^cin8c2]
 - **Authenticated browsing:** Uses a dedicated background browser for sites requiring sessions and can copy an existing Chrome login. [^uz36c6]

@@ -11,7 +11,7 @@ og_site_name: Snapline
 og_type: website
 og_last_fetch: 2026-11-03T21:53:38.999Z
 date_created: 2026-11-03
-date_modified: 2026-11-03
+date_modified: 2026-11-27
 site_name: Snapline
 for_clients:
   - FullStackVC
@@ -27,6 +27,9 @@ cf_last_run_model: Perplexity sonar-pro
 tags:
   - Apple-Ecosystem
   - Desktop-Apps
+  - Creative-Tools
+  - Screen-Recorders
+  - Screenshot-Takers
 ---
 
 # Value Proposition & Features
@@ -47,7 +50,7 @@ Snapline is a native macOS capture toolkit focused on local, subscription-free w
 ## Category, Market Size, and Category Growth
 
 Snapline appears to operate in the **macOS screenshot, screen-recording, annotation, OCR, and visual-communication software** categories, based on its feature set. [^31upl2] [^8vox9p] [^3394zq] No credible analyst, consulting, or financial-journalism estimate for Snapline’s addressable market or category growth was found in the returned results.
-\
+
 # Competitive Landscape
 
 ## Who it's for, who it's not for

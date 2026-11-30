@@ -548,7 +548,7 @@ Waymo was founded in 2009 as [[organizations/Google|Google]]’s self-driving-ca
 - GV (Google Ventures) [^F1]
 - [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Kleiner Perkins|Kleiner Perkins]] [^F1]
 - Magna International [^F3] [^F5]
-- [[Mubadala Capital]] [^F1]
+- [[vertical-toolkits/Alternatives/Mubadala Capital]] [^F1]
 - Mubadala Investment Company [^F3] [^F5]
 - Perry Creek Capital [^F1] [^F2] [^F3] [^F4]
 - [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Sequoia Capital|Sequoia Capital]] [^F1]

@@ -43,9 +43,9 @@ for_clients:
 
 ## Value Proposition & Features
 
-Context.dev provides a managed web-data [[Vocabulary/Application Programming Interface|APIs]] for AI agents and LLM pipelines: it retrieves web pages, renders JavaScript, crawls sites, and returns LLM-ready Markdown or structured [[projects/Emergent-Innovation/Standards/JSON|JSON]] through one interface. [^rbz9lm] It also supports browser actions, MCP, REST APIs, and SDK-based integrations for applications and data pipelines. [^l0qenp]
+Context.dev provides a managed web-data [[Vocabulary/Application Programming Interface|APIs]] for AI agents and LLM pipelines: it retrieves web pages, renders JavaScript, crawls sites, and returns LLM-ready Markdown or structured [[Sources/Standards-and-Specs/JSON|JSON]] through one interface. [^rbz9lm] It also supports browser actions, MCP, REST APIs, and SDK-based integrations for applications and data pipelines. [^l0qenp]
 
-- **Scraping:** Returns [[projects/Emergent-Innovation/Standards/Markdown|Markdown]], [[Tooling/Software Development/Programming Languages/HTML|HTML]], images, screenshots, or [[projects/Emergent-Innovation/Standards/JSON|JSON]] from a URL. [^6gkbf3]
+- **Scraping:** Returns [[projects/Emergent-Innovation/Standards/Markdown|Markdown]], [[Tooling/Software Development/Programming Languages/HTML|HTML]], images, screenshots, or [[Sources/Standards-and-Specs/JSON|JSON]] from a URL. [^6gkbf3]
 - **JavaScript rendering:** Handles dynamic pages without requiring users to operate their own browser infrastructure. [^6gkbf3]
 - **Browser actions:** Supports ordered click, type, wait, and scroll operations on rendered pages. [^l0qenp]
 - **Crawling:** Synchronously crawls up to 500 pages with controls for page count, depth, paths, and time limits. [^6gkbf3]

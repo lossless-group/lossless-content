@@ -1,7 +1,7 @@
 ---
 url: https://claude.com/product/claude-code
 date_created: 2025-03-08
-date_modified: 2026-11-19
+date_modified: 2026-11-26
 product_of: "[[Tooling/AI-Toolkit/Model Producers/Anthropic|Anthropic]]"
 og_image: https://cdn.sanity.io/images/4zrzovbb/claude-com/6c36adaaf60ecdde313a93ad255eef573ea4de97-1200x630.jpg?rect=0,2,1200,627&w=1200&h=627&fit=crop
 tags:
@@ -60,6 +60,10 @@ Claude Code’s core workflow is built around **codebase understanding**, **file
 - **[[concepts/Explainers for AI/Model Context Protocol|MCP]] integrations** for external tools and services such as [[Tooling/Software Development/Developer Experience/Jira|Jira]], [[Tooling/Software Development/Developer Experience/DevTools/Confluence|Confluence]], and [[Tooling/Software Development/Developer Experience/GitHub|GitHub]]. [^u2cce2]
 - **[[projects/Emergent-Innovation/Standards/OAuth|OAuth]]-connected workflows** for persistent access to integrated services. [^u2cce2]
 - **[[concepts/Explainers for AI/Agent Skills|Agent Skills]] / reusable workflows** are discussed in the broader Claude Code ecosystem as Markdown-based playbooks for on-demand task execution. [^hbu5c0]
+
+### Claude in Chrome
+
+![Claude in Chrome_Screenshot--2026-11-21 at 11.45.59 PM.png](https://i.imgur.com/ECnVCjm.png)
 
 ## Product Roadmap / Announcements
 

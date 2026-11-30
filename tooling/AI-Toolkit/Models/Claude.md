@@ -8,7 +8,7 @@ og_screenshot_url: https://ik.imagekit.io/xvpgfijuw/uploads/lossless/screenshots
 jina_last_request: 2025-03-09T06:45:06.973Z
 jina_error: Error occurred
 og_last_fetch: 2025-09-05T13:13:45.574Z
-date_modified: 2026-11-23
+date_modified: 2026-11-27
 date_created: 2025-03-30
 tags:
   - AI-Toolkit
@@ -24,6 +24,8 @@ og_favicon: https://ik.imagekit.io/xvpgfijuw/lossless-content-embeds/appIcon__Cl
 Models by [[Anthropic]].
 
 [[concepts/Explainers for AI/Conversational AI|Conversational AI]]
+
+https://youtu.be/6sZAZaQ5SNU?si=pJBC5VAuynGFqTB-
 
 https://youtu.be/Q3uuE2adUT8?si=M3emLwNvgflZ-QQz
 

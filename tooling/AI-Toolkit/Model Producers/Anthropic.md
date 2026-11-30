@@ -24,7 +24,7 @@ augmented_with: "[[organizations/Perplexity AI|Perplexity AI]]"
 github_profile_url: https://github.com/anthropics
 ---
 
-[[Tooling/AI-Toolkit/Models/Claude|Claude]], [[Haiku]]
+[[Tooling/AI-Toolkit/Models/Claude|Claude]], [[Tooling/AI-Toolkit/Models/Haiku]]
 [[concepts/Explainers for AI/Agent Skills|Agent Skills]]
 [[concepts/Explainers for AI/Model Context Protocol|Model Context Protocol]]
 [[concepts/Explainers for AI/Constitutional AI|Constitutional AI]]
