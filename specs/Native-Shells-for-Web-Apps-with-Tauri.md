@@ -8,7 +8,7 @@ date_authored_current_draft: 2026-12-01
 date_authored_final_draft:
 date_first_published:
 date_last_updated:
-at_semantic_version: 0.0.0.1
+at_semantic_version: 0.0.0.2
 categories:
   - Open Specifications
 category: Open-Specification
@@ -60,7 +60,7 @@ auth_popups:               # sign-in flows allowed to open as in-app windows
   - https://accounts.google.com/
   - https://github.com/login/oauth/
 icon: auto                 # fetch the site's icon, or a path to a .png/.icns
-engine: system             # system | chromium | servo
+engine: system             # system | chromium | servo | ladybird
 window: { width: 1400, height: 900, remember: true }
 hotkey: Ctrl+Alt+P         # bring Plane to the front from anywhere
 inject:
@@ -108,8 +108,26 @@ Tauri talks to the web engine through a pluggable runtime, so the engine can be 
 | **System** (default) | The OS engine through Tauri's `wry`: WebKit (WKWebView) on macOS, WebView2 (Chromium) on Windows, WebKitGTK on Linux | Most sites. Tiny apps, native scrolling, text and media keys on macOS | Behaves like Safari on macOS, so a site that only tests in Chrome may break. Weak WebRTC on Linux. No browser extensions |
 | **Chromium** | The Chromium Embedded Framework through `tauri-runtime-cef`, published as a 3.0 alpha with the Tauri 3 alphas in September 2026 | Sites that need Chrome behavior: video calls, WebRTC on Linux, codecs, Chrome-only features | Each app grows by well over 100 MB. Alpha quality. H.264 and AAC need a custom Chromium build |
 | **Servo** | The Rust engine from Mozilla's research, embedded through Verso and `tauri-runtime-verso` | Watching, and testing an open, Rust-native engine | Experimental. Many real sites won't render correctly yet |
+| **Ladybird** | The independent engine from the Ladybird Browser Initiative, written from scratch. First downloadable alpha on 2026-11-23 | A Chromium alternative that isn't Chromium or WebKit, under a permissive license | Alpha: some sites break and it crashes. macOS and Linux only. No embedding API and no Tauri runtime yet |
 
-The question "might we need an open-source browser inside?" comes down to this table. For Plane and GitHub, the system engine should do. GitHub supports Safari, and Plane is a standard modern web app, so WKWebView on macOS is a reasonable start. Chromium is the fallback for any site that misbehaves, and Servo is the long-term hope for an engine we control end to end. [[Ladybird]] is another open engine to watch, though it doesn't yet offer an embedding API.
+The question "might we need an open-source browser inside?" comes down to this table. For Plane and GitHub, the system engine should do. GitHub supports Safari, and Plane is a standard modern web app, so WKWebView on macOS is a reasonable start. Chromium is the fallback for any site that misbehaves, and Servo and Ladybird are the long-term hopes for an engine that belongs to no browser company.
+
+### Ladybird instead of Chromium?
+
+[[Ladybird]] is the most interesting alternative to Chromium. It is a complete new engine (HTML, CSS, layout, JavaScript, WebAssembly) owned by a nonprofit, not forked from WebKit or Chromium. Its October 2026 update reported Web Platform Tests results ahead of Safari Technology Preview, and its first alpha shipped on November 23, 2026. It is further along on real sites than Servo.
+
+Three things stand in the way today:
+
+- **No way to embed it.** Ladybird ships as a browser, not a library. Nothing like WebView2 or CEF exists for it, and there is no Tauri runtime. Someone would have to write `tauri-runtime-ladybird`.
+- **Alpha quality.** The project says some sites won't work and it will sometimes crash. Plane and GitHub are heavy JavaScript apps, so a shell that crashes is worse than a browser tab.
+- **Weight.** It runs as several processes (a hub, a compositor, request servers, media and video decoders, and one web content process per page). It is not yet lighter than Chromium, and every shell would carry its own copy.
+
+There is a promising route in, though. Ladybird's own windows (AppKit on macOS, Qt on Linux) are thin front ends over a shared library, LibWebView, which drives those engine processes. A shell could do the same in one of two ways:
+
+1. **A Tauri runtime over LibWebView.** Write `tauri-runtime-ladybird`, the way `tauri-runtime-verso` wraps Servo. The shell keeps Tauri's windows, menus, tray, updater and manifest. This is the cleanest fit with this spec, and the most work.
+2. **A stripped Ladybird front end per site.** Skip Tauri for these shells. Fork Ladybird's AppKit front end, remove the tabs and address bar, and add the manifest features (scope, session, hotkey, badges). Less glue, but we would maintain a fork of a fast-moving browser's UI.
+
+**Recommendation:** don't replace Chromium with Ladybird yet. Keep the system engine as the default and Chromium as the fallback. Add Ladybird as an experiment once it offers a supported embedding API or reaches beta. Until then, run Plane and GitHub in the Ladybird alpha now and then, and record what breaks, so we know when it's ready.
 
 ***
 
@@ -129,6 +147,7 @@ The question "might we need an open-source browser inside?" comes down to this t
 2. **Write the generator.** A small Tauri template plus a CLI that reads `shells/*.yaml` and builds one app per manifest. Use the system engine only. Cover requirements 1 to 3, 5, 7, 8 and 12.
 3. **Add the native extras.** Global hotkeys, menu bar mode, badges, the link router and injected styles.
 4. **Add engine choice.** Wire in `tauri-runtime-cef` behind `engine: chromium` once it stabilizes, and keep `engine: servo` as an experiment.
+5. **Try Ladybird.** When Ladybird offers an embedding API or reaches beta, prototype `engine: ladybird`, by writing a Tauri runtime over LibWebView or by forking its AppKit front end.
 
 ## Open questions
 
@@ -137,4 +156,5 @@ The question "might we need an open-source browser inside?" comes down to this t
 3. **Passkeys and hardware keys.** Do WebAuthn sign-ins work in each engine inside a Tauri window? GitHub relies on them.
 4. **Signing and distribution.** Shells built locally can be self-signed. Sharing them with a team means Apple notarization. Do we sign them, or does each person build their own from the manifests?
 5. **Many shells, one engine.** Ten Chromium shells means ten copies of Chromium. Is there a way to share one runtime across shells, as Tauri has said it plans to install and manage Verso once per machine?
-6. **Where it lives.** Does the generator belong in `ai-labs/` as its own repo, with the manifests in each person's dotfiles?
+6. **Ladybird's embedding plans.** Does the Ladybird project intend to support embedding at all, and would it accept a stable LibWebView API upstream? Ask before building a runtime on internals that change every week.
+7. **Where it lives.** Does the generator belong in `ai-labs/` as its own repo, with the manifests in each person's dotfiles?
