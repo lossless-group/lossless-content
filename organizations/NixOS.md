@@ -6,7 +6,7 @@ tags:
   - Dev-Ops-Tools
   - DevOps
 date_created: 2024-10-01
-date_modified: 2026-08-21
+date_modified: 2026-12-02
 og_title: Nix & NixOS | Declarative builds and deployments
 og_description: Nix is a tool that takes a unique approach to package management and system configuration. Learn how to make reproducible, declarative and reliable systems.
 og_image: https://nixos.org/apple-touch-icon.png
@@ -20,8 +20,10 @@ cf_last_run_model: Perplexity sonar-pro
 
 [[organizations/NixOS|NixOS]] (https://nixos.org/) was created by [[Eelco Dolstra]] in 2003
 
+[[concepts/Explainers for Tooling/Virtualization Platforms|Virtualization Platforms]]
+
 [[Vocabulary/Linux Distributions|Linux Distro]]
-[[Vocabulary/Ephemeral Environments|Ephemeral Environment]]
+[[Vocabulary/Ephemeral Environments|Ephemeral Environments]]
 
 
 https://youtu.be/4sypfTBuEbA?si=QSyVCOVkBw3qgDoK

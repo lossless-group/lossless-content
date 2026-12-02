@@ -1,7 +1,7 @@
 ---
 url: https://www.gse.harvard.edu
 date_created: 2026-05-07
-date_modified: 2026-05-28
+date_modified: 2026-11-30
 og_title: Harvard Graduate School of Education
 og_description: The mission of the Harvard Graduate School of Education is to prepare education leaders and innovators who will change the world by expanding opportunities and outcomes for learners everywhere. We’re an institution committed to making the broadest impact possible, putting powerful ideas and evidence-based research into practice.
 og_image: https://www.gse.harvard.edu/sites/default/files/2023-06/gutmanwelcome.jpg
@@ -11,6 +11,7 @@ og_published: 2026-05-07T04:53:57.000Z
 og_last_fetch: 2026-05-07T04:54:00.317Z
 aliases:
   - Havard GSE
+  - GSE
 parent_org: "[[organizations/Harvard University|Harvard University]]"
 site_uuid: 0eb10120-af34-47e1-a0b6-3961c7e65f45
 publish: true

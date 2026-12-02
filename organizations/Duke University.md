@@ -17,4 +17,4 @@ slug: duke-university
 at_semantic_version: 0.0.0.1
 ---
 [[Ynteract]]
-[[Katelyn Donnely]]
+[[Sources/People/Katelyn Donnely]]

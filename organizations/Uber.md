@@ -10,7 +10,7 @@ slug: uber
 tags:
   - Influential-Organizations
 ---
-[[The Share Economy]]
+[[concepts/The Share Economy]]
 [[Ride-Hail]]
 [[Vocabulary/The Gig Economy|The Gig Economy]]
 
