@@ -17,4 +17,4 @@ slug: savano-capital-partners
 at_semantic_version: 0.0.0.1
 linkedin_url: "https://www.linkedin.com/company/brownsavano-direct-capital-partners/"
 ---
-[[Secondaries]]
+[[vertical-toolkits/Alternatives/Secondaries]]
