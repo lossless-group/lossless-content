@@ -9,13 +9,17 @@ og_type: website
 og_last_fetch: 2026-07-01T22:14:33.481Z
 site_name: Aside
 date_created: 2026-07-01
-date_modified: 2026-07-07
+date_modified: 2026-12-02
 tags:
   - AI-Browsers
   - Web-Browsers
   - Browser-Automation
   - AI-Native
   - Check-It-Out
+  - AI-Toolkit
+  - Local-First
+  - Best-in-Class
+  - Lossless-Toolkit
 site_uuid: a504e275-730a-4713-addc-347aa365270f
 publish: true
 title: Aside
@@ -23,12 +27,20 @@ slug: aside
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-07-07T04:22:20.458Z
 cf_last_run_model: Perplexity sonar-pro
+changelog_url: https://docs.aside.com/changelog/native
+for_clients:
+  - Lossless
+  - FullStackVC
+  - AI-Camp
 ---
 [[Vocabulary/Web Browsers|Web Browser]]
+[[concepts/Data Augmentation Workflows|Data-Augmenters]]
+https://docs.aside.com/changelog/native
+
 
 # Value Proposition & Features
 
-Aside is an **AI-powered Chromium browser** designed to “get complex work done across your websites, accounts, and history,” shifting the browser from a passive viewer into an active agent that performs multi-step tasks for you. [^kvtso5] [^fbt213] [^39ovma] It embeds an agent that can read pages, control the cursor, fill forms, download files, and maintain long-lived context and memory across tasks, with a local‑first privacy stance. [^vt8xyn] [^2yfk5e] [^uymwq9]
+Aside is an **AI-powered [[Chromium]] browser** designed to “get complex work done across your websites, accounts, and history,” shifting the browser from a passive viewer into an active agent that performs multi-step tasks for you. [^kvtso5] [^fbt213] [^39ovma] It embeds an agent that can read pages, control the cursor, fill forms, download files, and maintain long-lived context and memory across tasks, with a local‑first privacy stance. [^vt8xyn] [^2yfk5e] [^uymwq9]
 
 ### Core product features (2–3 sentences each)
 
@@ -44,7 +56,7 @@ Aside for Researchers lets users collect sources, verify claims, capture pricing
 **Pricing and market snapshot automation**  
 Aside can open multiple pricing pages, capture screenshots, extract plan names and limits, cite URLs, and flag sales-gated plans to create a structured plan table and market snapshot. [^oa0q24] It keeps track of last-checked dates and highlights changed or missing claims and stale screenshots for ongoing monitoring. [^oa0q24]
 
-**Local-first privacy and data handling**  
+**[[concepts/Explainers for Tooling/Local-First Applications|Local-First]] privacy and data handling**  
 Aside describes itself as **local-first**, with account, billing, analytics, support, feedback, sync, and hosted AI models configured to minimize external exposure. [^vt8xyn] It states “We do not sell your personal information for money” and limits sharing to vendors that help run the services, including hosting, analytics, payments, AI model providers, and content processing. [^vt8xyn]
 
 **Activity and history recall**  

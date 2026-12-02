@@ -16,4 +16,4 @@ tags:
   - Cloud-Infrastructure
 ---
 
-[[Virtual Private Networks]]
+[[concepts/Explainers for Tooling/Virtual Private Networks]]

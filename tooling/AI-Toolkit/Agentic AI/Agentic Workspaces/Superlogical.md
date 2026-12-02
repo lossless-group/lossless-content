@@ -34,7 +34,7 @@ cf_last_run_retrieval: 2026-11-17T20:52:54.320Z
 [[Sources/People/Mitchell Hashimoto|Mitchell Hashimoto]]
 
 [[Tooling/Software Development/Developer Experience/Ghostty|Ghostty]]
-[[Rex]]
+[[Tooling/Software Development/Developer Experience/DevTools/Rex]]
 
 ## Value Proposition & Features
 

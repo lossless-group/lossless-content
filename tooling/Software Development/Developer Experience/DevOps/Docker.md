@@ -9,7 +9,7 @@ og_screenshot_url: https://ik.imagekit.io/xvpgfijuw/uploads/lossless/screenshots
 jina_last_request: 2025-03-09T06:45:09.462Z
 jina_error: Error occurred
 og_last_fetch: 2025-06-05T20:00:13.485Z
-date_modified: 2026-11-15
+date_modified: 2026-12-02
 date_created: 2025-03-30
 tags:
   - Software-Development
@@ -36,6 +36,8 @@ https://youtu.be/wowLWDe3vL4?is=JQxWc63zYsN7Ak5o
 https://youtu.be/aZ_y2M2OuEA?is=vhrekWKQeS2AHyoO
 
 https://youtu.be/-8EDhm6mpsQ?is=0hT3CpizW3joZemQ
+
+https://youtu.be/ZZ10b63xnQc?is=ycsSYUjdhNQO_XGX
 
 [[Tooling/Software Development/Developer Experience/DevOps/ContainerD|ContainerD]]
 [[Tooling/Software Development/Cloud Infrastructure/Podman|Podman]]
@@ -77,10 +79,10 @@ Core product features (2–3 sentences each):
 - **Volume & Configuration Management**  
   Docker allows mounting host directories into containers using the `--volume` flag to persist logs, data, or configuration outside the container filesystem. [^88n32c] It also supports environment variables (`--env`) to inject configuration like credentials and license keys at runtime without baking them into images. [^88n32c]
 
-- **Restart Policies & Lifecycle Control**  
+- **Restart Policies & [[concepts/Software Development Lifecycle|Software Development Lifecycle]] Control**  
   When running containers, Docker supports restart policies like `--restart always` to automatically restart services if they stop, providing basic fault tolerance on a single host. [^88n32c] [^4jdw8x] Containers can be started, stopped, and removed (`docker stop`, `docker start`, `docker rm`), giving fine‑grained control over the runtime lifecycle. [^88n32c]
 
-- **Multi‑platform Support (including ARM)**  
+- **Multi‑platform Support (including [[Sources/Standards-and-Specs/ARM|ARM]])**  
   Docker supports pulling and running images for specific platforms, including ARM (`--platform linux/arm64`), which is useful for running the same workloads across diverse hardware such as x86 servers and ARM laptops or devices. [^88n32c] This expands the portability of containerized workloads beyond a single CPU architecture. [^88n32c]
 
 Priority feature bullets (5–8):

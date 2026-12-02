@@ -92,7 +92,7 @@ As of September 11, 2026,
 - **2026‑09‑01 – “What’s New with ThoughtSpot” updates:** Smarter SpotterModel, Spotter Instructions for controllable agent personas, and ad‑hoc analyses with CSV uploads announced on the Agentic Analytics Platform page. [^fym1oj] [^h7xthy]  
 - **2026‑08‑31 – Spotter Semantics press coverage:** Launch of Spotter Semantics as a semantic layer that unifies metric definitions for self‑service BI and agentic analytics. [^yprp1t] [^zl3ysf] [^sk0vhi]  
 - **2026‑08‑25 – Agentic Analytics Playbook 2026:** On‑demand event highlighting latest product ideas and a “three‑play” framework for building agentic enterprises on ThoughtSpot. [^9n9wvu] [^c89ni3]  
-- **2026‑08‑21 – [[Gartner Magic Quadrant]] 2026 announcement:** ThoughtSpot announced as a **Leader** in the 2026 Gartner Magic Quadrant for Analytics & BI, alongside launches of BI agent suite (SpotterViz, SpotterModel, SpotterCode, Spotter 3), ThoughtSpot MCP server, and ThoughtSpot Embedded. [^xec567] [^qc97uy] [^sk0vhi]  
+- **2026‑08‑21 – [[concepts/Gartner Magic Quadrant]] 2026 announcement:** ThoughtSpot announced as a **Leader** in the 2026 Gartner Magic Quadrant for Analytics & BI, alongside launches of BI agent suite (SpotterViz, SpotterModel, SpotterCode, Spotter 3), ThoughtSpot MCP server, and ThoughtSpot Embedded. [^xec567] [^qc97uy] [^sk0vhi]  
 - **2026‑06‑05 – Deepened Snowflake AI & semantics integration:** IT Brief reports enhanced Snowflake integration to keep analytics and AI inside Snowflake’s security boundary and reduce mismatched business definitions. [^t248a9] [^tkzzv3]  
 - **2026‑03‑19 – Spotter for Industries rollout:** Sector‑tuned Spotter AI agents launched to embed domain rules and context for industry‑specific analytics. [^t248a9] [^1740hk]
 

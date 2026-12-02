@@ -153,7 +153,7 @@ Mutiny is **not** a fit for teams seeking a traditional website‑personalizatio
 
 ## Viable Alternatives
 
-- **[[Abmatic AI]]** – Focuses on account‑based personalization, intent‑driven ads, and website personalization; positioned as a replacement for Mutiny in classic personalization use cases and as a different category for GTM content generation. [^fvy93h] [^rz1p3p] [^ew3ce2]  
+- **[[Tooling/Enterprise Jobs-to-be-Done/Abmatic AI]]** – Focuses on account‑based personalization, intent‑driven ads, and website personalization; positioned as a replacement for Mutiny in classic personalization use cases and as a different category for GTM content generation. [^fvy93h] [^rz1p3p] [^ew3ce2]  
 - **[[Folloze]]** – ABM experience platform that builds boards/microsites and campaign assets; now more directly comparable to Mutiny’s GTM asset generation than to on‑site personalization. [^ew3ce2] [^j21xnh]  
 - **[[VWO]] / [[Tooling/Enterprise Jobs-to-be-Done/Optimizely|Optimizely]] Personalization** – Traditional web personalization and experimentation tools for teams that still need live on‑site testing, targeting, and CRO rather than agentic GTM asset generation. [^05j93l] [^c0qcx0] [^pbddy2]  
 - **Demandbase / [[Tooling/Enterprise Jobs-to-be-Done/6sense|6sense]]** – [[concepts/Explainers for Tooling/ABM Platforms|ABM Platforms]] with strong intent data and account identification, sometimes paired with website personalization but not focused on GTM content asset generation like Mutiny. [^9l8ir8] [^7qtcw8] [^1qlp3i]  
