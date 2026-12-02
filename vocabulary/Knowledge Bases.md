@@ -1,13 +1,18 @@
 ---
-date_modified: 2026-10-10
+date_modified: 2026-12-02
 site_uuid: 63b5909a-4af4-4dc2-9455-e2f9a811ced5
 date_created: 2025-04-06
-aliases: ["Knowledge Base"]
+aliases:
+  - Knowledge Base
+  - knowledge-base
+  - knowledge-bases
 publish: true
 title: Knowledge Bases
 slug: knowledge-bases
 at_semantic_version: 0.0.1.1
-tags: [Knowledge-AI, Knowledge-Bases]
+tags:
+  - Knowledge-AI
+  - Knowledge-Bases
 authors:
   - Michael Staton
 augmented_with: Perplexity AI

@@ -72,7 +72,7 @@ Scenario forecasting develops or compares several plausible futures rather than 
 - **Adjacent terms**: [[Market Sizing]]
 - **Adjacent terms**: [[concepts/Technology Adoption Curves|Technology Adoption]]
 - **Adjacent terms**: [[concepts/Demand Planning|Demand Planning]]
-- **Adjacent terms**: [[Prediction Markets]]
+- **Adjacent terms**: [[vertical-toolkits/FinTech/Prediction Markets]]
 - **Adjacent terms**: [[Strategic-planning]]
 
 # Usage in Practice

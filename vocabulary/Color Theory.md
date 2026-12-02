@@ -80,7 +80,7 @@ In marketing, color theory is applied to how visual color choices influence atte
   - [[Color psychology]]
   - [[Accessibility]]
   - [[User experience]]
-  - [[Visual Hierarchy]]
+  - [[concepts/Visual Hierarchy]]
 
 ## Usage in Practice
 

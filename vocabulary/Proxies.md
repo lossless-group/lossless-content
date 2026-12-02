@@ -75,7 +75,7 @@ The word **proxy** is an older term for representation or agency; its innovation
 
 - **Synonyms**: **intermediary** emphasizes a relay between parties; **代理/agent** emphasizes acting on someone’s behalf; **stand-in** emphasizes substitution; **surrogate metric** emphasizes indirect measurement.
 - **Antonyms**: **direct measurement** captures the target outcome itself; **origin connection** reaches the destination without an intermediary; **ground truth** refers to the underlying reality rather than an approximation.
-- **Adjacent terms**: [[reverse-proxy]], [[forward-proxy]], [[Vocabulary/API Gateways|API Gateway]]
+- **Adjacent terms**: [[concepts/Explainers for Tooling/Reverse-Proxy]], [[forward-proxy]], [[Vocabulary/API Gateways|API Gateway]]
 - 
 
 # Usage in Practice

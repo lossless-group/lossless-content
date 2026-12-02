@@ -82,7 +82,7 @@ An influencer-investor combines a public audience with direct financial particip
   - **Unknown commentator** — expresses opinions without meaningful reach, credibility, or decision impact.
 
 - **Adjacent terms**:
-  - [[Thought Leadership]]
+  - [[concepts/Thought Leadership]]
   - [[Venture Capital]]
   - [[concepts/Early Adopters|Early Adopters]]
   - [[concepts/Category Design|Category Creation]]

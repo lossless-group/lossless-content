@@ -1,6 +1,6 @@
 ---
 date_created: 2025-08-28
-date_modified: 2026-11-17
+date_modified: 2026-12-02
 aliases:
   - Linux Distribution
   - Linux Distros
@@ -31,7 +31,7 @@ https://youtu.be/HOYA-yOt1yA?si=8C6cFS7q9YW1s3j5
 [[Tooling/Software Development/Developer Experience/Garuda Linux|Garuda Linux]]
 [[organizations/RedHat|RedHat]]
 [[organizations/Arch Linux|Arch Linux]]
-
+[[organizations/NixOS|NixOS]]
 
 ***
 > [!info] **Perplexity Query** (2025-08-28T17:53:31.444Z)

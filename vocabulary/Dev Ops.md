@@ -1,5 +1,5 @@
 ---
-date_modified: 2025-08-17
+date_modified: 2026-12-02
 site_uuid: 9c227dd1-f3a6-4f63-b5cd-37a15b64997e
 date_created: 2025-04-06
 aliases: [DevOps, Developer Operations]
@@ -17,7 +17,7 @@ https://youtu.be/scEDHsr3APg?si=4DXQ3uzIIMsG51w_
 
 https://youtube.com/shorts/DBEL1xjxr4o?si=sxedz41npK6BlgNk
 
-
+https://youtu.be/w0SQGCt-6Ro?is=RAL62lmnwkF7yraj
 
 ***
 > [!info] **Perplexity Query** (2025-08-17T13:55:29.183Z)

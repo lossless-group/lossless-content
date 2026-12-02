@@ -1,5 +1,5 @@
 ---
-date_modified: 2026-05-28
+date_modified: 2026-11-30
 site_uuid: c7534cce-c030-46da-8034-333d4c9712e2
 date_created: 2025-04-06
 publish: true
@@ -9,6 +9,9 @@ at_semantic_version: 0.0.1.1
 authors:
   - Michael Staton
 augmented_with: Perplexity AI
+tags:
+  - Frontier-Technology
+  - AI-Models
 ---
 
 https://youtu.be/YOKPo-I6cgs?si=MrKWxpTZNquixHgP
@@ -16,7 +19,12 @@ https://youtu.be/YOKPo-I6cgs?si=MrKWxpTZNquixHgP
 https://youtu.be/I69lAtA2pP0?si=WNktRofpMSSuOVIr
 
 
-[[organizations/Hellbender]]
+[[organizations/Hellbender|Hellbender]]
+
+[[Vocabulary/Computer Vision|Computer Vision]]
+[[concepts/Explainers for AI/Neural Networks|Neural Networks]]
+
+
 ***
 > [!info] **Perplexity Query** (2025-09-24T11:48:53.455Z)
 > **Question:**

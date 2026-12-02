@@ -2,10 +2,14 @@
 aliases:
   - API Gateway
   - API-gateways
+  - API-Gateway
 date_created: 2026-05-09
-date_modified: 2026-11-30
+date_modified: 2026-12-02
 cf_last_run: 2026-05-10T03:03:00.015Z
 cf_last_run_model: Perplexity sonar-pro
+for_clients:
+  - Laerdal
+  - AI-Camp
 ---
 
 # Defining and Describing API Gateways
@@ -55,7 +59,7 @@ _A basic proxy server that routes HTTP requests to backends without advanced API
 - Calling a basic Kubernetes Ingress an "API Gateway"—better suited: [[Ingress Controller]], as it lacks protocol translation or analytics. [^mso143]
 - Treating AWS API Gateway as a general-purpose tool outside serverless—better suited: [[Serverless API Layer]], given its "$3.50 per million API calls" AWS-centric pricing. [^3rxlfv]
 - Equating it with full service meshes like Linkerd—better suited: [[Service Mesh]], which focuses on east-west traffic, not client-facing north-south. [^9a15u0]
-- Using for non-API traffic like raw TCP—better suited: [[Load Balancers]], missing application-layer policies. [^mso143]
+- Using for non-API traffic like raw TCP—better suited: [[Vocabulary/Load Balancers]], missing application-layer policies. [^mso143]
 
 
 ***
