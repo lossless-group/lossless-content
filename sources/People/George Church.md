@@ -49,7 +49,7 @@ https://genetics.hms.harvard.edu/faculty-staff/george-church
 
 - Church demonstrates how **platform technologies** can compound across sectors: sequencing methods can enable diagnostics, data platforms, synthetic biology, and therapeutics rather than serving only one product category.[1][2]
 - His career links research breakthroughs to venture creation, including companies in genomics, diagnostics, synthetic biology, and therapeutics.[1]
-- The Personal Genome Project makes [[Platform Thinking]] concrete by treating genomic data infrastructure as an ecosystem resource rather than a closed laboratory asset.[1] 
+- The Personal Genome Project makes [[concepts/Platform Thinking]] concrete by treating genomic data infrastructure as an ecosystem resource rather than a closed laboratory asset.[1] 
 - His work exposes the governance layer of frontier innovation: privacy, biosafety, biosecurity, and public participation become design constraints alongside technical performance.[1]
 - His research offers a useful mental model for [[concepts/Convergence]]: biology, computation, automation, data infrastructure, and entrepreneurship reinforce one another.[2][6]
 

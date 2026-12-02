@@ -7,7 +7,7 @@ at_semantic_version: 0.0.0.1
 aliases:
   - RCS
 date_created: 2026-11-27
-date_modified: 2026-11-27
+date_modified: 2026-12-01
 tags:
   - Open-Standards
   - Open-Specifications
@@ -15,7 +15,7 @@ cf_last_run: 2026-11-27T21:18:02.131Z
 cf_last_run_model: Perplexity sonar-pro
 ---
 [[concepts/Omnichannel Marketing|Omnichannel Marketing]]
-[[Unified Messaging]]
+[[concepts/Explainers for Tooling/Unified Messaging|Unified Messaging]]
 
 
 **RCS (Rich Communication Services)** is the upgraded standard for phone texting, meant to replace old SMS and MMS. It works through your carrier and phone number like regular texts, but it behaves more like a chat app such as WhatsApp or iMessage.
