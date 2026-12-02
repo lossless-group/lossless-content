@@ -1,9 +1,14 @@
 ---
-tags: [Agentic-Engineering, Context-Engineering, Context-Vigilance, State-of-the-Art, Explainers]
+tags:
+  - Agentic-Engineering
+  - Context-Engineering
+  - Context-Vigilance
+  - State-of-the-Art
+  - Explainers
 date_created: 2026-06-19
-date_modified: 2026-08-26
-cf_last_run: "2026-06-22T23:30:34.384Z"
-cf_last_run_model: "Perplexity sonar-pro"
+date_modified: 2026-12-02
+cf_last_run: 2026-06-22T23:30:34.384Z
+cf_last_run_model: Perplexity sonar-pro
 for_clients:
   - Param
   - Laerdal
@@ -11,7 +16,7 @@ for_clients:
   - Parslee
 site_uuid: d5980c23-fa25-46ad-b2b4-6322119eb249
 publish: true
-title: "Agent Harnesses"
+title: Agent Harnesses
 slug: agent-harnesses
 at_semantic_version: 0.0.1.1
 ---
@@ -33,7 +38,9 @@ https://youtu.be/H50xoAzNfB0?is=rRup6YuFn-I1f-Za
 :::
 
 [[concepts/Explainers for AI/Agentic Engineering|Agentic Engineering]]
-[[concepts/Explainers for AI/Loop Engineering]]
+[[concepts/Explainers for AI/Loop Engineering|Loop Engineering]]
+[[concepts/Explainers for AI/Harness Adapters]]
+[[concepts/Harness Engineering|Harness Engineering]]
 
 [[Tooling/AI-Toolkit/Agentic AI/Mem0|Mem0]]
 

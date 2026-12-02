@@ -51,7 +51,7 @@ A second origin stream comes from the formalization of modern configuration-focu
 
 # Best Real-World Examples
 
-- [HCL](https://developer.hashicorp.com/terraform/language) — [[HCL]] — a structured configuration language used by Terraform and related HashiCorp tools for infrastructure definitions. [^7vij7r] [^wyog7e] [^o1qetn]
+- [HCL](https://developer.hashicorp.com/terraform/language) — [[Hashi Configuration Language]] — a structured configuration language used by Terraform and related HashiCorp tools for infrastructure definitions. [^7vij7r] [^wyog7e] [^o1qetn]
 - [TOML](https://toml.io/en/) — [[TOML]] — a configuration format designed to be easy for humans to read and unambiguous for machines to parse. [^2q48id] [^9sgwqm]
 - [YAML](https://yaml.org/) — [[projects/Emergent-Innovation/Standards/YAML|YAML]] — a human-readable serialization language widely used for configuration files and structured deployment manifests. [^x7kfpk] [^9r85io] [^9csipq]
 - [INI](https://en.wikipedia.org/wiki/INI_file) — the classic sectioned configuration format that influenced later simple config syntaxes. [^9csipq]

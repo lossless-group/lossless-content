@@ -14,7 +14,7 @@ aliases:
 :::tool-showcase
 - [[Tooling/Software Development/Developer Experience/DevTools/tmux|tmux]]
 - [[Tooling/Software Development/Developer Experience/herdr|herdr]]
-- [[Rex]]
+- [[Tooling/Software Development/Developer Experience/DevTools/Rex]]
 - [[Tooling/Software Development/Developer Experience/TuiOS|TuiOS]]
 - [[Tooling/Software Development/Developer Experience/zellij|zellij]]
 :::

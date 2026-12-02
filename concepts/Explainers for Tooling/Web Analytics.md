@@ -5,7 +5,7 @@ title: Web Analytics
 slug: web-analytics
 at_semantic_version: 0.0.0.8
 date_created: 2025-01-02
-date_modified: 2026-06-03
+date_modified: 2026-12-02
 tags:
   - Web-Analytics
   - Digital-Marketing-Tools
@@ -13,12 +13,13 @@ aliases:
   - Digital-Marketing Analytics
   - digital-marketing analytics
 ---
- ![Web Analytics future trends or technology visualization](https://u-next.com/wp-content/uploads/2014/04/web-analytics.png)
 
 
 :::tool-showcase
 tag: Web-Analytics
 :::
+
+[[Vocabulary/Heatmaps|Heatmaps]]
 
 ***
 > [!info] **Perplexity Query** (2025-08-07T12:26:36.881Z)
@@ -62,7 +63,8 @@ However, there are challenges to consider. Data privacy regulations (such as GDP
 
 **Current State, Key Players, and Trends**
 
-Today, nearly all substantial digital businesses utilize web analytics platforms, with leading solutions including Google Analytics, Adobe Analytics, and Matomo. Many organizations now integrate analytics data across marketing automation, customer relationship management (CRM), and product management systems, increasing the depth of insight and fostering a culture of data-driven decision-making. [^fwj567] [^3d6xny]
+Today, nearly all substantial digital businesses utilize web analytics platforms, with leading solutions including Google Analytics, Adobe Analytics, and [[Tooling/Enterprise Jobs-to-be-Done/Matomo|Matomo]]. Many organizations now integrate analytics data across marketing automation, customer relationship management (CRM), and product management systems, increasing the depth of insight and fostering a culture of data-driven decision-making. [^fwj567] [^3d6xny]
+
 ![Web Analytics practical example or use case](https://jaro-website.s3.ap-south-1.amazonaws.com/2024/09/Benefits_of_Google_Analytics1.png)
 
 Recent trends spotlight advancements in real-time analytics, AI-driven insights, and user-centric privacy protections. Enhanced visualization tools and predictive analytics are empowering teams to anticipate visitor needs and optimize websites more proactively. Additionally, the rise of no-code and low-code solutions makes analytics more accessible to non-technical users.
@@ -106,7 +108,7 @@ Several state-of-the-art alternatives to Google Analytics offer unique features 
 
 ---
 
-**3. Clicky**
+**3. [[Clicky]]**
 - **What it does:** Real-time analytics platform with granular metrics, heatmaps, uptime monitoring, and event tracking. [^4exndg] [^3d6xny] Tracks pageviews, user paths, and conversions live.
 - **Differentiation:** Prioritizes privacy—does not collect personal or cookie-based data, simplifying GDPR compliance. Not open source, but designed for ease of use and legal compliance in strict regulatory environments.
 - **Open source / Self-hosted:** No (proprietary; hosted only). [^3d6xny]
@@ -123,7 +125,7 @@ Several state-of-the-art alternatives to Google Analytics offer unique features 
 
 ---
 
-**5. Fathom Analytics**
+**5. [[Tooling/Enterprise Jobs-to-be-Done/Fathom Analytics|Fathom Analytics]]**
 - **What it does:** Provides simple, privacy-centric analytics without cookies or personal data collection. Key features include a clean dashboard and easy compliance with privacy regulations.
 - **Differentiation:** Extremely lightweight, focuses on speed and privacy. Can be self-hosted (with an open source version available), but their main offering is a simple paid hosted service. [^4exndg]
 - **Open source / Self-hosted:** Yes, limited open source version for self-hosting; main version is hosted. [^4exndg]

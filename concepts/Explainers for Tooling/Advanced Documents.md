@@ -112,7 +112,7 @@ An early market entrant was [[Tooling/Productivity/Advanced Documents/Quip|Quip]
 In addition to the most prominent platforms, there are several **lesser-known advanced docs providers**, including:
 
 - **[[Tooling/Software Development/Lego-Kit Engineering Tools/Backend-as-a-Service/Airtable|Airtable]]:** Focuses on spreadsheet-database hybrids with customizable views and light automation.
-- **[[Slite]]:** Emphasizes a clean knowledge base and team wiki experience.
+- **[[Tooling/AI-Toolkit/Knowledge AI/Slite]]:** Emphasizes a clean knowledge base and team wiki experience.
 - **[[Tooling/Productivity/Advanced Documents/CraftDocs|CraftDocs]]:** Offers Apple-centric flexible docs with nested pages and database blocks.
 - **[[Tooling/Productivity/Fibery|Fibery]]:** Integrates docs with work management and flexible databases, particularly for product teams.
 - **[[Tooling/Software Development/Developer Experience/DevTools/Confluence|Confluence]]:** Atlassian’s collaboration-focused workspace, strong in documentation and team spaces.
