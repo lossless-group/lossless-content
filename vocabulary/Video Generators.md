@@ -1,5 +1,5 @@
 ---
-date_modified: 2026-11-06
+date_modified: 2026-12-03
 site_uuid: 658f5efe-a754-4404-a0f2-127c83cfa19c
 date_created: 2025-04-06
 aliases:
@@ -19,10 +19,16 @@ publish: true
 title: Video Generators
 slug: video-generators
 at_semantic_version: 0.0.0.1
+for_clients:
+  - Lossless
+  - Tonguc
 ---
 
 [[concepts/Explainers for AI/AI Avatars|AI Avatars]], 
 [[Computer-Generated Imagery]] 
+[[Runway Dev]]
+[[Tooling/AI-Toolkit/Generative AI/Runway|Runway]]
+
 
 https://youtu.be/M9qCWX2ldVs?si=rfIW0fNb0p3XujgV
 
@@ -176,7 +182,7 @@ Several innovative companies are leading the charge in AI-powered video generati
 
 #### **7. Colossyan**
 
-- **What It Offers:** [[Tooling/AI-Toolkit/Generative AI/Colossyan]] enables users to generate training and explainer videos with AI actors who deliver content in a natural way.
+- **What It Offers:** [[Tooling/AI-Toolkit/Generative AI/Colossyan|Colossyan]] enables users to generate training and explainer videos with AI actors who deliver content in a natural way.
 - **Key Features:**
     - AI actors with customizable scripts.
     - Multilingual voiceovers.

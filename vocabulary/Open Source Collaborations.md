@@ -8,7 +8,7 @@ aliases:
   - Open Source Projects
   - Open-source projects
 date_created: 2026-06-02
-date_modified: 2026-11-18
+date_modified: 2026-12-04
 tags: [Open-Source, Open-Source-Collaborations, Open-Source-Foundations]
 cf_last_run: "2026-11-18T21:32:57.047Z"
 cf_last_run_model: "Perplexity sonar-pro"
@@ -19,6 +19,12 @@ slug: open-source-collaborations
 at_semantic_version: 0.0.0.1
 ---
 [[Omarchy]]
+[[organizations/Arch Linux|Arch Linux]]
+[[Tooling/Software Development/Programming Languages/Rust|Rust]]
+[[Tooling/Software Development/Programming Languages/Python|Python]]
+[[Tooling/Software Development/Databases/SQLite|SQLite]]
+[[Tooling/Software Development/Databases/Postgres|Postgres]]
+[[organizations/The Linux Foundation|The Linux Foundation]]
 
 # Defining and Describing Open Source Collaborations
 

@@ -81,7 +81,7 @@ In design and entrepreneurship, wicked problems describe open-ended challenges a
 - **Adjacent terms**
   - [[Problem Framing]]
   - [[Vocabulary/Design Thinking|Design Thinking]]
-  - [[Systems Thinking]]
+  - [[concepts/Systems Thinking]]
   - [[Sources/Books/The Lean Startup|The Lean Startup]]
   - [[Stakeholder Mapping]]
   - [[Organizational Change]]

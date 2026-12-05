@@ -73,7 +73,7 @@ The term can refer to named algorithm families—such as quicksort, merge sort, 
   - [[Recommendation Systems]]
   - [[concepts/Explainers for Tooling/Databases|Databases]]
   - [[Database Indexing]]
-  - [[Data Structures]]
+  - [[Vocabulary/Data Structures]]
 
 # Usage in Practice
 

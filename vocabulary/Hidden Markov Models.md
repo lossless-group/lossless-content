@@ -2,7 +2,7 @@
 cf_last_run: 2026-05-28T04:58:53.366Z
 cf_last_run_model: Perplexity sonar-pro
 date_created: 2026-05-13
-date_modified: 2026-05-28
+date_modified: 2026-12-03
 tags:
   - Data-Science-Concepts
   - Data-Science
@@ -14,6 +14,8 @@ at_semantic_version: 0.0.1.1
 aliases:
   - HMMs
 ---
+[[concepts/Explainers for Tooling/Web Analytics|Web Analytics]]
+[[Vocabulary/Data Analysis|Data Analysis]]
 
 # Defining and Describing Hidden Markov Models
 
@@ -102,4 +104,4 @@ A **Hidden Markov Model** is a **statistical model for sequential data** in whic
 [^7h3pge]: [How Hidden Markov Models Are Used To Improve Webcam Eye ...](https://imotions.com/blog/learning/research-fundamentals/hidden-markov-models/)
 [6]: [Pre-trained Large Language Models Learn to Predict Hidden ...](https://neurips.cc/virtual/2025/poster/117142)
 [^tluml6]: [Hidden Markov Models - Open Encyclopedia of Cognitive Science](https://oecs.mit.edu/pub/bq8p3lmb)
-[8]: [hidden markov models #maths #datascience #machinelearning ...](https://www.youtube.com/shorts/qNWJo3Kl_8w)
+[8]: [hidden markov models #maths #Data-Science #Machine-Learning ...](https://www.youtube.com/shorts/qNWJo3Kl_8w)

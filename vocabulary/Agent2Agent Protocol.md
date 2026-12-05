@@ -1,7 +1,7 @@
 ---
 url: https://agent2agent.ren/
 date_created: 2025-08-25
-date_modified: 2026-06-29
+date_modified: 2026-12-02
 tags:
   - Open-Specifications
   - Agentic-AI
@@ -19,6 +19,7 @@ site_name: Agent2Agent
 site_uuid: 15f41c2d-1f42-4e0d-8359-1ebf7f854cfd
 aliases:
   - A2A
+  - Agent2Agent
 for_clients:
   - Laerdal
   - Param

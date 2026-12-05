@@ -32,7 +32,7 @@ aliases:
 [[Vocabulary/Performance Monitors|Performance Monitors]]
 [[concepts/Market-Categories/Personal AI]]
 [[concepts/Explainers for AI/Inbox AI|Inbox AI]]
-[[Cognitive Offloading]]
+[[concepts/Cognitive Offloading]]
 
 
 # Defining and Describing Cognitive Load
@@ -82,7 +82,7 @@ Cognitive load is also used more generally to mean the total mental effort deman
 
 - **Synonyms**: *mental load* — broader everyday phrase; *mental effort* — emphasizes exertion; *workload* — often used in operations or ergonomics; *user burden* — more product- and service-oriented. [^9it3eh] [^al4rng]
 - **Antonyms**: *[[concepts/Frictionless Experiences]]* — design outcome of low effort; *simplicity* — fewer moving parts; *clarity* — less interpretive effort. [^9it3eh] [^f2x5hv]
-- **Adjacent terms**: [[working memory]], [[extraneous load]], [[intrinsic load]], [[germane load]], [[usability]], [[onboarding]]
+- **Adjacent terms**: [[working memory]], [[extraneous load]], [[intrinsic load]], [[germane load]], [[usability]], [[Onboarding]]
 
 # Usage in Practice
 

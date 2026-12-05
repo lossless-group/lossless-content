@@ -120,7 +120,7 @@ An **Object-Relational Mapper (ORM)** is a tool or library that acts as a bridge
 
 #### **5. Tortoise ORM (Python)**
 
-- **What It Offers:** A lightweight and asynchronous ORM designed for Python's async frameworks like [[Tooling/Software Development/Frameworks/Web Frameworks/Fast API|Fast API]] and [[Starlette]].
+- **What It Offers:** A lightweight and asynchronous ORM designed for Python's async frameworks like [[Tooling/Software Development/Frameworks/Web Frameworks/Fast API|Fast API]] and [[Tooling/Software Development/Programming Languages/Libraries/Starlette]].
 - **Key Features:**
     - Fully asynchronous queries.
     - Support for multiple relational databases.

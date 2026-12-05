@@ -61,7 +61,7 @@ Common **use cases** for CSP include:
 
 CSP adoption is now widespread among security-conscious organizations, especially in sectors handling sensitive data such as finance, e-commerce, and healthcare. [^x1calk] [^axo3bh] Leading web browsers offer robust support for CSP mechanisms, making it an accessible solution for developers worldwide. [^t4dt90] [^bmj5k9] [^7o3a1d]
 
-Key players in CSP technology include browser vendors (such as Google [[Tooling/Web Browsers/Chrome|Chrome]], Mozilla [[Tooling/Web Browsers/Firefox|Firefox]], and Microsoft [[Tooling/Web Browsers/Edge Browser|Edge Browser]]), as well as commercial security platforms that provide CSP management and monitoring features. [^t4dt90] [^7o3a1d] Recent developments focus on more granular control—such as per-page or per-module policies—and enhanced reporting to better detect compliance violations and adapt to new attack vectors. [^x1calk] [^t4dt90]
+Key players in CSP technology include browser vendors (such as Google [[Tooling/Web Browsers/Google Chrome|Google Chrome]], Mozilla [[Tooling/Web Browsers/Firefox|Firefox]], and Microsoft [[Tooling/Web Browsers/Edge Browser|Edge Browser]]), as well as commercial security platforms that provide CSP management and monitoring features. [^t4dt90] [^7o3a1d] Recent developments focus on more granular control—such as per-page or per-module policies—and enhanced reporting to better detect compliance violations and adapt to new attack vectors. [^x1calk] [^t4dt90]
 
 Emerging trends include:
 - Integration of CSP with other security headers for layered protection.

@@ -67,7 +67,7 @@ In computing, graph theory provides models and algorithms for connected data str
   - **Isolated-element analysis**: Examines entities independently rather than through their relationships.
   - **List-based analysis**: Catalogs entities or attributes without modeling connections among them.
 
-- **Adjacent terms**: [[concepts/Explainers for Tooling/Graph Databases|Graph Databases]], [[Graph RAG]], [[concepts/Explainers for AI/Graph Engineering|Graph Engineering]], [[Network Effects]], [[Ecosystem Mapping]], [[Systems Thinking]]
+- **Adjacent terms**: [[concepts/Explainers for Tooling/Graph Databases|Graph Databases]], [[Graph RAG]], [[concepts/Explainers for AI/Graph Engineering|Graph Engineering]], [[Network Effects]], [[Ecosystem Mapping]], [[concepts/Systems Thinking]]
 
 # Usage in Practice
 

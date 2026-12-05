@@ -7,7 +7,7 @@ title: High‑Performance Computing
 slug: high-performance-computing
 at_semantic_version: 0.0.0.1
 date_created: 2026-07-07
-date_modified: 2026-11-07
+date_modified: 2026-12-03
 for_clients:
   - Edviro
   - TrustedRouter
@@ -19,7 +19,7 @@ aliases:
   - Supercomputing
 ---
 [[Vocabulary/Data Centers|Datacenters]]
-
+[[Tooling/AI-Toolkit/Model Producers/Gimlet Labs]]
 # Defining and Describing High‑Performance Computing
 
 ![Diagram of an HPC cluster showing CPU and GPU nodes, high-speed interconnects, shared storage, and parallel workloads](https://arcdocs.leeds.ac.uk/aire/_images/cluster_architecture.jpg)

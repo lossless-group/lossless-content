@@ -218,4 +218,4 @@ https://youtube.com/shorts/fWNFL6SIDws?si=GEuXtMqfaKEkGGPS
 
 ![[Tooling/Web Browsers/Arc Browser|Arc Browser]]
 
-![[Tooling/Web Browsers/Chrome|Chrome]]
+![[Tooling/Web Browsers/Google Chrome|Google Chrome]]

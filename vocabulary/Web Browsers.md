@@ -20,7 +20,7 @@ tags:
 :::tool-showcase
 - [[Tooling/Web Browsers/Arc Browser|Arc]]
 - [[Tooling/Web Browsers/Zen Browser|Zen Browser]]
-- [[Tooling/Web Browsers/Chrome|Chrome Browser]]
+- [[Tooling/Web Browsers/Google Chrome|Chrome Browser]]
 - [[Tooling/Web Browsers/Opera|Opera Browser]]
 - [[Tooling/Web Browsers/Firefox|Firefox]]
 - [[Tooling/Web Browsers/Vivaldi|Vivaldi]]
