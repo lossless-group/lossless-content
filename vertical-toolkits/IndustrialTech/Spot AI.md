@@ -23,7 +23,7 @@ cf_retrieved_source_count: 3
 cf_last_run_retrieval: 2026-11-07T04:45:22.954Z
 ---
 
-[[Real-World Telemetry]]
+[[Vocabulary/Real-World Telemetry]]
 [[Vocabulary/Computer Vision|Computer Vision]]
 [[concepts/Market-Categories/Video Intelligence for Manual Labor with Data Labeling|Video Intelligence for Manual Labor with Data Labeling]]
 

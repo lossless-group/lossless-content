@@ -16,5 +16,5 @@ slug: cartwheel
 at_semantic_version: 0.0.0.1
 ---
 [[content-areas/Health/Telehealth|Telemedicine]]
-[[Coordinated Care]]
+[[concepts/Market-Categories/Coordinated Care]]
 

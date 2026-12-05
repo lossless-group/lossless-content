@@ -22,7 +22,7 @@ aliases:
 ---
 [[content-areas/Finance/Private-Markets/Decile Group|Decile Group]]
 
-[[Emerging Manager Institute]]
+[[organizations/Emerging Manager Institute]]
 
 [[concepts/Explainers for Tooling/Managed Service Providers|Managed Service Providers]]
 
