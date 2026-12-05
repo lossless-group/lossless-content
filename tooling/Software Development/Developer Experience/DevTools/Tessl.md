@@ -1,30 +1,29 @@
 ---
-url: https://www.port.io/
+url: https://tessl.io/
 date_created: 2026-12-03
-date_modified: 2026-12-03
+date_modified: 2026-12-04
 x_url: https://x.com/tessl_io
-og_title: "AI Software Factory Platform: Build & Govern Agentic SDLC | Port"
-og_description: "Build your AI software factory on Port: a context lake, agent management, skills registry and governance to run the Agentic SDLC."
-og_image: https://cdn.prod.website-files.com/622996415264e2107087774c/65f708a91b3ac5ea7af1cdc0_Share%20image.jpg
-og_favicon: https://cdn.prod.website-files.com/622996415264e2107087774c/65f753943750bb4054843eb7_Favicon%2032.png
+linkedin_url: https://www.linkedin.com/company/tesslio/
+og_title: "Tessl - Software Factory"
+og_description: "Tessl helps teams build software factories through versioned context and repeatable agent workflows to deliver reliable code at scale"
+og_image: https://cdn.sanity.io/images/ojuglg5y/production/fa12cfb35dd51f280b764adf7122a6c0f7911e12-2400x1260.png?w=1200&fit=max&auto=format
+og_favicon: https://tessl.io/favicon-96x96.png
 og_type: website
-og_last_fetch: 2026-12-03T19:07:20.527Z
+og_last_fetch: 2026-12-04T20:37:44.464Z
 tags:
   - Software-Factories
   - AI-Toolkit
+  - Agent-Skills
   - AI-Governance
   - Enterprise-AI
-  - Large-Codebase-AI
+  - Developer-Experience
   - Check-It-Out
-  - Frontier-Technology
   - Technology-Trends
-  - Process-Lifecycles
-  - All-in-One-Variants
 site_uuid: 6e0162bd-d84a-4962-8712-32092e1ec12d
 publish: true
 title: Tessl
 slug: tessl
-at_semantic_version: 0.0.0.1
+at_semantic_version: 0.0.0.2
 for_clients:
   - Laerdal
   - Param
@@ -32,457 +31,72 @@ for_clients:
   - Edviro
   - TrustedRouter
   - ProfileHealth
-cf_last_run: 2026-12-03T19:10:30.439Z
-cf_last_run_model: Perplexity sonar-pro
-cf_retrieved_source_count: 6
-cf_last_run_retrieval: 2026-12-03T19:10:30.439Z
 ---
 
-[[concepts/Software Development Lifecycle|Software Development Lifecycle]]
 [[concepts/Explainers for AI/Software Factories|Software Factories]]
+[[concepts/Explainers for AI/Agent Skills|Agent Skills]]
+[[concepts/Explainers for AI/Context Engineering|Context Engineering]]
 
 ## Value Proposition & Features
 
-Tessl is the name used here for Port’s AI software-factory platform, which combines a **Context Lake**, workflow orchestration, agent management, and governance for the [[Agentic SDLC]]. [^E1] Port describes the platform as mapping an engineering environment into live context, orchestrating agentic workflows, and governing agents across the software lifecycle. [^8l0kxp]
+Tessl calls itself an "agent enablement platform": a management layer between developers and the coding agents they use, for building, testing, distributing and improving [[concepts/Explainers for AI/Agent Skills|agent skills]] with enterprise security and governance. [^t1] It is agent-agnostic and works with [[Tooling/AI-Toolkit/Generative AI/Code Generators/Claude Code|Claude Code]], [[Tooling/AI-Toolkit/Generative AI/Code Generators/Cursor|Cursor]], GitHub Copilot, Codex, Gemini and others. [^t1]
 
-- **[[concepts/Explainers for AI/Context Lakes]]:** Centralizes services, repositories, ownership, dependencies, deployments, and agent activity so workflows can retrieve scoped engineering context. [^kb08za] [^069w7w]
-- **[[concepts/Explainers for AI/Workflow Orchestration|Workflow Orchestration]]:** Runs governed, end-to-end engineering processes across SDLC stages, with checkpoints and approvals. [^069w7w]
-- **Agent management:** Registers AI agents, skills, and MCP servers, with ownership, discovery, certification, and promotion controls. [^069w7w]
-- **[[concepts/Explainers for AI/AI Governance|AI Governance]]:** Applies permissions, scorecards, policies, approval gates, and auditability to agentic work. [^7g4df2] [^069w7w]
-- **Automatic discovery:** Finds agentic assets and keeps registries current. [^069w7w]
-- **[[concepts/Explainers for AI/Human-in-the-Loop|Human-in-the-Loop]] controls:** Keeps people involved at defined approval and decision points. [^069w7w] [^r7qvpn]
-- **Factory measurement:** Port’s SoFI framework measures speed, quality, autonomy, efficiency, and governance. [^xbdns8]
+Tessl's product vocabulary has three layers. A **skill** is a standard a team writes once, such as a review policy or a coding convention. A **loop** puts a skill to work on a schedule, such as automated code review. A **factory** is several loops running together. [^t1]
 
-## Product Roadmap / Announcements
+- **Tessl Registry:** One searchable index of skills across an organization and private workspaces, so teams find existing skills before writing duplicates. Every skill in the registry is scanned and scored before installation. [^t1]
+- **Evals and activation tracking:** Shows which skills agents actually use, and runs before-and-after evals on each skill change to catch regressions. [^t1]
+- **Skill security:** Scans skills for vulnerabilities and lets teams encode their own security standards as skills. Tessl says one in seven skills it has seen carries a critical security risk. [^t1]
+- **Loops:** Ready-made loops include automated code review, skill optimization, and STRIDE- and OWASP-style security scanning on each pull request. [^t1]
+- **Model and harness evaluation:** Benchmarks model and [[concepts/Harness Engineering|agent harness]] combinations, and per-task cost in turns and tokens, against a team's own tasks. [^t1]
+- **Existing skills:** Scans and inventories skills already in connected repos, so nothing needs migrating first. [^t1]
 
-As of March 8, 2025, no reliably dated public roadmap announcement from the available results falls within the requested six-month window; the returned pages are dated November–December 2026 and therefore cannot be treated as announcements available by this date.
+Pricing starts with a free tier of 1,000 credits a month on one workspace. Publishing and installing skills is free. Org-wide policy gating and audit logs are rolling out for enterprise plans. [^t1]
 
-## Recent Developments
+## Product History
 
-No reliable source found for developments within the 90 days preceding March 8, 2025. The available results instead describe later-dated Port concepts including factory lines, Context Lake improvements, and Software Factory Intelligence. [^069w7w] [^459bfn] [^xbdns8]
+Tessl started with a bolder thesis: **spec-driven development**, where structured specifications capture what to build and how, and code is generated from them. [^t3] On September 16, 2025 it launched its first two products: the **Tessl Framework** (closed beta), which keeps agents on track by writing specs before code, and the **Spec Registry** (open beta), which held over 10,000 specs describing how to use open-source libraries, to cut API hallucinations and version mix-ups. [^t3]
+
+By late 2026 the company's site led with software factories built from skills, loops and evals rather than spec-as-source. [^t1] [^t5] Outside reviewers describe this as a shift toward registry and governance while the original spec-driven engine stayed in beta. [^t5]
+
+Tessl also runs the AI Native Dev podcast and the AI Native DevCon conference, hosted by Guy Podjarny and Simon Maple. [^t1] [^t6]
 
 # History and Origin Story
 
-Port was founded in 2022 as an open internal developer portal. [^E1] Its disclosed progression includes $7 million in seed funding in November 2022, an $18 million Series A in September 2023, and a $35 million Series B in October 2024. [^F4] [^F3] [^F2]
+Tessl was founded in London in early 2024 by Guy Podjarny, who previously founded Snyk (2015) and Blaze (acquired by Akamai), and served as CTO of Akamai's web performance unit. [^t4] He left Snyk at the start of 2024 to start Tessl. [^t4]
 
 ## Fundraising History
 
-```json
-{
-  "rounds": [
-    {
-      "id": "port:series_c:2025-12-11",
-      "url": "https://fireround.dev/companies/port.io",
-      "company": {
-        "name": "Port",
-        "domain": "port.io",
-        "website": "https://port.io",
-        "description": "Port provides a platform for organizations to build, govern, and operate agentic software development lifecycles (SDLC) utilizing AI technologies.",
-        "sector": "ai",
-        "headquarters": "Tel Aviv"
-      },
-      "stage": "series_c",
-      "stage_as_written": "Series C",
-      "amount": {
-        "usd_millions": 100,
-        "as_written": "$100M",
-        "currency": "USD"
-      },
-      "valuation": "$800M",
-      "valuation_disclosed": true,
-      "total_as_written": "$158 million",
-      "announced_on": "2025-12-11",
-      "date_precision": "day",
-      "certainty": "announced",
-      "verified": true,
-      "provisional": false,
-      "earlier_round": true,
-      "is_extension": false,
-      "lead_investors": [
-        "General Atlantic"
-      ],
-      "other_investors": [
-        "Accel",
-        "Bessemer Venture Partners",
-        "Team8"
-      ],
-      "evidence": "The round was led by General Atlantic, with participation from Accel, Bessemer Venture Partners, and Team8.",
-      "primary_source": {
-        "url": "https://www.port.io/blog/port-100m-series-c",
-        "kind": "company"
-      },
-      "sources": [
-        {
-          "url": "https://www.port.io/blog/port-100m-series-c",
-          "title": "Celebrating Our $100M Funding Round and $800M Valuation",
-          "publisher": "port.io",
-          "published": "2025-12-11"
-        },
-        {
-          "url": "https://siliconangle.com/2025/12/11/port-nets-100m-turn-developer-portal-agentic-ai-hub",
-          "title": "A message from John Furrier, co-founder of SiliconANGLE:",
-          "publisher": "siliconangle.com",
-          "published": "2025-12-11"
-        },
-        {
-          "url": "https://techcrunch.com/2025/12/11/port-raises-100m-at-800m-valuation-to-take-on-spotifys-backstage",
-          "title": "Port raises $100M at $800M valuation to take on Spotify’s Backstage | TechCrunch",
-          "publisher": "techcrunch.com",
-          "published": "2025-12-11"
-        }
-      ],
-      "source_count": 4,
-      "trending": null,
-      "previous_rounds": [
-        {
-          "id": "port:series_b:2024-10-15",
-          "stage": "series_b",
-          "stage_as_written": "Series B",
-          "amount": {
-            "usd_millions": 35,
-            "as_written": "$35 million"
-          },
-          "announced_on": "2024-10-15",
-          "lead_investors": [
-            "Accel"
-          ],
-          "url": "https://www.port.io/blog/port-raises-35m-for-its-end-to-end-internal-developer-portal"
-        },
-        {
-          "id": "port:series_a:2023-09-13",
-          "stage": "series_a",
-          "stage_as_written": "Series A",
-          "amount": {
-            "usd_millions": 18,
-            "as_written": "$18 million"
-          },
-          "announced_on": "2023-09-13",
-          "lead_investors": [
-            "Team8"
-          ],
-          "url": "https://www.port.io/blog/port-raises-18m-to-grow-its-popular-open-internal-developer-portal"
-        },
-        {
-          "id": "port:seed:2022-11-03",
-          "stage": "seed",
-          "stage_as_written": "seed funding",
-          "amount": {
-            "usd_millions": 7,
-            "as_written": "$7M"
-          },
-          "announced_on": "2022-11-03",
-          "lead_investors": [
-            "TLV Partners"
-          ],
-          "url": "https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization"
-        }
-      ]
-    },
-    {
-      "id": "port:series_b:2024-10-15",
-      "url": "https://fireround.dev/companies/port.io",
-      "company": {
-        "name": "Port",
-        "domain": "port.io",
-        "website": "https://port.io",
-        "description": "Port provides a platform for organizations to build, govern, and operate agentic software development lifecycles (SDLC) utilizing AI technologies.",
-        "sector": "ai",
-        "headquarters": "Tel Aviv"
-      },
-      "stage": "series_b",
-      "stage_as_written": "Series B",
-      "amount": {
-        "usd_millions": 35,
-        "as_written": "$35 million",
-        "currency": "USD"
-      },
-      "valuation": null,
-      "valuation_disclosed": null,
-      "total_as_written": "$58M",
-      "announced_on": "2024-10-15",
-      "date_precision": "day",
-      "certainty": "announced",
-      "verified": true,
-      "provisional": false,
-      "earlier_round": true,
-      "is_extension": false,
-      "lead_investors": [
-        "Accel"
-      ],
-      "other_investors": [
-        "Bessemer Venture Partners",
-        "Team8",
-        "TLV Partners"
-      ],
-      "evidence": "Today, we’re excited to announce our $35 million Series B funding.",
-      "primary_source": {
-        "url": "https://www.port.io/blog/port-raises-35m-for-its-end-to-end-internal-developer-portal",
-        "kind": "company"
-      },
-      "sources": [
-        {
-          "url": "https://www.port.io/blog/port-raises-35m-for-its-end-to-end-internal-developer-portal",
-          "title": "Port announces $35m Series B funding",
-          "publisher": "port.io",
-          "published": "2024-10-15"
-        },
-        {
-          "url": "https://www.prnewswire.com/il/news-releases/port-raises-35m-for-its-end-to-end-internal-developer-portal-302276418.html",
-          "title": "Port raises $35M for its end-to-end Internal Developer Portal",
-          "publisher": "prnewswire.com",
-          "published": "2024-10-15"
-        },
-        {
-          "url": "https://siliconangle.com/2024/10/15/developer-tooling-startup-port-sails-away-35m-funding",
-          "title": "A message from John Furrier, co-founder of SiliconANGLE:",
-          "publisher": "siliconangle.com",
-          "published": "2024-10-15"
-        }
-      ],
-      "source_count": 3,
-      "trending": null,
-      "previous_rounds": [
-        {
-          "id": "port:series_a:2023-09-13",
-          "stage": "series_a",
-          "stage_as_written": "Series A",
-          "amount": {
-            "usd_millions": 18,
-            "as_written": "$18 million"
-          },
-          "announced_on": "2023-09-13",
-          "lead_investors": [
-            "Team8"
-          ],
-          "url": "https://www.port.io/blog/port-raises-18m-to-grow-its-popular-open-internal-developer-portal"
-        },
-        {
-          "id": "port:seed:2022-11-03",
-          "stage": "seed",
-          "stage_as_written": "seed funding",
-          "amount": {
-            "usd_millions": 7,
-            "as_written": "$7M"
-          },
-          "announced_on": "2022-11-03",
-          "lead_investors": [
-            "TLV Partners"
-          ],
-          "url": "https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization"
-        }
-      ]
-    },
-    {
-      "id": "port:series_a:2023-09-13",
-      "url": "https://fireround.dev/companies/port.io",
-      "company": {
-        "name": "Port",
-        "domain": "port.io",
-        "website": "https://port.io",
-        "description": "Port provides a platform for organizations to build, govern, and operate agentic software development lifecycles (SDLC) utilizing AI technologies.",
-        "sector": "ai",
-        "headquarters": "Tel Aviv"
-      },
-      "stage": "series_a",
-      "stage_as_written": "Series A",
-      "amount": {
-        "usd_millions": 18,
-        "as_written": "$18 million",
-        "currency": "USD"
-      },
-      "valuation": null,
-      "valuation_disclosed": null,
-      "total_as_written": "$23 million",
-      "announced_on": "2023-09-13",
-      "date_precision": "day",
-      "certainty": "announced",
-      "verified": true,
-      "provisional": true,
-      "earlier_round": true,
-      "is_extension": false,
-      "lead_investors": [
-        "Team8"
-      ],
-      "other_investors": [
-        "Aner Mazur",
-        "Eyal Manor",
-        "Shlomo Kramer",
-        "TLV Partners",
-        "Yoav Landman"
-      ],
-      "evidence": "Port, the open internal developer portal, today announced that it had raised $18M in new funding for a total of $23M raised.",
-      "primary_source": {
-        "url": "https://www.port.io/blog/port-raises-18m-to-grow-its-popular-open-internal-developer-portal",
-        "kind": "company"
-      },
-      "sources": [
-        {
-          "url": "https://www.port.io/blog/port-raises-18m-to-grow-its-popular-open-internal-developer-portal",
-          "title": "Port Raises $18M to Grow its Open Internal Developer Portal",
-          "publisher": "port.io",
-          "published": "2023-09-13"
-        },
-        {
-          "url": "https://www.calcalistech.com/ctechnews/article/r1vronkjt",
-          "title": "Port raises $18 million for open internal developer portal   | CTech",
-          "publisher": "calcalistech.com",
-          "published": "2023-09-13"
-        }
-      ],
-      "source_count": 2,
-      "trending": null,
-      "previous_rounds": [
-        {
-          "id": "port:seed:2022-11-03",
-          "stage": "seed",
-          "stage_as_written": "seed funding",
-          "amount": {
-            "usd_millions": 7,
-            "as_written": "$7M"
-          },
-          "announced_on": "2022-11-03",
-          "lead_investors": [
-            "TLV Partners"
-          ],
-          "url": "https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization"
-        }
-      ]
-    },
-    {
-      "id": "port:seed:2022-11-03",
-      "url": "https://fireround.dev/companies/port.io",
-      "company": {
-        "name": "Port",
-        "domain": "port.io",
-        "website": "https://port.io",
-        "description": "Port provides a platform for organizations to build, govern, and operate agentic software development lifecycles (SDLC) utilizing AI technologies.",
-        "sector": "ai",
-        "headquarters": "Tel Aviv"
-      },
-      "stage": "seed",
-      "stage_as_written": "seed funding",
-      "amount": {
-        "usd_millions": 7,
-        "as_written": "$7M",
-        "currency": "USD"
-      },
-      "valuation": null,
-      "valuation_disclosed": null,
-      "total_as_written": null,
-      "announced_on": "2022-11-03",
-      "date_precision": "day",
-      "certainty": "announced",
-      "verified": true,
-      "provisional": false,
-      "earlier_round": true,
-      "is_extension": false,
-      "lead_investors": [
-        "TLV Partners"
-      ],
-      "other_investors": [
-        "Shlomo Kramer",
-        "Yoav Landman"
-      ],
-      "evidence": "Port today announced that it had raised $7M in seed funding",
-      "primary_source": {
-        "url": "https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization",
-        "kind": "company"
-      },
-      "sources": [
-        {
-          "url": "https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization",
-          "title": "Port's internal developer portal",
-          "publisher": "port.io",
-          "published": "2022-11-03"
-        },
-        {
-          "url": "https://www.prnewswire.com/il/news-releases/port-raises-7m-to-build-an-internal-developer-portal-that-fits-any-engineering-organization-301667632.html",
-          "title": "Port raises $7M to build an internal developer portal that fits any engineering organization",
-          "publisher": "prnewswire.com",
-          "published": "2022-11-03"
-        }
-      ],
-      "source_count": 2,
-      "trending": null,
-      "previous_rounds": []
-    }
-  ]
-}
-```
-
-| Round | Date | Amount | Lead investor |
+| Round | Date | Amount | Lead investors |
 |---|---:|---:|---|
-| Seed | 2022-11-03 | $7M | TLV Partners |
-| Series A | 2023-09-13 | $18M | Team8 |
-| Series B | 2024-10-15 | $35M | Accel |
-| Series C | 2025-12-11 | $100M | General Atlantic |
-| **Total** |  | **$158M reported after Series C** |  |
+| Seed | April 2024 | $25M | boldstart ventures, GV |
+| Series A | 2024-11-14 | $100M | [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Index Ventures|Index Ventures]] |
+| **Total** |  | **$125M** |  |
 
-The Series C total and valuation were reported as $158 million raised and an $800 million valuation. [^F1]
-
-[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Accel|Accel]] [^F2]  
-Aner Mazur [^F3]  
-[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Bessemer Venture Partners|Bessemer Venture Partners]] [^F1] [^F2]  
-Eyal Manor [^F3]  
-[[vertical-toolkits/Alternatives/Growth-Equity-Firms/General Atlantic]] [^F1]  
-Shlomo Kramer [^F3] [^F4]  
-Team8 [^F1] [^F2] [^F3]  
-TLV Partners [^F2] [^F3] [^F4]  
-Yoav Landman [^F3] [^F4]
-
-# Market Sizing
-
-## Category, Market Size, and Category Growth
-
-Tessl/Port appears to sit across the **internal developer portal**, **AI software factory**, and **AI governance for software engineering** categories. Port defines an AI software factory as a system combining shared context, orchestration, agents, interfaces, governance, approvals, and measurement across the SDLC. [^069w7w] [^dbrr50]
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Accel|Accel]] participated in the Series A. [^t2] Fortune reported a valuation of about $750 million, before Tessl had a commercial product. [^t4] [^t5]
 
 # Competitive Landscape
 
 ## Who it's for, who it's not for
 
-The likely ICP is a medium-to-large engineering organization with platform or developer-experience teams that needs a service catalog, reusable workflows, AI-agent controls, ownership data, approvals, and audit trails across many teams. [^8l0kxp] [^069w7w]
+Tessl is built for engineering organizations where many developers already use coding agents and skills are multiplying faster than anyone can review them. Its customer logos include Cisco, Intercom, JetBrains, Zillow and DeepL, and Cisco's principal engineer describes the need as moving "tens of thousands of engineers" from prompting to context engineering. [^t1]
 
-It is unlikely to be aimed at an individual developer seeking only a code-completion assistant, or a small team without meaningful service ownership, workflow, compliance, or governance requirements.
+It is less useful for a solo developer with a handful of skills, who can manage them in a repo directly.
 
 ## Viable Alternatives
 
-- **[[Tooling/Software Development/Developer Experience/Backstage]]:** Open-source internal developer portal alternative for software catalogs, ownership, and developer tooling.
-- **Humanitec:** Platform-engineering and internal-developer-platform tooling focused on orchestrating developer workflows.
-- **[[Tooling/Software Development/Developer Experience/DevOps/Cortex|Cortex]]:** Developer-experience platform centered on service ownership, standards, scorecards, and catalog management.
-- **[[Tooling/Software Development/DevOps/Developer Experience/Harness.io]]:** Broader software-delivery platform with workflow automation, deployment controls, and governance.
-- **[[Tooling/AI-Toolkit/Generative AI/Code Generators/GitHub Copilot|GitHub Copilot]]:** Developer AI assistant alternative, but narrower than Port’s cross-SDLC factory and governance model.
-
-## Competitor Table
-
-| Competitor | Description |
-|---|---|
-| [Backstage](https://backstage.io/) | Open-source developer portal and software catalog alternative. |
-| [Humanitec](https://humanitec.com/) | Platform-engineering orchestration and internal developer platform tooling. |
-| [Cortex](https://www.cortex.io/) | Service catalog, ownership, scorecards, and developer-experience platform. |
-| [Harness](https://www.harness.io/) | Software-delivery platform covering CI/CD, governance, and automation. |
-| [GitHub Copilot](https://github.com/features/copilot) | AI coding assistant focused primarily on developer productivity rather than a governed software-factory control plane. |
-
+- **[[Tooling/AI-Toolkit/Agentic AI/Agent-Skills/Skills.sh|Skills.sh]]:** Open directory and installer for agent skills, without Tessl's evals or governance.
+- **[[Tooling/Software Development/Developer Experience/DevOps/Port|Port]]:** Software-factory platform that grew out of an internal developer portal, with a Context Lake, agent registry and SDLC governance.
+- **[[Tooling/AI-Toolkit/AI Programming Frameworks/Kiro|Kiro]]:** AWS's spec-driven IDE, the closest match to Tessl's original spec-driven framework.
+- **GitHub Spec Kit:** Open-source toolkit for spec-driven development with existing coding agents. [^t7]
 
 ***
 
 # Sources
 
-[^kb08za]: 2026, Nov 12. [port.io](https://www.port.io/). [Closed Loop in the AI Software Factory](https://www.port.io/blog/closed-loop-ai-software-factory). Updated: 2026, Dec 01. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^8l0kxp]: [port.io](https://www.port.io/). [Agentic Internal Developer Portal & Platform | Port](https://www.port.io/?ref=betalist). Updated: 2026, Nov 11. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^7g4df2]: 2026, Nov 16. [port.io](https://www.port.io/). [5 AI Software Factory Use Cases Leaders Are POCing in 2026](https://www.port.io/blog/ai-software-factory-use-cases). Updated: 2026, Dec 01. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^069w7w]: [docs.port.io](https://docs.port.io/). [Factory lines: Build, Govern, and Operate Your Agentic SDLC | Port](https://docs.port.io/factory-lines/overview/). Updated: 2026, Nov 30. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^dbrr50]: 2026, Nov 12. [port.io](https://www.port.io/). [How to choose your software factory stack - Port.io](https://www.port.io/blog/how-to-choose-your-software-factory-stack). Updated: 2026, Nov 30. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^r7qvpn]: 2026, Nov 11. [port.io](https://www.port.io/). [AI Software Factory: How to Roll It Out Across Engineering Teams - Port.io](https://www.port.io/blog/ai-software-factory-rollout). Updated: 2026, Nov 30. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^459bfn]: 2026, Nov 30. [port.io](https://www.port.io/). [How to Make Your Software Factory's Context Lake Smarter Each Run](https://www.port.io/blog/software-factory-context-lake). Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[^xbdns8]: 2026, Nov 30. [port.io](https://www.port.io/). [The Official Guide to SoFI: The Software Factory Intelligence Framework](https://www.port.io/blog/measuring-ai-software-factory). Updated: 2026, Dec 01. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[9]: 2026, Nov 29. [port.io](https://www.port.io/). [Best AI Tools for Developers: Assistants, Agents & Platforms](https://www.port.io/blog/best-ai-tools-for-developers). Updated: 2026, Nov 30. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-[10]: 2026, Nov 29. [port.io](https://www.port.io/). [Checklist for Running AI Agents Inside Your Software Factory - Port.io](https://www.port.io/blog/ai-agents-production-checklist). Updated: 2026, Nov 30. Generated: 2026, Dec 03. [Perplexity](https://www.perplexity.ai/) API response.
-
-## Sources (retrieved)
-
-[^F1]: 2025, Dec 11. [Port](https://www.port.io/). [Celebrating Our $100M Funding Round and $800M Valuation](https://www.port.io/blog/port-100m-series-c). Generated: 2026, Dec 03. [Fireround](https://fireround.dev) API response.
-[^F2]: 2024, Oct 15. [Port](https://www.port.io/). [Port announces $35m Series B funding](https://www.port.io/blog/port-raises-35m-for-its-end-to-end-internal-developer-portal). Generated: 2026, Dec 03. [Fireround](https://fireround.dev) API response.
-[^F3]: 2023, Sep 13. [Port](https://www.port.io/). [Port Raises $18M to Grow its Open Internal Developer Portal](https://www.port.io/blog/port-raises-18m-to-grow-its-popular-open-internal-developer-portal). Generated: 2026, Dec 03. [Fireround](https://fireround.dev) API response.
-[^F4]: 2022, Nov 03. [Port](https://www.port.io/). [Port's internal developer portal](https://www.port.io/blog/port-raises-to-build-internal-developer-portal-that-fits-any-engineering-organization). Generated: 2026, Dec 03. [Fireround](https://fireround.dev) API response.
-[^E1]: [port.io](https://port.io/). [Port.io](https://port.io/). Generated: 2026, Dec 03. [Exa.ai](https://exa.ai) API response.
-[^E2]: [productmanagement.port.io](https://productmanagement.port.io/). [Product Management @ Port](https://productmanagement.port.io/). Generated: 2026, Dec 03. [Exa.ai](https://exa.ai) API response.
+[^t1]: [Tessl](https://tessl.io/). [Tessl - Software Factory](https://tessl.io/). Retrieved: 2026, Dec 04.
+[^t2]: 2024, Nov 14. Guy Podjarny. [Tessl](https://tessl.io/). [Announcing Our Series A for AI Native Software Development](https://tessl.io/blog/announcing-our-series-a-for-ai-native-software-development). Retrieved: 2026, Dec 04.
+[^t3]: 2025, Sep 16. Guy Podjarny. [Tessl](https://tessl.io/). [Announcing Tessl's Products to Unlock the Power of Agents](https://tessl.io/blog/announcing-tessls-products-to-unlock-the-power-of-agents). Retrieved: 2026, Dec 04.
+[^t4]: [PMF Show](https://www.pmf.show/). [Tessl Raised $125M Before Launch: How Snyk Founder Guy Podjarny Is Betting on Spec-Driven Development](https://www.pmf.show/blog/tessl-guy-podjarny-125m-spec-driven-development-ai-native). Retrieved: 2026, Dec 04.
+[^t5]: [CodeMySpec](https://codemyspec.com/). [Tessl Review (2026): The Spec-as-Source Bet](https://codemyspec.com/blog/tessl-review). Retrieved: 2026, Dec 04.
+[^t6]: 2025, Sep 16. [Tessl](https://tessl.io/). [Revolutionising Spec-Driven Development with Tessl's Framework & Registry](https://tessl.io/podcast/revolutionising-spec-driven-development-with-tessl-s-framework-registry). AI Native Dev podcast. Retrieved: 2026, Dec 04.
+[^t7]: [Taskade](https://www.taskade.com/). [What Is Spec-Driven Development? Tools and Evidence (2026)](https://www.taskade.com/blog/spec-driven-development). Retrieved: 2026, Dec 04.

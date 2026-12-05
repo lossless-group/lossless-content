@@ -66,21 +66,19 @@ It is less suitable for a small team that needs a turnkey directory with minimal
 
 ## Viable Alternatives
 
-- **[Port](https://www.getport.io/):** Commercial internal developer portal focused on software catalogs, workflows, and engineering operations.
+- **[[Tooling/Software Development/Developer Experience/DevOps/Port|Port]]:** Commercial internal developer portal focused on software catalogs, workflows, and engineering operations.
 - **[Cortex](https://www.cortex.io/):** Developer-experience platform centered on service ownership, software quality, and engineering insights.
 - **[OpsLevel](https://www.opslevel.com/):** Service catalog and platform-engineering product emphasizing ownership, standards, and operational readiness.
 - **[Humanitec](https://humanitec.com/):** Platform orchestration product focused on infrastructure abstractions and developer self-service.
-- **[[Tooling/Software Development/Developer Experience/DevTools/Tessl|Tessl]]:** A developer-tooling alternative referenced in the vault, while Backstage is the open-source internal-portal option for software catalogs, ownership, and integrated tooling.
 
 ## Competitor Table
 
 | Competitor | Description |
 |---|---|
-| [Port](https://www.getport.io/) | Commercial internal developer portal for catalogs, workflows, and engineering operations. |
+| [Port](https://www.port.io/) | Commercial internal developer portal for catalogs, workflows, and engineering operations. |
 | [Cortex](https://www.cortex.io/) | Developer-experience platform for service ownership, quality, and engineering insights. |
 | [OpsLevel](https://www.opslevel.com/) | Service catalog and engineering standards platform. |
 | [Humanitec](https://humanitec.com/) | Platform orchestration and developer self-service tooling. |
-| [Tessl](https://tessl.io/) | Developer-tooling alternative; the available vault context positions Backstage as its open-source portal counterpart.
 
 
 ***
