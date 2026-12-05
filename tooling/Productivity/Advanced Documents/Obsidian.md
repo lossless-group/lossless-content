@@ -78,7 +78,7 @@ Here's a screenshot of [[concepts/Release Notes]] from [[Tooling/Productivity/Ad
 
 ![[Screenshot 2025-02-23 at 3.23.38 AM_Obsidian--Public-Roadmap.png]]
 ![[Screenshot 2025-02-23 at 3.24.15 AM_Obsidian--Public-Roadmap.png]]
-##### [[Tooling/Productivity/Advanced Documents/Obsidian]] has a [[Chrome]] [[Plug-ins,  Add-ons,  Extensions|Extension]].
+##### [[Tooling/Productivity/Advanced Documents/Obsidian]] has a [[Tooling/Web Browsers/Google Chrome]] [[Plug-ins,  Add-ons,  Extensions|Extension]].
 ![[Screenshot 2025-02-23 at 3.24.52 AM_Obsidian--Web-Clipper.png]]
 ##### [[Tooling/Productivity/Advanced Documents/Obsidian|Obsidian]] created their own [[Data Standard]]
 ![[projects/Emergent-Innovation/Standards/JSON Canvas#An Data Standard for applying JSON syntax in Canvas User Interface UI , created by Obsidian.md]]

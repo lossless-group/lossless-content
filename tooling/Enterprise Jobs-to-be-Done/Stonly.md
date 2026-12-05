@@ -16,7 +16,7 @@ tags: [Knowledge-Bases, Customer-Experience]
 [[concepts/Explainers for Tooling/Customer Success|Customer Success]]
 [[concepts/Market-Categories/Customer Experience|Customer Experience]]
 [[concepts/Explainers for Tooling/Customer Experience Platforms|Customer Experience Platforms]]
-[[Customer Support]]
+[[concepts/Explainers for Tooling/Customer Support]]
 
 
 [[Vocabulary/Market Standard|Market Standard]]

@@ -29,7 +29,7 @@ cf_last_run_retrieval: 2026-11-14T21:40:38.602Z
 ---
 
 [[Vocabulary/Autonomous Vehicles|Autonomous Vehicles]]
-[[Ride-Hail]]
+[[concepts/Market-Categories/Mobility-as-a-Service]]
 
 ## Value Proposition & Features
 

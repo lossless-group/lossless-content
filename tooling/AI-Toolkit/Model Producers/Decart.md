@@ -19,7 +19,7 @@ cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-10-12T18:59:57.273Z
 ---
 
-[[Real-World Telemetry]]
+[[Vocabulary/Real-World Telemetry]]
 [[concepts/Explainers for AI/World Foundation Models|World Foundation Models]]
 [[concepts/Explainers for AI/AI Research Labs|AI Frontier Labs]]
 

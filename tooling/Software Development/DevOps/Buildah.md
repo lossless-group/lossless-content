@@ -82,7 +82,7 @@ In public technical materials, Buildah is frequently discussed by Red Hat engine
 
 ## Category, Market Size, and Category Growth
 
-Buildah fits into the **[[Vocabulary/Dev Ops|DevOps]] / [[Container-Management Tools]] tooling** category, specifically as a **container image build tool** aligned with the OCI (Open Container Initiative) standard. [^15lb7f] [^2cfcic] [^p2kmk6] [^s58g7t]  
+Buildah fits into the **[[Vocabulary/Dev Ops|DevOps]] / [[concepts/Market-Categories/Container-Management Tools]] tooling** category, specifically as a **container image build tool** aligned with the OCI (Open Container Initiative) standard. [^15lb7f] [^2cfcic] [^p2kmk6] [^s58g7t]  
 The broader containerization and container management market—driven by tools like Docker, Kubernetes, and associated build/run utilities—is often estimated by analyst firms in the tens of billions of dollars, but the retrieved sources focus on technical capabilities rather than market size figures and do not provide Buildah-specific or category‑specific monetary estimates. [^bdhe1v]  
 Red Hat’s position in containerized application development, as discussed in its developer resources, suggests sustained growth in container adoption and DevOps tooling, yet explicit quantified market growth numbers for Buildah’s category are not present in the available documents. [^bdhe1v]
 

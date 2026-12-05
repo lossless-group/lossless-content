@@ -47,7 +47,7 @@ Stardog provides a **virtual knowledge-graph layer** that maps and links data fr
 
 **Key Features (priority order)**
 
-1. **[[Semantic Layers]] / Semantic Control Plane** – Stardog promotes a semantic layer that “provides the enterprise understanding itself through ontologies, entities, relationships, policies, and institutional knowledge,” designed to sit between raw data systems and AI applications. [^irz4wv] This layer is positioned as a **control plane** that enforces governance, exposes meaning, and provides a single, rich context surface to downstream tools and models. [^irz4wv]
+1. **[[concepts/Explainers for AI/Semantic Layers]] / Semantic Control Plane** – Stardog promotes a semantic layer that “provides the enterprise understanding itself through ontologies, entities, relationships, policies, and institutional knowledge,” designed to sit between raw data systems and AI applications. [^irz4wv] This layer is positioned as a **control plane** that enforces governance, exposes meaning, and provides a single, rich context surface to downstream tools and models. [^irz4wv]
 
 2. **Enterprise [[concepts/Explainers for AI/Knowledge Graphs|Knowledge Graph]] & [[concepts/Explainers for AI/Ontology Management]]** – Stardog is described as a **semantic triple store / knowledge graph tool** that supports OWL-based modeling and reasoning, managing entities and relationships across domains. [^7gbksv] It provides ontology versioning and “non‑breaking schema evolution” to support iterative development of enterprise knowledge graphs. [^95rrmy]
 

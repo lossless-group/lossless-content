@@ -1,7 +1,7 @@
 ---
 url: https://tetrate.io/
 date_created: 2026-05-14
-date_modified: 2026-11-03
+date_modified: 2026-12-02
 og_title: "Tetrate: Safe, Fast, and Profitable AI for the Enterprise"
 og_description: Tetrate provides trusted connectivity and control for AI. Empower developers while safeguarding the business. Built atop the proven Envoy proxy & Envoy AI Gateway.
 og_image: https://tetrate.io/og-image.png
@@ -20,6 +20,7 @@ tags:
   - AI-Toolkit
   - API-Gateways
   - LLM-Gateways
+  - Check-It-Out
 for_clients:
   - Laerdal
   - Param

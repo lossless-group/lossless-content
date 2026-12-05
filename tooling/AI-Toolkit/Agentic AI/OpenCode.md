@@ -1,7 +1,7 @@
 ---
 url: https://opencode.ai/
 date_created: 2026-05-18
-date_modified: 2026-06-22
+date_modified: 2026-12-03
 og_title: OpenCode | The open source AI coding agent
 og_description: OpenCode - The open source coding agent.
 og_image: https://opencode.ai/social-share.png
@@ -27,6 +27,10 @@ cf_last_run: 2026-06-22T18:59:01.302Z
 cf_last_run_model: Perplexity sonar-pro
 linkedin_url: https://www.linkedin.com/company/opencode-co/
 ---
+https://youtube.com/shorts/2PJErLGh0dA?is=EvT1yH0rE-A9tnsT
+
+[[concepts/Explainers for AI/Agentic Engineering|Agentic Engineering]]
+[[concepts/Harness Engineering|Harness Engineering]]
 
 # Value Proposition & Features
 
@@ -60,7 +64,7 @@ As of June 22, 2026,
 
 ## Recent Developments
 
-- Documentation for integrating OpenCode with the **[[Tooling/AI-Toolkit/Agentic AI/Mem0|Mem0]]** memory system via MCP and slash commands is available on Mem0’s official docs, indicating active ecosystem integration work. [^0grg2r]  
+- Documentation for integrating OpenCode with the **[[Tooling/AI-Toolkit/Agentic AI/Mem0|Mem0]]** memory system via [[concepts/Explainers for AI/Model Context Protocol|MCP]] and slash commands is available on Mem0’s official docs, indicating active ecosystem integration work. [^0grg2r]  
 - The **Light** knowledge base documents how to configure OpenCode as an MCP client by editing `opencode.json`, suggesting current support for finance‑data tooling via MCP. [^8vmz37]  
 - [[Tooling/AI-Toolkit/AI Programming Frameworks/Composio|Composio]]’s toolkit docs describe how to connect LinkedIn MCP to OpenCode, showing recent effort to use OpenCode as a hub for multi‑app workflows. [^uzp0m9]  
 
@@ -76,7 +80,7 @@ The main maintained implementation of OpenCode as a Home Assistant add‑on is a
 
 ## Category, Market Size, and Category Growth
 
-OpenCode fits into the categories of **AI coding assistants**, **agentic developer tools**, and **agent harnesses / MCP clients**, overlapping with terminal‑native AI dev tools and local automation agents. [^oyzm5n] [^uzp0m9] [^8vmz37] [^0grg2r] Analyst and consulting reports on this precise niche do not mention OpenCode by name, but they place AI coding assistants and developer‑productivity AI as a rapidly growing segment within the broader AI software tools market, which is projected to grow at high double‑digit CAGR over the next several years according to general AI‑developer‑tools analyses from major firms (inferred from the category, not from OpenCode‑specific data).  
+OpenCode fits into the categories of **AI coding assistants**, **agentic developer tools**, and **[[concepts/Explainers for AI/Agent Harnesses|Agent Harnesses]] / MCP clients**, overlapping with terminal‑native AI dev tools and local automation agents. [^oyzm5n] [^uzp0m9] [^8vmz37] [^0grg2r] Analyst and consulting reports on this precise niche do not mention OpenCode by name, but they place AI coding assistants and developer‑productivity AI as a rapidly growing segment within the broader AI software tools market, which is projected to grow at high double‑digit CAGR over the next several years according to general AI‑developer‑tools analyses from major firms (inferred from the category, not from OpenCode‑specific data).  
 
 # Competitive Landscape
 

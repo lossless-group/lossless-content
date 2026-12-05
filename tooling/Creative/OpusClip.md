@@ -24,7 +24,7 @@ cf_last_run_retrieval: 2026-11-17T19:38:16.609Z
 ---
 
 [[EventCut AI]]
-[[AI Powered Video Editors]]
+[[concepts/Explainers for AI/AI Powered Video Editors]]
 
 ## Value Proposition & Features
 

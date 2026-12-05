@@ -23,6 +23,6 @@ Similar to [[ScreenStudio]]
 
 [[Video Editing]]
 
-[[AI Powered Video Editors]]
+[[concepts/Explainers for AI/AI Powered Video Editors]]
 
 

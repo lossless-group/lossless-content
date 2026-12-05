@@ -85,7 +85,7 @@ Buildx originated as an official [[Tooling/Software Development/Developer Experi
 
 ## Category, Market Size, and Category Growth
 
-Buildx fits within the **[[Container-Management Tools]]**, **[[Vocabulary/Developer Tools|Developer Tools]]**, and **DevOps tooling** categories as it is a Docker CLI plugin for extended build capabilities with BuildKit used in containerized application development and CI/CD. [^tn8i2u] [^d3swku] Broader market analyses consistently describe the containerization and DevOps tools market (including Docker‑related build tooling) as rapidly growing, driven by cloud‑native adoption, although no source breaks out Buildx specifically from Docker or container build tools as a separate market segment. [^tn8i2u] [^5nshp5] Precise market‑size figures for “Buildx” alone are not available; it is best considered part of the growth of Docker and container DevOps tooling in general. [^tn8i2u] [^5nshp5]
+Buildx fits within the **[[concepts/Market-Categories/Container-Management Tools]]**, **[[Vocabulary/Developer Tools|Developer Tools]]**, and **DevOps tooling** categories as it is a Docker CLI plugin for extended build capabilities with BuildKit used in containerized application development and CI/CD. [^tn8i2u] [^d3swku] Broader market analyses consistently describe the containerization and DevOps tools market (including Docker‑related build tooling) as rapidly growing, driven by cloud‑native adoption, although no source breaks out Buildx specifically from Docker or container build tools as a separate market segment. [^tn8i2u] [^5nshp5] Precise market‑size figures for “Buildx” alone are not available; it is best considered part of the growth of Docker and container DevOps tooling in general. [^tn8i2u] [^5nshp5]
 
 ---
 

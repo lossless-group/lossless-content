@@ -35,10 +35,10 @@ cf_last_run_model: Perplexity sonar-pro
 [[concepts/Explainers for AI/Semantic AI|Semantic AI]]
 [[Vocabulary/Data Models|Data Modeling]]
 [[concepts/Explainers for AI/Artificial Intelligence|Enterprise AI]]
-[[Semantic Layers]]
+[[concepts/Explainers for AI/Semantic Layers]]
 
 # Value Proposition & Features
-Ellie AI is a **full-stack enterprise data-modeling platform** that uses AI and an [[concepts/Explainers for AI/Model Context Protocol|MCP]] Server to help teams create a “universal [[Semantic Layers]] for agentic AI.”[^b6b0ie] Its product positioning centers on helping data teams build, document, and govern data products faster through collaborative modeling, automation, and integrations. [^b6b0ie] [^k988ai]
+Ellie AI is a **full-stack enterprise data-modeling platform** that uses AI and an [[concepts/Explainers for AI/Model Context Protocol|MCP]] Server to help teams create a “universal [[concepts/Explainers for AI/Semantic Layers]] for agentic AI.”[^b6b0ie] Its product positioning centers on helping data teams build, document, and govern data products faster through collaborative modeling, automation, and integrations. [^b6b0ie] [^k988ai]
 
 Core capabilities include automated modeling and documentation, visual conceptual-to-physical design, and governance workflows for rules, ownership, and policies. [^b6b0ie] [^9r92cs] Ellie also emphasizes compatibility with warehouse and data-governance ecosystems, including support for data-vault, dimensional, lakehouse, and star-schema modeling plus integrations with [[Tooling/AI-Toolkit/AI Infrastructure/Collibra|Collibra]] and Microsoft Purview. [^b6b0ie] [^zqon0l]
 

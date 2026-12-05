@@ -27,7 +27,7 @@ for_clients:
   - Alpha-JWC
   - Lossless
 ---
-[[Self-Improving Agents]]
+[[concepts/Explainers for AI/Self-Improving Agents]]
 
 [[concepts/Explainers for AI/Prompt Engineering|Prompt Engineering]]
 [[concepts/Explainers for AI/Agentic Engineering|Agentic Engineering]]

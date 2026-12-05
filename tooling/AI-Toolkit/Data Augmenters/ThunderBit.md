@@ -14,6 +14,6 @@ site_name: ThunderBit
 slug: thunderbit
 at_semantic_version: 0.0.0.1
 ---
-[[Tooling/Web Browsers/Chrome|Chrome]]
+[[Tooling/Web Browsers/Google Chrome|Google Chrome]]
 [[concepts/Explainers for AI/AI Powered Data Capture|AI Powered Data Capture]]
 [[Vocabulary/Web Scraping|Web Scrapers]]

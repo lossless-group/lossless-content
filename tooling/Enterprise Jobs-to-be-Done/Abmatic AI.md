@@ -46,7 +46,7 @@ cf_last_run_retrieval: 2026-12-02T06:59:56.926Z
 
 ## Value Proposition & Features
 
-Abmatic AI is an AI-powered [[concepts/Account-Based Marketing|Account-Based Marketing]] execution platform founded in 2023 and headquartered in San Francisco, with a reported workforce of three. [^E1] Its stated value proposition is to consolidate visitor identification, website personalization, intent, advertising, outbound, and attribution into one platform that syncs with a CRM. [^E1]
+Abmatic AI is an AI-powered [[concepts/Account-Based Marketing|Account-Based Marketing]] execution platform founded in 2023 and headquartered in San Francisco, with a reported Nworkforce of three. [^E1] Its stated value proposition is to consolidate visitor identification, website personalization, intent, advertising, outbound, and attribution into one platform that syncs with a CRM. [^E1]
 
 - **Account-based campaign execution:** Helps marketers build targeted ABM campaigns and execute multichannel programs. [^E1]
 - **Website personalization:** Supports hyper-personalized web experiences for target accounts. [^E1]

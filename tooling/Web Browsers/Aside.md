@@ -40,7 +40,7 @@ https://docs.aside.com/changelog/native
 
 # Value Proposition & Features
 
-Aside is an **AI-powered [[Chromium]] browser** designed to “get complex work done across your websites, accounts, and history,” shifting the browser from a passive viewer into an active agent that performs multi-step tasks for you. [^kvtso5] [^fbt213] [^39ovma] It embeds an agent that can read pages, control the cursor, fill forms, download files, and maintain long-lived context and memory across tasks, with a local‑first privacy stance. [^vt8xyn] [^2yfk5e] [^uymwq9]
+Aside is an **AI-powered [[Tooling/Web Browsers/Chromium]] browser** designed to “get complex work done across your websites, accounts, and history,” shifting the browser from a passive viewer into an active agent that performs multi-step tasks for you. [^kvtso5] [^fbt213] [^39ovma] It embeds an agent that can read pages, control the cursor, fill forms, download files, and maintain long-lived context and memory across tasks, with a local‑first privacy stance. [^vt8xyn] [^2yfk5e] [^uymwq9]
 
 ### Core product features (2–3 sentences each)
 
@@ -128,7 +128,7 @@ Aside is less appropriate for users who primarily want a **simple, lightweight, 
 ## Viable Alternatives
 
 - **Claude Fable / Anthropic’s agentic browsing** – Explicitly referenced in launch materials; Aside is pitched as “an AI browser that outperforms Claude Fable,” making Claude’s browser agent a direct benchmark and alternative. [^4r84z3]  
-- **Traditional Chromium-based browsers (e.g., [[Tooling/Web Browsers/Chrome|Chrome]], [[Tooling/Web Browsers/Brave Browser|Brave Browser]])** – A Facebook post contrasts Aside with Chrome and Brave, which “just open websites” and require manual work, positioning them as less automated but widely available alternatives. [^39ovma]  
+- **Traditional Chromium-based browsers (e.g., [[Tooling/Web Browsers/Google Chrome|Google Chrome]], [[Tooling/Web Browsers/Brave Browser|Brave Browser]])** – A Facebook post contrasts Aside with Chrome and Brave, which “just open websites” and require manual work, positioning them as less automated but widely available alternatives. [^39ovma]  
 - **Other AI-powered browser agents** – Benchmarks describing Aside as a “top browser agent” imply competition with other agentic browsing tools that embed LLMs into the browser to perform tasks, though specific names are not listed. [^kvtso5]  
 
 ## Competitor Table
