@@ -2,7 +2,7 @@
 title: Native Shells for Web Apps with Tauri
 lede: The web apps we live in all day, like Plane and GitHub, get lost among browser tabs. Wrap each one in its own small native app, with its own Dock icon, window, login and notifications, so it feels like software you installed.
 date_created: 2026-12-01
-date_modified: 2026-12-01
+date_modified: 2026-12-02
 date_authored_initial_draft: 2026-12-01
 date_authored_current_draft: 2026-12-01
 date_authored_final_draft:
@@ -28,6 +28,10 @@ slug: native-shells-for-web-apps-with-tauri
 site_uuid: c7642b86-4bf2-4182-b2d3-dd4ccec59f98
 publish: true
 image_prompt: A messy browser window overflowing with dozens of identical tabs, and beside it a tidy desktop Dock where a few of those tabs have become their own glowing app icons, each in its own neat window. Calm, crisp, a little playful.
+banner_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-12/Native-Shells-for-Web-Apps-with-Tauri_banner_image_1796196010020_nl8_Gfysj.webp
+portrait_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-12/Native-Shells-for-Web-Apps-with-Tauri_portrait_image_1796196010927_3eVWKS454_.webp
+square_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-12/Native-Shells-for-Web-Apps-with-Tauri_square_image_1796196011377_VYHYdOCTh.webp
+banner_image_taller: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-12/Native-Shells-for-Web-Apps-with-Tauri_banner_image_taller_1796196011795_zsQhjVZ9hV.webp
 ---
 
 # Native Shells for Web Apps with Tauri

@@ -11,7 +11,7 @@ augmented_with:
   - Claude Code on Claude Opus 5.5
 category: Open-Specification
 date_created: 2026-11-22
-date_modified: 2026-11-24
+date_modified: 2026-12-02
 status: Draft
 publish: true
 site_uuid: c6c032fb-2a8f-457b-9f36-d5173ad8133f
@@ -28,6 +28,7 @@ tags:
   - Open-Source
 authors:
   - Michael Staton
+  - Tanuj Siripurapu
 type: Specs
 image_prompt: A robot cowboy on horseback lassoing glowing articles, videos and RSS icons out of a stampede of junk content across an open prairie, while a human editor on the ranch-house porch reviews the catch. Western, energetic and slightly humorous.
 banner_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Lasso-Self-Generating-Content-Farm-for-Content-Marketing_banner_image_1795478513845_tyEYSBxXZ.webp
@@ -385,7 +386,7 @@ Every stage above calls tools: search, scrape, crawl, extract, feeds, brand asse
 
 The [agent-harnesses study](../../ai-labs/studies/agent-harnesses/README.md) asked how harnesses decide which tools are in scope. Its [inquiry](../../ai-labs/studies/agent-harnesses/context-v/inquiry/Targeted-Questions-for-Cross-Product-Shell.md) found two patterns worth copying:
 
-- **One interface for every tool.** In [[Goose]], every extension speaks MCP, including built-in tools that never start a separate process. opencode merges built-ins, plugins and MCP servers into one registry and filters it per agent with pattern rules.
+- **One interface for every tool.** In [[Tooling/AI-Toolkit/AI Interfaces/AI Workspaces/Goose]], every extension speaks MCP, including built-in tools that never start a separate process. opencode merges built-ins, plugins and MCP servers into one registry and filters it per agent with pattern rules.
 - **Visible is not the same as allowed.** goose keeps "can the agent see this tool" (extension config) apart from "can it fire without asking" (`AlwaysAllow` / `AskBefore` / `NeverAllow`). For us: search can always fire, publishing always asks.
 
 [Tome](../../ai-labs/studies/agent-harnesses/context-v/profiles/Profile__Tome.md) shows the same idea one layer up: one catalog, written into each harness's own config. The study lists self-evolving tools as its thinnest area. Every harness it pinned loads tools statically, and only the unpinned candidate youtu-agent has meta-agents that generate tools. This spec has to do new work here.
