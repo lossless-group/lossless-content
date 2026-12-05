@@ -1,6 +1,6 @@
 ---
 date_created: 2026-06-17
-date_modified: 2026-11-07
+date_modified: 2026-12-03
 amazon_url: https://a.co/d/0ezN7hKT
 url: https://www.danpink.com/books/drive/
 tags:
@@ -19,13 +19,16 @@ cf_last_run: 2026-11-07T06:58:09.774Z
 cf_last_run_model: Perplexity sonar-pro
 isbn_13: "9781594488849"
 isbn_10: "1594488843"
-subtitle: "the surprising truth about what motivates us"
+subtitle: the surprising truth about what motivates us
 book_authors:
-  - "Daniel H. Pink"
-publisher: "Riverhead Books"
+  - Daniel H. Pink
+publisher: Riverhead Books
 year_first_published: 2009
-open_library_url: "https://openlibrary.org/works/OL15016965W"
-cover_image: "https://covers.openlibrary.org/b/id/14649541-L.jpg"
+open_library_url: https://openlibrary.org/works/OL15016965W
+cover_image: https://covers.openlibrary.org/b/id/14649541-L.jpg
+full_title: "Drive: The Surprising Truth About What Motivates Us"
+aliases:
+  - "Drive: The Surprising Truth About What Motivates Us"
 ---
 
 # Drive
@@ -74,7 +77,7 @@ cover_image: "https://covers.openlibrary.org/b/id/14649541-L.jpg"
 ## Adjacent Sources
 
 - [[books/A Whole New Mind]]
-- [[books/To Sell Is Human]]
+- [[Sources/Books/To Sell Is Human]]
 - [[concepts/Intrinsic Motivation]]
 - [[concepts/Autonomy Mastery Purpose]]
 - [[concepts/Psychological Safety]]

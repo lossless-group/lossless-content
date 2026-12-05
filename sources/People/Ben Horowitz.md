@@ -16,7 +16,7 @@ wikipedia_url: https://en.wikipedia.org/wiki/Ben_Horowitz
 - Earned BA in Computer Science from Columbia University and MS from UCLA. [^wq7fbn] [^loc89e]
 - Early career: engineer at [[organizations/Silicon Graphics International]], product manager and VP roles at Netscape (1995), VP of AOL eCommerce post-acquisition. [^wq7fbn] [^loc89e]
 - Co-founded Loudcloud (1999, pivoted to Opsware 2002), CEO until $1.6B HP acquisition (2007); then SVP at HP. [^2toruu] [^wq7fbn] [^loc89e]
-- Co-founded Andreessen Horowitz (2009) with [[Marc Andreessen]]; manages $42B AUM, invests in bold founders like those behind Skype, Lyft, Okta. [^wq7fbn] [^loc89e]
+- Co-founded Andreessen Horowitz (2009) with [[Sources/People/Marc Andreessen]]; manages $42B AUM, invests in bold founders like those behind Skype, Lyft, Okta. [^wq7fbn] [^loc89e]
 - Signature contribution: Authored NYT bestsellers on startup leadership and culture; created a16z Cultural Leadership Fund for tech diversity. [^loc89e]
 
 # Catalog of Notable Works
@@ -32,7 +32,7 @@ wikipedia_url: https://en.wikipedia.org/wiki/Ben_Horowitz
 - Delivers operator-grade frameworks like "wartime CEO" (ruthless prioritization in survival mode) vs. peacetime (growth-focused), essential for founders hitting product-market fit walls. [^wq7fbn] [^2qpx7a]
 - Teaches culture as repeated behaviors ("What You Do Is Who You Are"), diagnosing why perks fail and rituals succeed in high-stakes teams. [^2toruu]
 - Prioritizes resilient founders over ideas, illuminating VC evaluation in uncertain tech domains like cloud and AI. [^wq7fbn]
-- Installs mental models for non-formulaic crises (e.g., layoffs, pivots), drawn from Opsware's brink-of-failure turnaround—directly applicable to [[Pivot]] and [[Wartime CEO]]. [^2qpx7a]
+- Installs mental models for non-formulaic crises (e.g., layoffs, pivots), drawn from Opsware's brink-of-failure turnaround—directly applicable to [[Vocabulary/Pivot]] and [[Wartime CEO]]. [^2qpx7a]
 
 # Best Starting Points
 - [*The Hard Thing About Hard Things*](https://a16z.com/the-hard-thing-about-hard-things/) — Seminal book capturing raw CEO pain points; most accessible entry to his Opsware-honed wisdom. [^loc89e]
@@ -42,7 +42,7 @@ wikipedia_url: https://en.wikipedia.org/wiki/Ben_Horowitz
 - Opsware story via Wikipedia — Free overview of his founder-to-investor arc; substantive foundation for his credibility. [^2toruu]
 
 # Adjacent Sources
-- [[Marc Andreessen]] — Co-founder of a16z; complements Horowitz's operations focus with product vision.
+- [[Sources/People/Marc Andreessen]] — Co-founder of a16z; complements Horowitz's operations focus with product vision.
 - [[The Hard Thing About Hard Things]] — His flagship book; primary artifact of his thinking.
 - [[What You Do Is Who You Are]] — Second book; extends culture frameworks.
 - [[Sources/People/Influencers/Paul Graham]] — Y Combinator essays on startup hardship; similar founder advice, often cited in tandem.

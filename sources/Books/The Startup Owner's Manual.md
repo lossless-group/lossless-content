@@ -75,7 +75,7 @@ our_take: ''
 - [[The Four Steps to the Epiphany]]
 - [[The Lean Startup]]
 - [[Steve Blank]]
-- [[Bob Dorf]]
+- [[Sources/People/Bob Dorf]]
 - [[Customer Development]]
 - [[Minimum Viable Product]]
 

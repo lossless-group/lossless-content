@@ -10,19 +10,19 @@ language: "en"
 transcript_engine: "supadata"
 date_transcribed: "2026-08-09T04:42:34.209Z"
 date_created: 2026-08-09
-date_modified: 2026-08-09
+date_modified: 2026-12-02
 ---
 
 # Why Every Developer Needs to Understand CI/CD
 
-> ❤️ Free CI/CD Cheatsheet: https://ko-fi.com/s/abbb1b6ce2  💻 Code Snippets: https://www.codeslides.app/share/f1648e9e3c397ad83eccf478a2fd78d9  💬 Join our Discord Community: https://discord.gg/wvwtHx3hCV  📬 Get more free cheatsheets and exclusive playbooks by joining our newsletter: https://newsletter.novadesigns.dev  ✉️ Business Inquiries: novadesignscontact@gmail.com  Learn CI/CD in an easy way! In this video, you'll build a simple Continuous Integration (CI) pipeline using YAML and GitHub Actions.  We'll cover:  * Setting up workflow triggers * Checking out your code * Installing Node.js and dependencies * Running tests automatically * Creating a reliable development workflow  Understanding CI/CD early in your software engineering journey helps you catch bugs faster and automate repetitive tasks, making your projects more reliable and production-ready.  If you enjoyed this tutorial, subscribe for more software engineering content and let us know in the comments if you'd like to see a video on Continuous Deployment (CD) next.  Tools Used: VS Code Pexels (Videos) Pixabay (Sound Effects) GIPHY (GIFs) Flaticon (Icons) CodeSlides (Code Animations)  #cicd #githubactions #devops #webdevelopment #webdev #javascript #nodejs #softwareengineering #tutorial
+> ❤️ Free CI/CD Cheatsheet: https://ko-fi.com/s/abbb1b6ce2  💻 Code Snippets: https://www.codeslides.app/share/f1648e9e3c397ad83eccf478a2fd78d9  💬 Join our Discord Community: https://discord.gg/wvwtHx3hCV  📬 Get more free cheatsheets and exclusive playbooks by joining our newsletter: https://newsletter.novadesigns.dev  ✉️ Business Inquiries: novadesignscontact@gmail.com  Learn CI/CD in an easy way! In this video, you'll build a simple Continuous Integration (CI) pipeline using YAML and GitHub Actions.  We'll cover:  * Setting up workflow triggers * Checking out your code * Installing Node.js and dependencies * Running tests automatically * Creating a reliable development workflow  Understanding CI/CD early in your software engineering journey helps you catch bugs faster and automate repetitive tasks, making your projects more reliable and production-ready.  If you enjoyed this tutorial, subscribe for more software engineering content and let us know in the comments if you'd like to see a video on Continuous Deployment (CD) next.  Tools Used: VS Code Pexels (Videos) Pixabay (Sound Effects) GIPHY (GIFs) Flaticon (Icons) CodeSlides (Code Animations)  #cicd #Github-Actions #DevOps #Web-Development #JavaScript #Software-Engineering #Tutorial
 
 [Watch or listen at the source](https://youtu.be/omB2JkC4QfA?si=zjhGo4-ffjuRBJz3)
 
 :::transcript
 [00:00] If I could give one piece of advice to every developer who's just finished building their first project, it wouldn't be learn Docker or pick up Kubernetes. It would be to understand CI/CD [music]
 
-[00:09] early because it changes the way you think about shipping software entirely. [music] So, let me just get straight into it. When I first heard the term CI/CD, I thought it was some fancy DevOps thing
+[00:09] early because it changes the way you think about shipping software entirely. [music] So, let me just get straight into it. When I first heard the term [[concepts/Continuous Integration and Continuous Delivery|CI/CD]], I thought it was some fancy DevOps thing
 
 [00:20] that only big companies with big teams needed to worry about. So, I ignored it. What I didn't realize is that CI/CD or continuous [music] integration and continuous deployment is about continuously validating changes and
 

@@ -5,7 +5,7 @@ aliases:
 cf_last_run: 2026-05-10T04:20:53.464Z
 cf_last_run_model: Perplexity sonar-pro
 date_created: 2025-03-30
-date_modified: 2026-05-10
+date_modified: 2026-12-02
 site_uuid: 69b9a8fb-89e9-4b9a-93aa-57d6341fa780
 publish: true
 title: David Heinemeier Hansson
@@ -14,6 +14,8 @@ at_semantic_version: 0.0.0.1
 wikipedia_url: https://en.wikipedia.org/wiki/David_Heinemeier_Hansson
 ---
 # David Heinemeier Hansson
+
+https://youtu.be/OVh2T6j4AiQ?is=pgj41k0cImSMCwJa
 
 Creator of [[Ruby on Rails]]. Co-author of [[Rework]] and [[Getting Real]].
 
@@ -80,3 +82,4 @@ Creator of [[Ruby on Rails]]. Co-author of [[Rework]] and [[Getting Real]].
 [3]: [David Heinemeier Hansson - YouTube](https://www.youtube.com/@dhh37)
 [4]: [David Heinemeier Hansson (DHH)](https://dhh.dk)
 [5]: [David Heinemeier Hansson - HEY World](https://world.hey.com/dhh)
+- Transcript: [[Use These 16 New CSS Features Instead of JavaScript]] — source: https://youtu.be/mUdAoSwJ8Uw?is=3kU_502QfB4DKMUg

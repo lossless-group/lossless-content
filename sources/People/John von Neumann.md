@@ -49,7 +49,7 @@ John von Neumann was a **person**: a Hungarian-American mathematician, physicist
 
 ## Why It Matters to Innovators
 
-- **Models before mechanisms:** Von Neumann demonstrates how formal models can reveal the structure of a problem before a product or institution exists, a core habit of [[Systems Thinking]].
+- **Models before mechanisms:** Von Neumann demonstrates how formal models can reveal the structure of a problem before a product or institution exists, a core habit of [[concepts/Systems Thinking]].
 - **Strategy is relational:** *Theory of Games and Economic Behavior* treats outcomes as dependent on the choices of others, making it useful for [[Competitive Strategy]], negotiation, platform design, and ecosystem competition.[4][6]
 - **General-purpose infrastructure:** His computing work helped shift computers from specialized calculators toward flexible, programmable systems—an early example of [[Platform Innovation]].[1][2]
 - **Cross-domain transfer:** His work moved between pure mathematics, physics, economics, computing, and defense, showing how [[Interdisciplinary Innovation]] can create breakthroughs at field boundaries.[1][2]

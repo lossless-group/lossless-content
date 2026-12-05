@@ -61,7 +61,7 @@ for_clients:
 - **It treats APIs as products.** Designing for users, rather than exposing internal systems, supports [[concepts/Platform Thinking]] and makes integration quality part of the value proposition. [^k1rr06]
 - **It creates a bridge between strategy and implementation.** Capability identification begins with what users need to achieve, then separates those needs from later interface decisions. [^zt5odf]
 - **It makes constraints design inputs.** Security, efficiency, context, and evolution are treated as design dimensions, helping teams diagnose whether an integration problem is conceptual, operational, or technical. [^67gce0] [^zt5odf]
-- **It installs a layered mental model.** The book distinguishes capabilities, programming interfaces, descriptions, and enriched design artifacts—useful for [[Systems Thinking]] and [[Vocabulary/Separation of Concerns|Separation of Concerns]]. [^gqhl0p] [^zt5odf]
+- **It installs a layered mental model.** The book distinguishes capabilities, programming interfaces, descriptions, and enriched design artifacts—useful for [[concepts/Systems Thinking]] and [[Vocabulary/Separation of Concerns|Separation of Concerns]]. [^gqhl0p] [^zt5odf]
 - **It supports ecosystem innovation.** User-friendly, interoperable APIs reduce friction for partners, internal teams, and third-party developers, reinforcing [[concepts/Composability]] and [[concepts/Platform Strategy]]. [^67gce0] [^zt5odf]
 
 ## Best Starting Points
