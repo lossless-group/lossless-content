@@ -29,7 +29,7 @@ Significant breakthroughs in computer vision, OCR, and computational geometry ha
 
 Substantial amounts of the Indian state of Maharashtra have been through the [[projects/Emergent-Innovation/Examples/Farmer Cup]] of the [[organizations/Paani Foundation]]. 
 
-Self-driving cars were almost entirely catalyzed by the [[projects/Emergent-Innovation/Examples/DARPA Grand Challenge]], one of many challenges published, promoted, and hosted by [[organizations/DARPA]]. 
+Self-driving cars were almost entirely catalyzed by the [[projects/Emergent-Innovation/Examples/DARPA Grand Challenge]], one of many challenges published, promoted, and hosted by [[organizations/The Defense Advanced Research Projects Agency]]. 
 
 The challenges do not need any immediate, direct commercial application. In many ways, it is better that there is none -- it allows for more authenticity in promotion, and widens the net to allow anyone anywhere to feel like they might have a shot.  For instance, the [[projects/Emergent-Innovation/Examples/Kremer Prize]] was largely the project of the British Aeronautics industry. Yet, they did not create a challenge for "fuel efficient airplanes." Instead, the challenge was to create an aircraft that could run a small obstacle course with only "human power" -- resulting in a panoply of designs that would allow planes to take off and glide in a manner essentially like pedaling a bicycle. 
 

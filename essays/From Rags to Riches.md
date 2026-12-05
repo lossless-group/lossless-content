@@ -1,19 +1,23 @@
 ---
 date_created: 2024-11-08
-date_modified: 2025-11-16
+date_modified: 2026-12-03
 site_uuid: 20654883-39a1-44b4-a6ca-b7afbe5cff17
 title: From Rags to Riches
-lede: "Retrieval Augmented Generation transforms raw data into enterprise AI gold—if you set it up right."
+lede: Retrieval Augmented Generation transforms raw data into enterprise AI gold—if you set it up right.
 date_authored_initial_draft: 2024-11-08
 date_authored_current_draft: 2025-04-24
 at_semantic_version: 0.0.0.1
 status: To-Do
 augmented_with: Perplexica AI
-category: 'Full-Body Commitments'
+category: Full-Body Commitments
 portrait_image: https://ik.imagekit.io/xvpgfijuw/uploads/lossless/essays/2025-05-04_portraitimage_From-Rags-to-Riches_1c824280-8f16-4a82-abc0-bbcbefc2648e_6fPgp5R15.jpg
 image_prompt: "A split scene: on top, a young street pauper in old London; below, a glowing software architecture diagram showing an AI chip fed by databases and fileservers, symbolizing the leap from rags to riches through RAG. The mood is transformative and technical."
 banner_image: https://ik.imagekit.io/xvpgfijuw/uploads/lossless/essays/2025-05-04_bannerimage_From-Rags-to-Riches_a256493c-2ecf-471a-a6e8-6c428858c704_GqCMJtk3M.jpg
-tags: [Best-Practices, AI-Human-Workflow, AI-RAG-Stack, Retrieval-Augmented-Generation]
+tags:
+  - Best-Practices
+  - AI-Human-Workflow
+  - Retrieval-Augmented-Generation
+  - RAG-Stack
 authors:
   - Michael Staton
 ---

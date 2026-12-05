@@ -20,7 +20,7 @@ authors:
 ![](https://i.imgur.com/Kdb5uZ3.png)
 
 [[System Design]]
-[[Systems Thinking]]
+[[concepts/Systems Thinking]]
 [[concepts/Documentation First Development|Spec-Driven Development]]
 
 

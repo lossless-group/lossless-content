@@ -119,7 +119,7 @@ Steve Sasson was an engineer at [[organizations/Kodak|Kodak]] when he invented t
 On the success of AT&T, many brilliant inventors were searching for a wireless method of transmitting data.  Guglielmo Marconi was the first to crack it, sending a transmission 1.5 miles, or 2.4km, in 1895. By 1897, he was sending signals 34 miles, 55km, within England. By 1899, he sent signals across the English Channel. In 1900, he filed his famous patent and renamed his corporate entity Marconi's Wireless Telegraph Company. In 1909, Marconi was awarded the Nobel Prize in Physics. 
 ## Data
 
-[[organizations/DARPA|DARPA]] did not have a vision for the Internet.  As America entered the Nuclear Age, the American Defense establishment became paranoid that a single bomb could wipe out all of their data.  [[organizations/DARPA|DARPA]] published its usual challenge to the public: invent a way to network computers so we could make data redundant. 
+[[organizations/The Defense Advanced Research Projects Agency|The Defense Advanced Research Projects Agency]] did not have a vision for the Internet.  As America entered the Nuclear Age, the American Defense establishment became paranoid that a single bomb could wipe out all of their data.  [[organizations/The Defense Advanced Research Projects Agency|The Defense Advanced Research Projects Agency]] published its usual challenge to the public: invent a way to network computers so we could make data redundant. 
 
 [[Vocabulary/Multi-Modal Databases|Multi-Modal Databases]]
 

@@ -68,7 +68,7 @@ Services that use **proxies**, **API-driven browsers**, and **[[Vocabulary/Agent
 - **GeoSurf**
 - **ScraperAPI**
 - [[Tooling/AI-Toolkit/Data Augmenters/ScrapeGraphAI|ScrapeGraphAI]]
-- **[[PyProxy]]** (popular in market research contexts for enhancing data collection and analysis[^fgli9d])
+- **[[Tooling/Enterprise Jobs-to-be-Done/PyProxy]]** (popular in market research contexts for enhancing data collection and analysis[^fgli9d])
 - **SOCKS5 and HTTPS Data Center Proxies** (broadly adopted in large enterprises for security and scale[^fnq3bg] [^bcw5lk])
 
 #### **API-Driven Browser Services and Frameworks**
