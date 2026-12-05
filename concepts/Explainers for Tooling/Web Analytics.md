@@ -5,7 +5,7 @@ title: Web Analytics
 slug: web-analytics
 at_semantic_version: 0.0.0.8
 date_created: 2025-01-02
-date_modified: 2026-12-02
+date_modified: 2026-12-03
 tags:
   - Web-Analytics
   - Digital-Marketing-Tools
@@ -13,6 +13,7 @@ aliases:
   - Digital-Marketing Analytics
   - digital-marketing analytics
 ---
+[[Vocabulary/Hidden Markov Models|Hidden Markov Models]]
 
 
 :::tool-showcase

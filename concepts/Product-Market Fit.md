@@ -47,7 +47,7 @@ The condition is not a permanent state but rather a dynamic equilibrium that req
 
 ## Origins
 
-Venture capitalist [[Marc Andreessen]] coined the term "product-market fit."[^hki8w3] [^urn6bs] [^8i8aqd] Andreessen's formulation defines PMF as "finding a good market with a product capable of satisfying that market."[^hki8w3] The term emerged within venture capital and startup discourse as a conceptual tool to distinguish between products with genuine market traction and those that remained solutions in search of a problem. Andreessen's framing emphasized the primacy of market demand over product elegance—a counterintuitive insight that reoriented how founders and investors thought about the relationship between product development and market validation.
+Venture capitalist [[Sources/People/Marc Andreessen]] coined the term "product-market fit."[^hki8w3] [^urn6bs] [^8i8aqd] Andreessen's formulation defines PMF as "finding a good market with a product capable of satisfying that market."[^hki8w3] The term emerged within venture capital and startup discourse as a conceptual tool to distinguish between products with genuine market traction and those that remained solutions in search of a problem. Andreessen's framing emphasized the primacy of market demand over product elegance—a counterintuitive insight that reoriented how founders and investors thought about the relationship between product development and market validation.
 
 ## Evolution
 

@@ -4,7 +4,7 @@ tags:
   - Personal-Use
   - Personal-Productivity
 date_created: 2026-11-27
-date_modified: 2026-11-30
+date_modified: 2026-12-03
 site_uuid: 2659e2db-cb1c-4979-a941-4cd88d0d897e
 publish: true
 title: Personal Productivity
@@ -17,6 +17,12 @@ cf_last_run_model: Perplexity sonar-pro
 https://youtu.be/AeV5F0ppaGw?si=htsewZdCGoP0Vbwf
 
 [[Time Savers]]
+
+[[Sources/Transcripts/Why The Smartest People I Know Set Constraints, Not Goals|Why The Smartest People I Know Set Constraints, Not Goals]]
+[[Sources/Books/Getting Real|Getting Real]]
+[[Sources/Books/Rework|Rework]]
+[[Sources/Books/Getting Things Done]]
+[[concepts/SMART Goals]]
 
 # Defining and Describing Personal Productivity
 

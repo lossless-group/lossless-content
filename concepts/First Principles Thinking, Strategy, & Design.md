@@ -1,11 +1,13 @@
 ---
 date_created: 2026-05-10
-date_modified: 2026-05-10
+date_modified: 2026-12-03
 tags:
   - Management-Strategies
   - Innovation-Cookbook
 cf_last_run: 2026-05-10T04:25:14.814Z
 cf_last_run_model: Perplexity sonar-pro
+aliases:
+  - First Principles
 ---
 
 # Defining and Describing First Principles Thinking, Strategy, & Design

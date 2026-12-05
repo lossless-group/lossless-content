@@ -2,17 +2,21 @@
 aliases:
   - Organizational Design
 date_created: 2026-06-15
-date_modified: 2026-06-15
-cf_last_run: "2026-06-15T20:27:00.218Z"
-cf_last_run_model: "Perplexity sonar-pro"
+date_modified: 2026-12-03
+cf_last_run: 2026-06-15T20:27:00.218Z
+cf_last_run_model: Perplexity sonar-pro
 for_clients:
   - Param
   - Laerdal
   - Tonguc
-tags: [Organizational-Designs, Organizational-Productivity, Management-Strategies, Lossless-Thinking]
+tags:
+  - Organizational-Designs
+  - Organizational-Productivity
+  - Management-Strategies
+  - Lossless-Thinking
 site_uuid: ef46e6d5-4759-4b95-b43f-06c50866a8db
 publish: true
-title: "Organization Design"
+title: Organization Design
 slug: organization-design
 at_semantic_version: 0.0.1.1
 ---

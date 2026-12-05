@@ -5,7 +5,7 @@ title: Harness Adapters
 slug: harness-adapters
 at_semantic_version: 0.0.0.1
 date_created: 2026-12-02
-date_modified: 2026-12-02
+date_modified: 2026-12-03
 cf_last_run: 2026-12-02T05:30:59.810Z
 cf_last_run_model: Perplexity sonar-pro
 ---
@@ -16,6 +16,8 @@ cf_last_run_model: Perplexity sonar-pro
 
 
 https://youtu.be/pgDz0khIkZs?is=SgJvKLlYw1NwXYnK
+
+https://youtu.be/4HxZQwxABYo?is=eKUarVeyQKDqkY-L
 
 # Defining and Describing Harness Adapters
 

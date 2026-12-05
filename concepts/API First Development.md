@@ -1,6 +1,6 @@
 ---
 date_created: 2025-03-30
-date_modified: 2026-08-23
+date_modified: 2026-12-03
 site_uuid: a399d356-1ba1-433c-a6ec-9bda21feffc2
 tags:
   - State-Of-The-Art-Practices
@@ -14,12 +14,17 @@ cf_last_run_model: Perplexity sonar-deep-research
 for_clients:
   - Laerdal
   - Param
+  - Edviro
+  - Lossless
+  - AI-Camp
 aliases:
   - API First
   - API-First
   - api-first
   - api-first development
 ---
+https://youtu.be/AZRHnbgJIec?is=KupuXgZcJjoe2PC4
+
 # Defining and Describing API First Development
 
 ```mermaid

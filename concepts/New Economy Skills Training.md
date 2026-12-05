@@ -22,7 +22,7 @@ cf_last_run_model: Perplexity sonar-pro
 ---
 
 
-[[Turing College]]
+[[Tooling/Training/Turing College]]
 
 [[Tooling/Training/Enki|Enki]]
 

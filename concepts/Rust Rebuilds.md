@@ -1,6 +1,6 @@
 ---
 date_created: 2025-08-28
-date_modified: 2026-07-24
+date_modified: 2026-12-03
 site_uuid: 79b5c9d6-be97-4157-a634-37c11be6035b
 publish: true
 title: Rust Rebuilds
@@ -11,6 +11,7 @@ authors:
 augmented_with: Perplexity AI
 aliases:
   - Rust Rewrites
+  - Rust Rewrite
 ---
 [[Tooling/Software Development/Developer Experience/Bun|Bun]]
 

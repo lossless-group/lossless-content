@@ -73,7 +73,7 @@ AI and [[Large Language Models]] (LLMs) are transforming how businesses handle d
 - **Capabilities:**
     
     - Extract data from websites with dynamic content or anti-bot measures.
-    - Process non-standard formats like embedded tables, [[PDFs]], or images.
+    - Process non-standard formats like embedded tables, [[Vocabulary/PDFs]], or images.
     - Use [[Vocabulary/Natural Language Processing|Natural Language Processing]] (NLP) to clean and contextualize the data.
 - **Notable Providers:**
     

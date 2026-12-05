@@ -1,29 +1,34 @@
 ---
-date_created: 2026-10-10
-date_modified: 2026-11-06
-site_uuid: 67736382-8384-4bd8-aa9a-69bb57a3400d
+date_created: 2026-11-14
+date_modified: 2026-12-04
+site_uuid: 2ee413c9-c637-4bac-9054-da7463edbd7c
 publish: true
-title: Mobility-as-a-Service
-slug: mobility-as-a-service
+title: Ride-Hail
+slug: ride-hail
 at_semantic_version: 0.0.0.1
 cf_last_run: 2026-11-06T17:39:29.590Z
 cf_last_run_model: Perplexity sonar-pro
 tags:
   - Market-Maps
   - Investment-Categories
-image_prompt: "A commuter holds up a phone showing one ticket, and from it a single dotted route connects a bike share, a tram, a ferry, and a scooter across a busy city map, each vehicle waving her aboard in turn."
+image_prompt: A commuter holds up a phone showing one ticket, and from it a single dotted route connects a bike share, a tram, a ferry, and a scooter across a busy city map, each vehicle waving her aboard in turn.
 banner_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Mobility_as_a_Service_banner_image_1794972315735_JFp81ei_J.webp
 portrait_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Mobility_as_a_Service_portrait_image_1794972324688_QSc7HJ1Rj.webp
-lede: "Plan, book, and pay for the bus, the bike, and the robotaxi in one app, and the car in your driveway starts to look optional."
+lede: Plan, book, and pay for the bus, the bike, and the robotaxi in one app, and the car in your driveway starts to look optional.
+aliases:
+  - Ridesharing
+  - Ride-Hail
+  - MaaS
 ---
 
 
 [[organizations/Uber|Uber]]
-[[organizations/Lyft]]
+[[organizations/Lyft|Lyft]]
 [[Lime]]
 [[client-content/Hypernova/Files/Portfolio/Yassir|Yassir]]
-[[Tooling/Products/Waymo]]
+[[Tooling/Products/Waymo|Waymo]]
 [[organizations/Tesla|Tesla]]
+[[Gojek]]
 
 # Snapshot
 

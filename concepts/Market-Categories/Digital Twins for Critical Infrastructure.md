@@ -19,7 +19,7 @@ lede: "Utilities and transit operators are building virtual copies of the grid a
 [[Vocabulary/Data Centers|Datacenter]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Data Center Operators|Datacenter Operators]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Operations|Datacenter Operations]]
-[[Real-World Telemetry]]
+[[Vocabulary/Real-World Telemetry]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 
 ---

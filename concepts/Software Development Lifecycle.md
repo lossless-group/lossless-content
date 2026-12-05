@@ -1,13 +1,14 @@
 ---
 aliases: ["SDLC"]
 date_created: 2025-09-05
-date_modified: 2025-10-17
+date_modified: 2026-12-04
 site_uuid: 8ea13bd6-3112-4f5f-8a0c-014e79e7d564
 publish: true
 title: "Software Development Lifecycle"
 slug: software-development-lifecycle
 at_semantic_version: 0.0.1.1
 ---
+[[Tooling/Software Development/DevOps/Developer Experience/Harness.io]]
 
 
 ***

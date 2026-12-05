@@ -57,7 +57,7 @@ A second origin stream comes from the formalization of modern configuration-focu
 - [INI](https://en.wikipedia.org/wiki/INI_file) — the classic sectioned configuration format that influenced later simple config syntaxes. [^9csipq]
 - [Lua](https://www.lua.org/) — [[Tooling/Software Development/Programming Languages/Lua|Lua]] — originally created as a configuration language at Tecgraf before becoming a general-purpose scripting language. [^ieh9gw]
 - [JSON](https://www.json.org/) — [[Sources/Standards-and-Specs/JSON|JSON]] — not a configuration language by origin, but widely repurposed for configuration because of its simplicity and ubiquity. [^9csipq] [^trf2t4]
-- [Dhall](https://dhall-lang.org/) — [[Dhall]] — a typed configuration language often discussed in the same DSL family as HCL and Jsonnet. [^lu5c92]
+- [Dhall](https://dhall-lang.org/) — [[Tooling/Software Development/Programming Languages/Dhall]] — a typed configuration language often discussed in the same DSL family as HCL and Jsonnet. [^lu5c92]
 
 # Case Studies
 

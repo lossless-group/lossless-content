@@ -25,7 +25,7 @@ for_clients:
 [[Tooling/Enterprise Jobs-to-be-Done/Twenty|Twenty]]
 [[Tooling/Software Development/Developer Experience/DevTools/Pi Coding Agent|Pi]]
 [[Tooling/Software Development/Cloud Infrastructure/NextCloud|NextCloud]]
-[[Outline]]
+[[Tooling/Productivity/Advanced Documents/Outline]]
 
 
 

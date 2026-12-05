@@ -26,7 +26,7 @@ cf_last_run_model: Perplexity sonar-pro
 - _Knowledge management turns what an organization knows into something people can find, share, improve, and use._
 - Knowledge management (KM) is the structured practice of creating, capturing, organizing, KMsharing, applying, and retaining organizational knowledge. [^up9y7h] It combines organizational processes, human collaboration, information practices, and technology to support institutional objectives. [^up9y7h]
 - The field is multidisciplinary, drawing on organizational science, cognitive science, library and information science, information systems, and management research. [^e0e3v0]
-- KM applies wherever knowledge must move between people, teams, systems, or organizational generations—for example, during innovation, [[onboarding]], expert [[concepts/Business Process Handoffs|Handoffs]], mergers, compliance work, and operational improvement. [^i6jjcv] [^up9y7h]
+- KM applies wherever knowledge must move between people, teams, systems, or organizational generations—for example, during innovation, [[Onboarding]], expert [[concepts/Business Process Handoffs|Handoffs]], mergers, compliance work, and operational improvement. [^i6jjcv] [^up9y7h]
 
 ```mermaid
 flowchart LR

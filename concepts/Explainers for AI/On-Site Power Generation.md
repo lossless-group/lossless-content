@@ -26,7 +26,7 @@ for_clients:
 [[ExoWatt]]
 [[content-areas/AI-Factories-Datacenters/Organizations/Amperesand|Amperesand]]
 [[content-areas/AI-Factories-Datacenters/Organizations/Giga Energy|Giga Energy]]
-[[Bloom Energy]]
+[[content-areas/AI-Factories-Datacenters/Organizations/Bloom Energy]]
 
 
 [[content-areas/AI-Factories-Datacenters/Concepts/Smart Grids|Smart Grids]]

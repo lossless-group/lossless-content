@@ -2,7 +2,7 @@
 cf_last_run: 2026-06-11T02:40:26.511Z
 cf_last_run_model: Perplexity sonar-pro
 date_created: 2026-06-08
-date_modified: 2026-06-11
+date_modified: 2026-12-03
 site_uuid: d1832dba-09da-4bff-90a2-a43a89526880
 publish: true
 title: AI‑Ready Data Platforms
@@ -10,12 +10,12 @@ slug: ai-ready-data-platforms
 at_semantic_version: 0.0.1.1
 tags:
   - AI-Native
-  - Ai-Rag-Stack
   - Data-Catalogs
   - Data-Cleaning
   - Data-Sources
   - Data-Orchestrators
   - AI-Readiness
+  - RAG-Stack
 for_clients:
   - Laerdal
   - Param

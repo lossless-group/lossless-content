@@ -39,7 +39,7 @@ An open source variant is [[Tooling/Productivity/Advanced Documents/Affine|Affin
 An early market entrant was [[Tooling/Productivity/Advanced Documents/Quip|Quip]], quickly acquired by [[Salesforce]] and likely has strong integrations with the [[Salesforce]] platform and tooling, thus potentially being good for [[client-content/Laerdal/Sources/Laerdal Entities/Sales Support|Sales Support]]. 
 
 [[Tooling/Productivity/Advanced Documents/CraftDocs|CraftDocs]], [[Tooling/Productivity/Advanced Documents/Obsidian|Obsidian]].
-[[Outline]]
+[[Tooling/Productivity/Advanced Documents/Outline]]
 
 
 

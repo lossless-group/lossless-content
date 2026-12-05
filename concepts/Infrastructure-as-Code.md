@@ -1,7 +1,7 @@
 ---
 aliases: [Infrastructure as Code, IaC]
 date_created: 2025-08-28
-date_modified: 2025-08-28
+date_modified: 2026-12-03
 site_uuid: 36dbcc65-4720-49e6-84fb-e05a41c2c222
 publish: true
 title: Infrastructure as Code
@@ -11,6 +11,7 @@ authors:
   - Michael Staton
 augmented_with: Perplexity AI
 ---
+https://youtu.be/vIJdaBr7K4s?is=ltV8ZfZ4qgKcIqPg
 
 ***
 > [!info] **Perplexity Query** (2025-08-28T15:13:06.993Z)

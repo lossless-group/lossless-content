@@ -1,6 +1,6 @@
 ---
 date_created: 2025-05-27
-date_modified: 2026-08-08
+date_modified: 2026-12-04
 site_uuid: 3b040f09-5578-4a74-a05d-a2f03752c3d4
 tags:
   - Emergent-Innovation-Examples
@@ -17,11 +17,14 @@ at_semantic_version: 0.0.0.1
 [[concepts/Bottoms Up Innovation|Bottoms Up Innovation]]
 [[essays/Technology wants to be Emergent|Technology wants to be Emergent]]
 
+
+[[concepts/Emergence]]
+
 [Heartbeat](https://github.com/prouast/heartbeat) a [[concepts/Public Repository|Public Repository]]
 
 [[projects/Emergent-Innovation/Examples/(SSH) Secure Shell|Secure Shell]]
 [[concepts/Open Source Alternatives|Open Source Alternatives]]
-[[Kerberos Consortium]]
+[[projects/Emergent-Innovation/Examples/Kerberos|Kerberos Consortium]]
 [[projects/Emergent-Innovation/Standards/RISC-V|RISC-V]]
 [[organizations/The Linux Foundation|The Linux Foundation]]
 [[essays/The Power of Challenges|The Power of Challenges]]

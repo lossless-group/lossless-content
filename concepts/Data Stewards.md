@@ -78,7 +78,7 @@ A recurring formulation in current sources is that stewardship is the “operati
 
 # Case Studies
 
-One common pattern is the enterprise governance program where policy exists, but no one has clear responsibility for applying it to actual [[Data Domains]]. [^pctww2] [^rkqig6] [^q1rvdw] In that setting, data stewards become the named operators who maintain definitions, monitor quality, and coordinate fixes, turning abstract policy into repeatable daily practice. [^rkqig6] [^0qarvi] [^mfsvj9] This shows the core value of the concept: stewardship closes the gap between governance design and operational reality. [^rkqig6] [^yfwa6i]
+One common pattern is the enterprise governance program where policy exists, but no one has clear responsibility for applying it to actual [[concepts/Explainers for Tooling/Data Domains]]. [^pctww2] [^rkqig6] [^q1rvdw] In that setting, data stewards become the named operators who maintain definitions, monitor quality, and coordinate fixes, turning abstract policy into repeatable daily practice. [^rkqig6] [^0qarvi] [^mfsvj9] This shows the core value of the concept: stewardship closes the gap between governance design and operational reality. [^rkqig6] [^yfwa6i]
 
 A second pattern is the domain-based stewardship model described by TDWI and others, where stewards are assigned to specific business domains such as customer, product, or financial data. [^8n4lbj] [^i2mjfr] That arrangement gives stewards enough subject-matter knowledge to decide what the data means, what “good” looks like, and which issues matter most for the business. [^i2mjfr] [^l6h5oz] This illustrates why the role is usually business-facing rather than purely technical: stewardship depends on context as much as tooling. [^r6dq6e] [^t7ih5j]
 
