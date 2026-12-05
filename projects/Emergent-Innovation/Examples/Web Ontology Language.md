@@ -35,7 +35,7 @@ However, elements of OWL are indirectly used more broadly through other technolo
 
 In conclusion, while not yet a household term like [[Tooling/Software Development/Programming Languages/HTML|HTML]] or [[projects/Emergent-Innovation/Standards/SQL|SQL]], Web Ontology Language has significantly influenced the pace of innovation in areas such as artificial intelligence, data science, and knowledge management. Its impact is more profound than its broad adoption might suggest.
 
-[[organizations/DARPA|DARPA]]
+[[organizations/The Defense Advanced Research Projects Agency|The Defense Advanced Research Projects Agency]]
 [[Semantic Web]]
 [[Vocabulary/Semantic HTML|Semantic HTML]]
 [[concepts/Explainers for AI/Knowledge Graphs|Knowledge Graph]]

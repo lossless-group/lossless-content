@@ -1,7 +1,8 @@
 ---
 date_created: 2025-08-17
-date_modified: 2026-06-02
+date_modified: 2026-12-03
 ---
+https://youtube.com/shorts/P-mv2hQc43E?is=2B7ozOI4gSR4tfhO
 
 # Tokens, Context Windows, Truncation & Branching
 
@@ -12,7 +13,7 @@ date_modified: 2026-06-02
 This article outlines three fundamentals:
 
 * **Tokens** — the unit models use to measure and process text, including language‑dependent effects.
-* **Context windows** — how much information can be considered at once, and how window size shapes behavior.
+* **[[concepts/Explainers for AI/Context Window|Context Windows]]** — how much information can be considered at once, and how window size shapes behavior.
 * **Truncation & branching** — deliberate strategies when inputs do not fit, and when exploring multiple answers is beneficial.
 
 ---
@@ -53,7 +54,7 @@ A **context window** is the maximum amount of text a model can consider in a sin
 ### 3.2 Long documents and conversations
 
 * **Document sprawl**. Pasting entire documents invites dilution and truncation. Salient fragments are more effective than full dumps.
-* **Layout and OCR**. Scanned PDFs and screenshots introduce noise (headers, footers, footnotes). Without preprocessing, models may latch onto irrelevant fragments.
+* **Layout and [[Vocabulary/OCR|OCR]]**. Scanned PDFs and screenshots introduce noise (headers, footers, footnotes). Without preprocessing, models may latch onto irrelevant fragments.
 * **Conversation drift**. Extended chats can exceed window capacity; earlier instructions may be truncated or overshadowed by later turns, altering tone or rules.
 
 ---
