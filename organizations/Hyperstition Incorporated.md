@@ -1,9 +1,13 @@
 ---
 title: Hyperstition Incorporated
-aliases: [Hyperstition]
+aliases:
+  - Hyperstition
 date_created: 2026-10-04
-date_modified: 2026-10-04
-tags: [Deep-Tech-Week-ATX-2026, Community-Organizers-Services]
+date_modified: 2026-12-03
+tags:
+  - Deep-Tech-Week-ATX-2026
+  - Community-Organizers-Services
+x_url: https://x.com/hyperstition_vc
 ---
 
 ## Events

@@ -16,7 +16,7 @@ cf_last_run: 2026-11-14T21:45:12.423Z
 cf_last_run_model: Perplexity sonar-pro
 ---
 
-[[Ride-Hail]]
+[[concepts/Market-Categories/Mobility-as-a-Service]]
 [[concepts/Market-Categories/Mobility-as-a-Service|Mobility-as-a-Service]]
 [[Sources/Books/Platform Scale|Platform Scale]]
 
@@ -120,7 +120,7 @@ As of 2026-11-14,
 - [[DoorDash]]
 - [[Uber]]
 - [[Lyft Pink]]
-- [[Ride-Hail|Ridesharing]]
+- [[concepts/Market-Categories/Mobility-as-a-Service|Ridesharing]]
 - [[Platform Economies]]
 
 

@@ -1,3 +1,19 @@
+---
+site_uuid: 2918b48c-b497-4780-b342-23200c5039c6
+publish: true
+title: DARPA
+slug: darpa
+at_semantic_version: 0.0.0.1
+date_created: 2025-06-07
+date_modified: 2026-12-05
+aliases:
+  - DARPA
+tags:
+  - Government-Agencies
+  - Open-Innovation
+  - Emergent-Innovation-Examples
+  - Influential-Organizations
+---
 
 > [!NOTE] AI Explains ([[Tooling/AI-Toolkit/Model Producers/Mistral]])
 > **DARPA's Role in Sparking New Industries and Innovations**

@@ -1,9 +1,16 @@
 ---
-url: https://www.apache.org/
-wikipedia_url: https://en.wikipedia.org/wiki/The_Apache_Software_Foundation
+url: "https://www.apache.org/"
+wikipedia_url: "https://en.wikipedia.org/wiki/The_Apache_Software_Foundation"
 date_created: 2025-03-30
-date_modified: 2026-06-02
-aliases: [Apache]
+date_modified: 2026-12-03
+aliases:
+  - Apache
+  - Apache Software Foundation
+site_uuid: e14cef8d-7dbc-4f7f-9d4c-82e47c86fe6e
+publish: true
+title: "The Apache Software Foundation"
+slug: the-apache-software-foundation
+at_semantic_version: 0.0.0.1
 ---
 1. Apache HTTP Server (httpd): A robust, commercial-grade, featureful, and mature web server used to serve web content across the Internet.
 

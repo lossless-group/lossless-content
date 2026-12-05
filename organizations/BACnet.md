@@ -105,7 +105,7 @@ As of 2026-10-10,
 
 - [[ASHRAE]]
 - [[BACnet Testing Laboratories]]
-- [[Building Automation Systems]]
+- [[concepts/Market-Categories/Building Automation Systems]]
 - [[Interoperability Standards]]
 - [[Building Automation Protocols]]
 

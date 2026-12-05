@@ -11,6 +11,6 @@ tags:
   - Influential-Organizations
 ---
 [[concepts/The Share Economy]]
-[[Ride-Hail]]
+[[concepts/Market-Categories/Mobility-as-a-Service]]
 [[Vocabulary/The Gig Economy|The Gig Economy]]
 

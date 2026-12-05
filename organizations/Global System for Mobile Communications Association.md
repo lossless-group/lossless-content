@@ -131,7 +131,7 @@ As of 2026-11-27,
 - [[ETSI]]
 - [[organizations/Institute of Electrical and Electronics Engineers|IEEE]]
 - [[ITU]]
-- [[Mobile World Congress]]
+- [[Sources/Events/Mobile World Congress]]
 - [[Sources/Standards-and-Specs/5G|5G]]
 - [[6G]]
 
