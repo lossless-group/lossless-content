@@ -5,7 +5,7 @@ title: Functional Health
 slug: functional-health
 at_semantic_version: 0.0.0.1
 date_created: 2026-12-03
-date_modified: 2026-12-04
+date_modified: 2026-12-05
 url: https://www.functionhealth.com/
 og_title: Function Health — check your health
 og_description: It’s time you own your health. Function includes 160+ lab tests and personalized protocols for instant action. Tracked over time in one secure place.
@@ -344,12 +344,12 @@ No reliable source in the available results establishes Function Health’s foun
 
 Sources for Table: [^f3] [^f2] [^f1]
 
-Andreessen Horowitz  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Andreessen Horowitz|Andreessen Horowitz]]  
 Andreessen Horowitz Bio + Health  
 Aglaé Ventures  
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Alumni Ventures|Alumni Ventures]]  
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Andreessen Horowitz|Andreessen Horowitz]] Cultural Leadership Fund  
-Battery Ventures  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Battery Ventures|Battery Ventures]]  
 Blake Griffin  
 [[BroadLight Capital]]   
 Caleb Williams  
@@ -359,12 +359,12 @@ Draft Ventures
 Dylan Efron  
 Elaine Welteroth  
 Embiid Ventures  
-FirstMark Capital  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/FirstMark|FirstMark]] Capital  
 Founders Circle Capital  
-[[Founders Future]]  
-[[vertical-toolkits/Alternatives/Venture-Capital-Firms/G9 Ventures]]  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Founders Future|Founders Future]]  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/G9 Ventures|G9 Ventures]]  
 General Catalyst Customer Value Fund  
-[[vertical-toolkits/Alternatives/Venture-Capital-Firms/HartBeat Ventures]]  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/HartBeat Ventures|HartBeat Ventures]]  
 Harpreet Singh Rai  
 J Balvin  
 Jay Shetty  
@@ -375,8 +375,8 @@ Kevin Hart
 Madison Skinner  
 Magic Johnson  
 Matt Damon  
-Menlo Ventures  
-Motley Fool Ventures  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Menlo Ventures|Menlo Ventures]]  
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Motley Fool Ventures]]  
 NBA  
 NFDG  
 Nikolay Storonsky’s QuantumLight  
@@ -391,7 +391,7 @@ Ryan Murphy
 Samsung Next  
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Seedcamp|Seedcamp]]  
 Taijuan Walker  
-[[Vanderbilt University]]  
+[[organizations/Vanderbilt University]]  
 Weekend Fund  
 Wisdom Ventures  
 WNBA  

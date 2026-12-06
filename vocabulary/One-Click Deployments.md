@@ -57,7 +57,7 @@ One-click deployments refer to platforms or tools that simplify the process of d
     
     - Many one-click deployment platforms integrate with cloud providers, enabling users to scale their applications seamlessly (e.g., adding resources or handling increased traffic) without dealing with underlying infrastructure.
     
-6. **Supporting the [[Open-Source Ecosystem]]**
+6. **Supporting the [[concepts/Explainers for Tooling/Open-Source Ecosystems]]**
     
     - One-click deployment tools help popularize open-source projects by making them more accessible. This, in turn, grows the user base and encourages contributions to the software.
 

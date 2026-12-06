@@ -22,5 +22,5 @@ aliases:
   - Verily Health
   - Verily Life Sciences
 ---
-[[Precision Medicine]]
+[[concepts/Market-Categories/Precision Medicine]]
 [[Linea Avey]]

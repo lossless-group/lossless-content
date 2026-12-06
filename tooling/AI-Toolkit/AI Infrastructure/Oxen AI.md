@@ -84,7 +84,7 @@ It is not clearly positioned for consumers seeking a standalone chatbot, general
 - **Weights & Biases:** Experiment tracking, dataset and artifact management, and machine-learning operations workflows.
 - **[[Tooling/AI-Toolkit/Data Augmenters/Data Version Control]]:** Git-oriented versioning and pipeline tooling for datasets and machine-learning artifacts.
 - **[[Tooling/AI-Toolkit/Agentic AI/Agentic Workspaces/MLflow]]:** Open-source tooling for experiment tracking, model lifecycle management, and deployment.
-- **[[Label Studio]]:** Data-labeling and evaluation workflows that can complement model-development platforms.
+- **[[Tooling/AI-Toolkit/Label Studio]]:** Data-labeling and evaluation workflows that can complement model-development platforms.
 
 ## Competitor Table
 

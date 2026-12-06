@@ -1,7 +1,24 @@
 ---
-date_modified: 2025-04-12
+date_modified: 2026-12-05
 site_uuid: f91d3c65-d518-4ce8-8d9a-f0247db6cf13
 date_created: 2025-04-06
+aliases:
+  - S-Curve
+publish: true
+title: S-Curves
+slug: s-curves
+at_semantic_version: 0.0.0.1
+for_clients:
+  - Laerdal
+  - Param
+  - Tonguc
+  - Lossless
+  - FullStackVC
+tags:
+  - Innovation-Cookbook
+  - Open-Innovation
+  - Conceptual-Frameworks
+  - Management-Concepts
 ---
 
 ## for Market Adoption

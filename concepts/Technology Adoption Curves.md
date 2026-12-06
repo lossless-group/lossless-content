@@ -18,7 +18,7 @@ cf_last_run_model: Perplexity sonar-pro
 ---
 
 [[Vocabulary/S-Curves|S-Curves]]
-[[J-Curves]]
+[[Vocabulary/J-Curves]]
 [[N-Curves]]
 
 [[Sources/Books/Crossing the Chasm|Crossing the Chasm]]

@@ -3,7 +3,7 @@ aliases:
   - CVC
   - CVCs
 date_created: 2025-08-16
-date_modified: 2026-11-07
+date_modified: 2026-12-05
 tags:
   - Venture-Capital
   - Private-Markets-Strategies
@@ -16,7 +16,7 @@ title: Corporate Venture Capital
 slug: corporate-venture-capital
 at_semantic_version: 0.0.0.1
 ---
-
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/Motley Fool Ventures]]
 
 # Corporate Venture Capital: Strategic Investment in the Innovation Economy
 

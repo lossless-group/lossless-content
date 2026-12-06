@@ -33,7 +33,7 @@ Marc Andreessen is an American software engineer, entrepreneur, and venture capi
 ## The People Behind It
 
 - Andreessen was born in Cedar Falls, Iowa, in 1971 and developed an early interest in computers. [^o1z7ex]
-- He studied computer science at the [[University of Illinois]] at [[UI Urbana-Champaign]]. [^o1z7ex]
+- He studied computer science at the [[organizations/University of Illinois]] at [[UI Urbana-Champaign]]. [^o1z7ex]
 - While working at NCSA, he helped develop Mosaic, a graphical browser designed to make the emerging Web easier to navigate. [^o1z7ex] [^ivy0be]
 - He co-founded [[Netscape]] Communications with Jim Clark after graduating, turning browser technology into a major commercial Internet platform. [^ivy0be] [^eb6wio]
 - He later co-founded Opsware and became a cofounder and general partner at Andreessen Horowitz. [^t7m6rf] [^d665ma]

@@ -9,7 +9,7 @@ title: "Data Labeling"
 slug: data-labeling
 at_semantic_version: 0.0.0.1
 ---
-[[Label Studio]]
+[[Tooling/AI-Toolkit/Label Studio]]
 
 
 

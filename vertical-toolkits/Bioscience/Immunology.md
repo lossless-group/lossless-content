@@ -64,7 +64,7 @@ In pharmaceutical and investment usage, “immunology” can denote a commercial
 - **Antonyms**:
   - No strict antonym exists; the closest contrasts are **immune ignorance**, meaning failure to account for immune mechanisms, and **non-immune therapeutic development**, meaning approaches whose primary mechanism is unrelated to immunity.
 
-- **Adjacent terms**: [[Biotech]], [[Drug discovery]], [[Immunotherapy]], [[Precision medicine]], [[Biomarkers]], [[Platform technology]]
+- **Adjacent terms**: [[Biotech]], [[Drug discovery]], [[Immunotherapy]], [[concepts/Market-Categories/Precision Medicine]], [[Biomarkers]], [[Platform technology]]
 
 # Usage in Practice
 

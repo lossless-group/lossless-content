@@ -50,7 +50,7 @@ The institute says it leverages “Nature’s genius” to address urgent global
 
 The Wyss conducts translational research spanning medicine, engineering, materials, sustainability, and diagnostics.[6][8] Its teams develop enabling technologies, publish research, secure external funding, and license or otherwise advance promising inventions toward commercialization.[8][10]
 
-- **Organ-on-chip research:** Human [[Organ-on-a-Chip Technology]] systems for modeling disease and testing therapies, including Lyme disease research.[8]
+- **Organ-on-chip research:** Human [[concepts/Market-Categories/Organ-on-a-Chip Technology]] systems for modeling disease and testing therapies, including Lyme disease research.[8]
 - **[[3D Organs]] engineering:** Biological inks and multimaterial 3D printing for vascularized tissues and organoids.[6]
 - **DNA nanotechnology:** DNA nanoswitch platforms for drug discovery and protein-interaction screening.[10]
 - **[[Precision Diagnostics]]:** Extracellular-vesicle methods intended to reveal biomarkers from brain and nervous-system cells.[9]
@@ -137,7 +137,7 @@ As of 2026-11-14,
 - [[Harvard University]]
 - [[Harvard Medical School]]
 - [[Boston Children’s Hospital]]
-- [[Organ-on-a-Chip Technology]]
+- [[concepts/Market-Categories/Organ-on-a-Chip Technology]]
 - [[3D Bioprinting]]
 - [[DNA Nanotechnology]]
 

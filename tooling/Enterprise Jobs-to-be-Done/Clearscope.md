@@ -44,7 +44,7 @@ Clearscope is a content lifecycle platform for researching, writing, optimizing,
 - **Question research:** Surfaces questions audiences ask and sources used by AI answers. [^q6f1nq]
 - **Content monitoring:** Tracks published pages and provides views for content decay, striking-distance opportunities, internal linking, and technical issues. [^xmz5ft] [^ts7hgd]
 - **Workflow integrations:** Extends recommendations into Google Docs, Microsoft Word, and WordPress. [^q6f1nq] [^98qyux]
-- **[[Localization]]:** Supports grading for a city or region and offers Drafts in English, French, German, Italian, and Spanish. [^q6f1nq] [^ts7hgd]
+- **[[Vocabulary/Localization]]:** Supports grading for a city or region and offers Drafts in English, French, German, Italian, and Spanish. [^q6f1nq] [^ts7hgd]
 
 ## Screenshots
 
