@@ -21,7 +21,7 @@ MLOps applies to any organization that has moved beyond one-off model experiment
 
 ## Primary sense — the innovation-consulting sense
 
-[^x6ezn4]6ezn4]: MLOps is "a dynamic set of practices designed to streamline the lifecycle of machine learning (ML) models, from ideation to production," inspired by DevOps principles but adapted to the unique challenges of managing data, experimentation, and model behavior over time.
+[^x6ezn4]: MLOps is "a dynamic set of practices designed to streamline the lifecycle of machine learning (ML) models, from ideation to production," inspired by DevOps principles but adapted to the unique challenges of managing data, experimentation, and model behavior over time.
 
 - **Scope and common usage**: [^x958ni] "Machine learning operations (MLOps), sometimes called ModelOps, creates the structure teams need to move models from experimentation to production with confidence." [^1hxrj0] "MLOps applies DevOps principles to machine learning projects, aiming to automate and streamline the end-to-end machine learning lifecycle. This lifecycle includes training, packaging, validating, deploying, monitoring, and retraining models."
 
@@ -31,7 +31,7 @@ MLOps applies to any organization that has moved beyond one-off model experiment
 
 ---
 
-# Etymology and O [^x6ezn4]in
+# Etymology and Origin
 
 [^x6ezn4]: MLOps is "[i]nspired by the principles of DevOps," adapting software-engineering practices to the particular complexities of machine-learning lifecycle management. The term emerged in the early 2020s as the AI industry matured from isolated research projects to production deployments at scale. Academic computer science and industry practitioners (especially at companies building ML infrastructure) recognized that applying DevOps discipline directly to ML systems was insufficient—models require versioned data, experiment lineage, drift detection, and retraining loops that traditional software CI/CD pipelines do not address.
 
@@ -64,15 +64,15 @@ MLOps applies to any organization that has moved beyond one-off model experiment
 
 # Usage in Practice
 
-[^x958ni]958ni]: "Machine learning operations (MLOps) is the practice of managing how machine learning models are built, deployed, monitored, and maintained so they deliver consistent, reliable outcomes. It adds structure and repeatability to the entire model lifecycle, helping teams keep AI accurate and ready for real [^x6ezn4]rld use."
+[^x958ni]: "Machine learning operations (MLOps) is the practice of managing how machine learning models are built, deployed, monitored, and maintained so they deliver consistent, reliable outcomes. It adds structure and repeatability to the entire model lifecycle, helping teams keep AI accurate and ready for real-world use."
 
 [^x6ezn4]: "By merging the expertise of data scientists, ML engineers, and IT professionals, MLOps ensures that ML systems are robust, scalable, and capable of delivering tangible business value."
 
-[^1hxrj0]hxrj0]: "Data scientists focus on tasks related to training the model, which is referred to as the *inner loop*. Machine learning engineers and IT operations teams handle the *outer loop*, where they apply DevOps practices to package, validate, deploy, and monitor models. When the model needs fine-tuning or retraining, the process loops back to the inner loop." — This framing highlights how MLOps distributes work across roles and creates feedback loops.
+[^1hxrj0]: "Data scientists focus on tasks related to training the model, which is referred to as the *inner loop*. Machine learning engineers and IT operations teams handle the *outer loop*, where they apply DevOps practices to package, validate, deploy, and monitor models. When the model needs fine-tuning or retraining, the process loops back to the inner loop." — This framing highlights how MLOps distributes work across roles and creates feedback loops.
 
-[^n0p1l1]0p1l1]: "In short, the ML Ops lifecycle ensures models stay accurate, reliable, and useful long after deployment. As AI adoption grows, machine learning Ops is becoming a core skill for modern data te. [^x958ni]"
+[^n0p1l1]: "In short, the ML Ops lifecycle ensures models stay accurate, reliable, and useful long after deployment. As AI adoption grows, machine learning Ops is becoming a core skill for modern data te. [^x958ni]"
 
-[^x958ni]: "MLOps closes that gap by adding the governance, automation, and ongoing oversight required to keep models performing as intended." — Direct value proposition for startups run [^x6ezn4]g production ML.
+[^x958ni]: "MLOps closes that gap by adding the governance, automation, and ongoing oversight required to keep models performing as intended." — Direct value proposition for startups running production ML.
 
 [^x6ezn4]: "By providing a clear lineage for ML experiments, MLOps avoids confusion and facilitates collaboration among teams." — Illustrates how MLOps solves organizational and technical debt simultaneously.
 

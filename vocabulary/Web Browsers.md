@@ -56,21 +56,21 @@ A **web browser** is software that allows users to access, retrieve, and view co
 
 Here are some unique features of lesser-known web browsers:
 
-- **Colibri**: This browser eliminates tabs entirely, offering a minimalistic interface. Users can save links, lists, and feeds to their account for easy navigation without [^do8swo]tter. [1]
+- **Colibri**: This browser eliminates tabs entirely, offering a minimalistic interface. Users can save links, lists, and feeds to their account for easy navigation without clutter. [1]
   
-- **Maxthon**: Features a Resource Sniffer to download media from web pages, Split Screen browsing, built-in notes, and a full VPN (BrightVPN). It also includes a blockchain wallet for Web3 compat[^0s1jzs] [^x3vjt4]y. [2] [3]
+- **Maxthon**: Features a Resource Sniffer to download media from web pages, Split Screen browsing, built-in notes, and a full VPN (BrightVPN). It also includes a blockchain wallet for Web3 compatibility. [2] [3]
 
-- **Stainless**: Allows logging into the same website with multiple accounts in separate tabs, a rare feature among b[^x3vjt4]sers. [3]
+- **Stainless**: Allows logging into the same website with multiple accounts in separate tabs, a rare feature among browsers. [3]
 
-- **Qutebrowser**: A keyboard-focused browser with Vim-style bindings for efficient nav[^bw8zj5]tion. [4]
+- **Qutebrowser**: A keyboard-focused browser with Vim-style bindings for efficient navigation. [4]
 
-- **Naver Whale**: Offers excellent translation capabilities for Asian languages and integrates tools like sidebar apps for multi[^bw8zj5]king. [4]
+- **Naver Whale**: Offers excellent translation capabilities for Asian languages and integrates tools like sidebar apps for multitasking. [4]
 
-- **Sielo**: Introduces innovative tab management with floating tabs and a unique in[^bw8zj5]face. [4]
+- **Sielo**: Introduces innovative tab management with floating tabs and a unique interface. [4]
 
-- **Dillo**: Extremely lightweight but lacks support for JavaScript and HTTPS by default, making it ideal for local or simple browsin[^s6rmjv]asks. [6]
+- **Dillo**: Extremely lightweight but lacks support for JavaScript and HTTPS by default, making it ideal for local or simple browsing tasks. [6]
 
-- **Nyxt**: A highly customizable browser with programmable features for advance[^p67w1r]sers. [7]
+- **Nyxt**: A highly customizable browser with programmable features for advanced users. [7]
 
 # Sources
 
@@ -98,7 +98,7 @@ Colibri's interface stands out from other browsers due to its **minimalistic and
 
 - **Links Panel**: A manager for saving and organizing favorite URLs, replacing traditional bookmarks.
 - **Pinboards**: A blend of bookmarks and note-taking for organizing content visually.
-- **Distraction-Free Browsing**: The compact interface maximizes screen space for content by removing clutter like a tab bar, offering a streamli[^do8swo] [^0s1jzs] [^x3vjt4]ience. [1] [2] [3]
+- **Distraction-Free Browsing**: The compact interface maximizes screen space for content by removing clutter like a tab bar, offering a streamlined experience. [1] [2] [3]
 
 This design focuses on simplicity and productivity but may not suit users who rely on multitasking with multiple open t. [^do8swo]
 
@@ -108,40 +108,40 @@ Brave and Arc browsers differentiate themselves with unique features tailored to
 ### [[Tooling/Web Browsers/Brave Browser|Brave Browser]]
 
 1. **Privacy and Security**:
-   - Built-in ad and tracker blocking via "Shields"[^do8swo] [^x3vjt4]nhanced privacy. [1] [3]
-   - Private Windows with Tor for anonymous browsing th[^79wv6h]gh the Tor network. [5]
-   - Fingerprint randomization and anti[^7[^x3vjt4]6h]ishing measures. [3] [5]
+   - Built-in ad and tracker blocking via "Shields" for enhanced privacy. [1] [3]
+   - Private Windows with Tor for anonymous browsing through the Tor network. [5]
+   - Fingerprint randomization and anti-phishing measures. [3] [5]
 
 2. **Rewards System**:
-   - Users can earn Basic Attention Tokens (BAT) by opting into privacy-respecting ads, which can be redeemed or use[^do8swo] [^x3vjt4]upport creators. [1] [3]
+   - Users can earn Basic Attention Tokens (BAT) by opting into privacy-respecting ads, which can be redeemed or used to support creators. [1] [3]
 
 3. **Web3 and Crypto Integration**:
-   - Built-in crypto wallet for managing digital asse[^x3vjt4]without extensions. [3]
+   - Built-in crypto wallet for managing digital assets without extensions. [3]
 
 4. **Speed**:
-   - Faster page loading by blocking ads and trackers, claiming speeds 3x-[^do8swo]faster than Chrome. [1]
+   - Faster page loading by blocking ads and trackers, claiming speeds 3x faster than Chrome. [1]
 
 5. **Additional Features**:
-   - Firewall + VPN, customizable news feeds, and private vid[^x3vjt4] [^p67w1r]ls (Brave Talk). [3] [7]
+   - Firewall + VPN, customizable news feeds, and private video calls (Brave Talk). [3] [7]
 
 ---
 
 ### **[[Tooling/Web Browsers/Arc Browser|Arc Browser]]**
 
 1. **Innovative Tab Management**:
-   - Vertical sidebar for organizing tabs and profiles, with options like pinned tabs, expiring tabs, and tab-specific rules (e.g., opening URLs in[^0s1jzs] [^bw8zj5]nated profiles). [2] [4]
-   - "Spaces" for grouping tabs by context or purpose, making multit[^0s1jzs]ing more efficient. [2]
+   - Vertical sidebar for organizing tabs and profiles, with options like pinned tabs, expiring tabs, and tab-specific rules (e.g., opening URLs in designated profiles). [2] [4]
+   - "Spaces" for grouping tabs by context or purpose, making multitasking more efficient. [2]
 
 2. **Customization and Productivity**:
    - Split View for side-by-side browsing and Picture-[^0s1jzs]Picture for videos. [2]
-   - "Peek" feature allows users to preview links in a smaller window befo[^bw8zj5] [^wan1yj]ly opening them. [4] [8]
+   - "Peek" feature allows users to preview links in a smaller window before fully opening them. [4] [8]
 
 3. **AI Integration**:
-   - Generative AI provides quick website summaries when hovering over l[^bw8zj5]s with Shift+Click. [4]
+   - Generative AI provides quick website summaries when hovering over links with Shift+Click. [4]
 
 4. **User Experience Enhancements**:
-   - Interactive features like animated favorites (e.g., Spotify tile animations) and hidden tools like a f[^0s1jzs] [^s6rmjv]spinner for fun. [2] [6]
-   - Voice search ("Walkie-Talkie") and widget integration for quick acc[^s6rmjv] on mobile devices. [6]
+   - Interactive features like animated favorites (e.g., Spotify tile animations) and hidden tools like a fidget spinner for fun. [2] [6]
+   - Voice search ("Walkie-Talkie") and widget integration for quick access on mobile devices. [6]
 
 Both browsers cater to distinct audiences: Brave focuses on privacy, speed, and crypto integration, while Arc emphasizes productivity, customization, and modern design.
 
