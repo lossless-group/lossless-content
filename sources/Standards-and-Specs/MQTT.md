@@ -196,7 +196,7 @@ The specification‑focused sources do not directly enumerate alternative messag
 **Why it matters:** CoAP challenges MQTT by competing for the same constrained device space with different semantics, which can influence whether future IoT stacks favor event streams (MQTT) or RESTful resource operations (CoAP). [^2avee3] [^ie26s5]
 
 #### [OPC UA PubSub over UDP](https://reference.opcfoundation.org/specs/OPC-10000-14/)
-**Steward:** OPC Foundation. [^w1a1jj]1a1jj]  
+**Steward:** OPC Foundation. [^w1a1jj]  
 **Coverage of the spec:** Provides transport profiles where PubSub runs directly over UDP without MQTT, giving industrial systems options for multicast and low‑latency messaging. [^w1a1jj]  
 **Adoption signal:** Where deterministic timing and tight integration with existing industrial networks are paramount, UDP‑based PubSub may be preferred over MQTT, limiting MQTT’s reach. [^w1a1jj]  
 **Why it matters:** This challenger forces the MQTT ecosystem to support industrial timing and reliability requirements well enough that implementers see benefits in choosing MQTT instead of pure UDP profiles. [^w1a1jj]

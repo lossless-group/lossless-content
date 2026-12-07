@@ -164,65 +164,65 @@ Perhaps most significantly, Fuller's educational vision and his advocacy for com
 ## References
 
 [^fc5npy] Wikipedia - Buckminster Fuller
-[^9ru4w0]ru4w0]: Britannica - R. Buckminster Fuller
-[^6im5xk]im5xk]: Buckminster Fuller Institute - Geodesic Domes
-[^t538ni]538ni]: Buckminster Fuller Institute - Biography
-[^k6gvsg]6gvsg]: LongHouse Reserve - Buckminster Fuller
-[^4j55z1]j55z1]: Wikipedia - Geodesic dome
-[^kq7jt6]q7jt6]: Buckminster Fuller Institute - Synergetics
-[^jtak92]tak92]: Wikipedia - Dymaxion car
-[^xq1ilm]q1ilm]: MIT - Buckminster Fuller, "Spaceship Earth"
-[^3p5frz]5frz]: Wikipedia - Synergetics (Fuller)
-[^g0rtn7]rtn7]: Buckminster Fuller Institute - Dymaxion House
-[^tq6j9x]6j9x]: JSTOR Daily - Buckminster Fuller: Captain of Spaceship Earth
-[^u8je8u]je8u]: Buckminster Fuller Institute - Biography (secondary reference)
-[^uh3amy]3amy]: Routledge - Buckminster Fuller's World Game and Its Legacy
-[^x942kb]42kb]: SFMOMA - Fuller's Legacy in the Bay Area
-[^nmz5p7]z5p7]: Black Mountain College Museum - Fuller and Black Mountain College
-[^oxb1si]b1si]: Morgan Hill Bookstore - Buckminster Fuller's World Game
-[^0wkxpb]kxpb]: Beck Technology - Rebels of Construction
-[^rjq4mh]q4mh]: Buckminster Fuller Institute - Dymaxion Map
-[^zrndy2]ndy2]: Buckminster Fuller Institute - Tensegrity
-[^ysgws6]gws6]: Ecology Prime - Marcus Aurelius, Buckminster Fuller & Sustainability
-[^jz2flw]2flw]: Wikipedia - Dymaxion map
-[^i090mw]90mw]: Wikipedia - Tensegrity
-[^5i9f6x]9f6x]: Wikipedia - Buckminster Fuller (comprehensive)
-[^49ea71]ea71]: CJFearnley - Fuller's Ideas About Human Society
-[^67sbtv]sbtv]: Wikipedia - Buckminsterfullerene
-[^8rc7lj]c7lj]: Lloyd Alter Substack - Ephemerality
-[^k2zff5]zff5]: Beck Technology - Rebels of Construction (secondary)
-[^ghj0xp]j0xp]: LiveScience - Science History: Buckyballs Discovered
-[^yfjb69]jb69]: Wikipedia - Ephemeralization
-[^oljkn7]jkn7]: North Carolina Digital Collections - Fuller's Students at Black Mountain
-[^7s2kvu]2kvu]: Kinfolk/Tim Hornyak - The Education of Buckminster Fuller
-[^2vnvk4]nvk4]: Crystal Bridges - Fuller: Visionary for Contemporary Housing
-[^syqy9a]qy9a]: Black Mountain Research - Fuller's Students 1949
-[^5raj3s]aj3s]: Harvard GSD - Buckminster Fuller Chair
-[^ebk9sh]k9sh]: The Architects Diary - Fuller: Unrealistic Thinker
-[^0au7cn]u7cn]: Wikipedia - Montreal Biosphere
-[^t53csh]3csh]: Wikipedia - Spaceship Earth (Epcot)
-[^w2ehvu]ehvu]: Crystal Bridges - Fuller: Visionary (secondary)
-[^bwm00g]m00g]: Parc Jean-Drapeau - The Biosphere Through Time
-[^845xde]5xde]: Epcot Legacy - Buckminster Fuller is Born
-[^eg4lip]4lip]: WilderUtopia - Buckminster Fuller's World of Sustainable Design
-[^omzn4g]zn4g]: Wikipedia - Buckminster Fuller (comprehensive secondary)
-[^7cq9h0]q9h0]: MacTutor History - R Buckminster Fuller
-[^aisad7]sad7]: Open Culture - Fuller and Other Futurists Make Predictions
-[^rh2noy]2noy]: Buckminster Fuller Estate - Publications
-[^q4lcj5]lcj5]: Buckminster Fuller Institute - Introduction to Fuller
-[^ga1cft]1cft]: Ross Dawson - Best Futurists Ever: Buckminster Fuller
-[^3ttmx3]tmx3]: Larry G. Maguire - The 22 Self Disciplines of Buckminster Fuller
-[^71nyld]nyld]: Planet Small Business - Fuller Had Completely Given Up
-[^5uypi3]ypi3]: Places Journal - Unbuilding Gender
-[^wf37gp]37gp]: Buckyverse - New Views on R. Buckminster Fuller
-[^cltoa4]toa4]: ULI Fuller Research Document
-[^q0aclr]aclr]: Naranjo - R. Buckminster Fuller, Ivan Illich, and Claudio Naranjo
-[^7qcku3]cku3]: Design Science Lab - Buckminster Fuller And the Game of the World
-[^pdtm8x]tm8x]: El Pais - Buckminster Fuller, the Crazy Genius
-[^qx4iiz]4iiz]: Buckminster Fuller Institute - Biography (tertiary reference)
-[^nny91z]y91z]: Buckminster Fuller Institute - What We Do
-[^6h6xnt]6xnt]: AppleInsider - Steve Jobs' Hero Fuller
-[^x1f1kp]f1kp]: Crystal Bridges - Fuller: Visionary (tertiary reference) 
+[^9ru4w0]: Britannica - R. Buckminster Fuller
+[^6im5xk]: Buckminster Fuller Institute - Geodesic Domes
+[^t538ni]: Buckminster Fuller Institute - Biography
+[^k6gvsg]: LongHouse Reserve - Buckminster Fuller
+[^4j55z1]: Wikipedia - Geodesic dome
+[^kq7jt6]: Buckminster Fuller Institute - Synergetics
+[^jtak92]: Wikipedia - Dymaxion car
+[^xq1ilm]: MIT - Buckminster Fuller, "Spaceship Earth"
+[^3p5frz]: Wikipedia - Synergetics (Fuller)
+[^g0rtn7]: Buckminster Fuller Institute - Dymaxion House
+[^tq6j9x]: JSTOR Daily - Buckminster Fuller: Captain of Spaceship Earth
+[^u8je8u]: Buckminster Fuller Institute - Biography (secondary reference)
+[^uh3amy]: Routledge - Buckminster Fuller's World Game and Its Legacy
+[^x942kb]: SFMOMA - Fuller's Legacy in the Bay Area
+[^nmz5p7]: Black Mountain College Museum - Fuller and Black Mountain College
+[^oxb1si]: Morgan Hill Bookstore - Buckminster Fuller's World Game
+[^0wkxpb]: Beck Technology - Rebels of Construction
+[^rjq4mh]: Buckminster Fuller Institute - Dymaxion Map
+[^zrndy2]: Buckminster Fuller Institute - Tensegrity
+[^ysgws6]: Ecology Prime - Marcus Aurelius, Buckminster Fuller & Sustainability
+[^jz2flw]: Wikipedia - Dymaxion map
+[^i090mw]: Wikipedia - Tensegrity
+[^5i9f6x]: Wikipedia - Buckminster Fuller (comprehensive)
+[^49ea71]: CJFearnley - Fuller's Ideas About Human Society
+[^67sbtv]: Wikipedia - Buckminsterfullerene
+[^8rc7lj]: Lloyd Alter Substack - Ephemerality
+[^k2zff5]: Beck Technology - Rebels of Construction (secondary)
+[^ghj0xp]: LiveScience - Science History: Buckyballs Discovered
+[^yfjb69]: Wikipedia - Ephemeralization
+[^oljkn7]: North Carolina Digital Collections - Fuller's Students at Black Mountain
+[^7s2kvu]: Kinfolk/Tim Hornyak - The Education of Buckminster Fuller
+[^2vnvk4]: Crystal Bridges - Fuller: Visionary for Contemporary Housing
+[^syqy9a]: Black Mountain Research - Fuller's Students 1949
+[^5raj3s]: Harvard GSD - Buckminster Fuller Chair
+[^ebk9sh]: The Architects Diary - Fuller: Unrealistic Thinker
+[^0au7cn]: Wikipedia - Montreal Biosphere
+[^t53csh]: Wikipedia - Spaceship Earth (Epcot)
+[^w2ehvu]: Crystal Bridges - Fuller: Visionary (secondary)
+[^bwm00g]: Parc Jean-Drapeau - The Biosphere Through Time
+[^845xde]: Epcot Legacy - Buckminster Fuller is Born
+[^eg4lip]: WilderUtopia - Buckminster Fuller's World of Sustainable Design
+[^omzn4g]: Wikipedia - Buckminster Fuller (comprehensive secondary)
+[^7cq9h0]: MacTutor History - R Buckminster Fuller
+[^aisad7]: Open Culture - Fuller and Other Futurists Make Predictions
+[^rh2noy]: Buckminster Fuller Estate - Publications
+[^q4lcj5]: Buckminster Fuller Institute - Introduction to Fuller
+[^ga1cft]: Ross Dawson - Best Futurists Ever: Buckminster Fuller
+[^3ttmx3]: Larry G. Maguire - The 22 Self Disciplines of Buckminster Fuller
+[^71nyld]: Planet Small Business - Fuller Had Completely Given Up
+[^5uypi3]: Places Journal - Unbuilding Gender
+[^wf37gp]: Buckyverse - New Views on R. Buckminster Fuller
+[^cltoa4]: ULI Fuller Research Document
+[^q0aclr]: Naranjo - R. Buckminster Fuller, Ivan Illich, and Claudio Naranjo
+[^7qcku3]: Design Science Lab - Buckminster Fuller And the Game of the World
+[^pdtm8x]: El Pais - Buckminster Fuller, the Crazy Genius
+[^qx4iiz]: Buckminster Fuller Institute - Biography (tertiary reference)
+[^nny91z]: Buckminster Fuller Institute - What We Do
+[^6h6xnt]: AppleInsider - Steve Jobs' Hero Fuller
+[^x1f1kp]: Crystal Bridges - Fuller: Visionary (tertiary reference) 
 > 🔍 **Conducting exhaustive research across hundreds of sources...**
 > *This may take 30-60 seconds for comprehensive analysis.*
 > 
