@@ -1,4 +1,6 @@
 ---
+site_uuid: 23663bbb-0653-4e4e-9df2-041e3bdf57b9
+title: Agentic Observability
 tags:
   - Agentic-AI
   - Solutions-For-Scale
@@ -6,7 +8,7 @@ tags:
   - AI-Agents
   - Observability-Tools
 date_created: 2026-10-05
-date_modified: 2026-10-10
+date_modified: 2026-12-07
 cf_last_run: 2026-10-05T19:01:08.328Z
 cf_last_run_model: Perplexity sonar-pro
 cf_retrieved_source_count: 6
@@ -249,7 +251,7 @@ Sources for Table: [^e1] [^e2] [^e5] [^e6] [^049spg]
 
 _Agentic observability makes autonomous AI behavior inspectable rather than mysterious._
 
-Agentic observability is the practice of capturing and analyzing an AI agent’s observable execution path, including model calls, retrieval, tool use, memory operations, state changes, handoffs, errors, latency, cost, and outc. [^pqynx6][15] It applies when an agent performs multi-step, tool-using, or autonomous work whose behavior cannot be explained adequately by a single input-outpu [^g2yway]og.[8] Its purpose is to help teams debug failures, evaluate quality and safety, control cost, enforce governance, and reconstruct what happened during a productio [^dk8xer] [^53xr7e][1][6]
+Agentic observability is the practice of capturing and analyzing an AI agent’s observable execution path, including model calls, retrieval, tool use, memory operations, state changes, handoffs, errors, latency, cost, and outcomes.[15] It applies when an agent performs multi-step, tool-using, or autonomous work whose behavior cannot be explained adequately by a single input-output log.[8] Its purpose is to help teams debug failures, evaluate quality and safety, control cost, enforce governance, and reconstruct what happened during a production run.[1][6]
 
 ```mermaid
 flowchart LR
@@ -266,65 +268,65 @@ G --> H["Final outcome"]
 
 # Uses in Context
 
-- **Engineering and debugging:** Teams use the term to describe structured traces of model calls, tool invocations, latency, token counts, errors, and evaluation s [^dk8xer]es.[1]
-- **Security and compliance:** Agentic observability can provide an audit record of which agent acted, under which identity, which tool it called, and which systems it acc [^dk8xer]ed.[1]
-- **Quality assurance:** Practitioners apply it to replaying complete agent runs and evaluating full traces, sub-traces, or individual spans in produc. [^5f4qhl][12]
-- **Cost management:** Agent observability is used to attribute token usage and expenditure to particular agents, model calls, or workflow [^hbm64l]p [^g9xrfs]][14]
-- **Governance and trust:** It is invoked as a prerequisite for understanding whether an agent’s outputs and actions are accurate, relevant, safe, and comp [^g2yway]n [^g9xrfs]][14]
-- **Operations:** A related usage describes AI agents being integrated into telemetry pipelines for real-time reasoning, root-cause analysis, and remedi [^0gr85f]on.[4]
+- **Engineering and debugging:** Teams use the term to describe structured traces of model calls, tool invocations, latency, token counts, errors, and evaluation scores.[1]
+- **Security and compliance:** Agentic observability can provide an audit record of which agent acted, under which identity, which tool it called, and which systems it accessed.[1]
+- **Quality assurance:** Practitioners apply it to replaying complete agent runs and evaluating full traces, sub-traces, or individual spans in production.[12]
+- **Cost management:** Agent observability is used to attribute token usage and expenditure to particular agents, model calls, or workflow steps.[2][14]
+- **Governance and trust:** It is invoked as a prerequisite for understanding whether an agent’s outputs and actions are accurate, relevant, safe, and compliant.[8][14]
+- **Operations:** A related usage describes AI agents being integrated into telemetry pipelines for real-time reasoning, root-cause analysis, and remediation.[4]
 
 # History of Use
 
 ## Origins
 
-The exact first appearance of the phrase **“agentic observability”** is not established by the available sources. The more established precursor is **agent observability**, defined as visibility into the inputs, outputs, and component parts of an LLM system that uses tools in a [^g2yway]op.[8] The concept emerged from the practical need to extend conventional application-performance monitoring to systems whose behavior unfolds through multi-step decisions, tool calls, retrieval, memory, and state transi [^53xr7e] [^nw6jix][6][9]
+The phrase **“agentic observability”** has no clear first use. The older, better-documented precursor is **agent observability**, defined as visibility into the inputs, outputs, and component parts of an LLM system that uses tools in a loop.[8] The concept emerged from the practical need to extend conventional application-performance monitoring to systems whose behavior unfolds through multi-step decisions, tool calls, retrieval, memory, and state transitions.[6][9]
 
-- Early usage centered on recording the complete lifecycle of an agent task as a structured trace, rather than treating the final answer as the only observable artifac [^pqynx6]][15]
-- Contemporary definitions commonly describe four pillars: monitoring, tracing, evaluation, and govern. [^481y9o][13]
-- The adjective **agentic** is now used in two related ways: to describe observability *of* autonomous agents, and to describe observability systems that themselves use agents for diagnosis or remedi [^h1bey1]on. [^p [^0gr85f]xs][4][7]
+- Early usage centered on recording the complete lifecycle of an agent task as a structured trace, rather than treating the final answer as the only observable artifact.[9][15]
+- Contemporary definitions commonly describe four pillars: monitoring, tracing, evaluation, and governance.[13]
+- The adjective **agentic** is now used in two related ways: to describe observability *of* autonomous agents, and to describe observability systems that themselves use agents for diagnosis or remediation.[3][4][7]
 
 ## Evolution
 
-- **2025 — From LLM monitoring to agent tracing:** Agent observability was framed around visibility into tool-using LLM systems, with production trust depending on visibility into inputs, outputs, and component beh [^g2yway]or.[8]
-- **2026 — From traces to evaluation and governance:** Platforms increasingly combined end-to-end traces with online and offline evaluations, annotation workflows, datasets, cost attribution, and compliance-oriented audit re [^dk8xer] [^53xr7e][1][6 [^5f4qhl]][12]
-- **2026 — From observing agents to agentic operations:** The term expanded to include AI-assisted interpretation of telemetry, root-cause analysis, issue prevention, and remediation across operational syste[^p [^0gr85f]xs][4][7]
+- **2025 — From LLM monitoring to agent tracing:** Agent observability was framed around visibility into tool-using LLM systems, with production trust depending on visibility into inputs, outputs, and component behavior.[8]
+- **2026 — From traces to evaluation and governance:** Platforms increasingly combined end-to-end traces with online and offline evaluations, annotation workflows, datasets, cost attribution, and compliance-oriented audit records.[1][6][10][12]
+- **2026 — From observing agents to agentic operations:** The term expanded to include AI-assisted interpretation of telemetry, root-cause analysis, issue prevention, and remediation across operational systems.[4][7]
 
 # Best Real-World Examples
 
-- [Arize Phoenix](https://arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026/) — reconstructs observable agent execution, including model calls, retrieval, tools, memory, handoffs, errors, latency, cost, and outc. [^pqynx6][15]
-- [Langfuse](https://www.montecarlo.ai/blog-agent-observability-tools) — uses traces and spans to record prompts, responses, latency, token counts, and cost for LLM and tool c. [^g9xrfs][14]
-- [OpenInference](https://www.augmentcode.com/guides/agent-observability-for-ai-coding) — provides span kinds and instrumentation practices for tracing agent workflows, including agent identity and session bound [^hbm64l]es.[2]
-- [OpenObserve](https://agentry.news/openobserve-10-ships-agent-tracing-and-llm-evaluation) — combines agent tracing, LLM monitoring, evaluation, session annotation, datasets, and experimentation in an open-source observability plat. [^8nqxb7][10]
-- [MLflow](https://mlflow.org/articles/tags/best-practices-for-agent-observability/) — describes agent observability through monitoring, tracing, evaluation, governance, and “span-per-tick” execution tra. [^481y9o][13]
-- [Confident AI](https://www.confident-ai.com/knowledge-base/playbook/ai-agent-observability) — captures tool selections, retrievals, memory operations, sub-agent handoffs, model calls, and intermediate execution steps as replayable tr. [^5f4qhl][12]
-- [ITBench SRE Agent](https://huggingface.co/datasets/lyuchao/ITBench-Trajectories) — represents the emerging use of agent trajectories and benchmark datasets for evaluating agents performing IT and site-reliability [^049spg]ks.[5]
+- [Arize Phoenix](https://arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026/) — reconstructs observable agent execution, including model calls, retrieval, tools, memory, handoffs, errors, latency, cost, and outcomes.[15]
+- [Langfuse](https://www.montecarlo.ai/blog-agent-observability-tools) — uses traces and spans to record prompts, responses, latency, token counts, and cost for LLM and tool calls.[14]
+- [OpenInference](https://www.augmentcode.com/guides/agent-observability-for-ai-coding) — provides span kinds and instrumentation practices for tracing agent workflows, including agent identity and session boundaries.[2]
+- [OpenObserve](https://agentry.news/openobserve-10-ships-agent-tracing-and-llm-evaluation) — combines agent tracing, LLM monitoring, evaluation, session annotation, datasets, and experimentation in an open-source observability platform.[10]
+- [MLflow](https://mlflow.org/articles/tags/best-practices-for-agent-observability/) — describes agent observability through monitoring, tracing, evaluation, governance, and “span-per-tick” execution tracing.[13]
+- [Confident AI](https://www.confident-ai.com/knowledge-base/playbook/ai-agent-observability) — captures tool selections, retrievals, memory operations, sub-agent handoffs, model calls, and intermediate execution steps as replayable traces.[12]
+- [ITBench SRE Agent](https://huggingface.co/datasets/lyuchao/ITBench-Trajectories) — represents the emerging use of agent trajectories and benchmark datasets for evaluating agents performing IT and site-reliability tasks.[5]
 
 # Case Studies
 
-**Open-source observability platforms.** OpenObserve’s 2026 release illustrates the movement from conventional logs, metrics, and traces toward a unified AI-observability layer. The release added full-session agent tracing, LLM-specific monitoring, trace and session evaluations, annotation queues, datasets, a testing playground, and experiment workf. [^8nqxb7][10] The change shows that agentic observability is not limited to collecting telemetry: it increasingly includes the ability to inspect, label, evaluate, and compare agent behavior over . [^8nqxb7][10]
+**Open-source observability platforms.** OpenObserve’s 2026 release illustrates the movement from conventional logs, metrics, and traces toward a unified AI-observability layer. The release added full-session agent tracing, LLM-specific monitoring, trace and session evaluations, annotation queues, datasets, a testing playground, and experiment workflows.[10] The change shows that agentic observability is not limited to collecting telemetry: it increasingly includes the ability to inspect, label, evaluate, and compare agent behavior over time.[10]
 
-**AI coding agents.** Guidance for AI coding systems recommends establishing a trace boundary for every agent run, attaching agent and session identifiers, instrumenting the workflow with OpenInference span kinds, attributing model-call costs, and alerting on tool-call loops and context ove [^hbm64l]ow.[2] This operational pattern reflects why ordinary application monitoring is insufficient: coding agents can fail through nondeterministic, multi-step interactions even when individual model calls appear he [^hbm64l]hy.[2]
+**AI coding agents.** Guidance for AI coding systems recommends establishing a trace boundary for every agent run, attaching agent and session identifiers, instrumenting the workflow with OpenInference span kinds, attributing model-call costs, and alerting on tool-call loops and context overflow.[2] This operational pattern reflects why ordinary application monitoring is insufficient: coding agents can fail through nondeterministic, multi-step interactions even when individual model calls appear healthy.[2]
 
-**Production evaluation and trust.** Agent-observability platforms increasingly evaluate not only final answers but also intermediate behavior. Confident AI describes online evaluation at the level of the full run, extracted sub-traces such as planning or retrieval, and individual spans such as a tool . [^5f4qhl][12] Monte Carlo similarly characterizes observability as visibility into an agent’s inputs, outputs, and component parts, linking that visibility to trust in produ [^g2yway]on.[8] Together, these practices show that the unit of analysis is shifting from the response to the **trajectory**: the sequence of decisions, actions, state changes, and outcomes that produced it.[8 [^pqynx6]][15]
+**Production evaluation and trust.** Agent-observability platforms increasingly evaluate not only final answers but also intermediate behavior. Confident AI describes online evaluation at the level of the full run, extracted sub-traces such as planning or retrieval, and individual spans such as a tool call.[12] Monte Carlo similarly characterizes observability as visibility into an agent’s inputs, outputs, and component parts, linking that visibility to trust in production.[8] Together, these practices show that the unit of analysis is shifting from the response to the **trajectory**: the sequence of decisions, actions, state changes, and outcomes that produced it.[8][12][15]
 
 
 ***
 
 # Sources
 
-[^dk8xer]: [What are the best AI agent observability platforms in 2026?](https://www.speakeasy.com/blog/best-ai-agent-observability-platforms-2026)
-[^hbm64l]: [Agent Observability for AI Coding: How to Trace What Your Agents ...](https://www.augmentcode.com/guides/agent-observability-for-ai-coding)
-[^h1bey1]: [What Is Agentic Observability?](https://www.dash0.com/knowledge/what-is-agentic-observability)
-[^0gr85f]: [What Is Agentic Observability? Definition, Benefits, and Real-World ...](https://www.splunk.com/en_us/blog/learn/agentic-observability.html)
-[^049spg]: [lyuchao/ITBench-Trajectories · Datasets at Hugging Face](https://huggingface.co/datasets/lyuchao/ITBench-Trajectories)
-[^53xr7e]: [AI Agent Observability: A Complete Guide for 2026 & Beyond - Atlan](https://atlan.com/know/ai-agent-observability/)
-[^pjs7xs]: [Agentic Observability Is Changing How We Work, and What Matters](https://www.splunk.com/en_us/blog/cto-stack/how-agentic-ai-is-transforming-observability.html)
-[^g2yway]: [What Is Agent Observability? Key Concepts, Use-Cases ...](https://montecarlo.ai/blog-what-is-agent-observability/)
-[^nw6jix]: [Agent observability: The complete guide for 2026 - Articles ...](https://www.braintrust.dev/articles/agent-observability-complete-guide-2026)
-[^8nqxb7]: [OpenObserve 1.0 agent tracing tools](https://agentry.news/openobserve-10-ships-agent-tracing-and-llm-evaluation)
+[1]: [What are the best AI agent observability platforms in 2026?](https://www.speakeasy.com/blog/best-ai-agent-observability-platforms-2026)
+[2]: [Agent Observability for AI Coding: How to Trace What Your Agents ...](https://www.augmentcode.com/guides/agent-observability-for-ai-coding)
+[3]: [What Is Agentic Observability?](https://www.dash0.com/knowledge/what-is-agentic-observability)
+[4]: [What Is Agentic Observability? Definition, Benefits, and Real-World ...](https://www.splunk.com/en_us/blog/learn/agentic-observability.html)
+[5]: [lyuchao/ITBench-Trajectories · Datasets at Hugging Face](https://huggingface.co/datasets/lyuchao/ITBench-Trajectories)
+[6]: [AI Agent Observability: A Complete Guide for 2026 & Beyond - Atlan](https://atlan.com/know/ai-agent-observability/)
+[7]: [Agentic Observability Is Changing How We Work, and What Matters](https://www.splunk.com/en_us/blog/cto-stack/how-agentic-ai-is-transforming-observability.html)
+[8]: [What Is Agent Observability? Key Concepts, Use-Cases ...](https://montecarlo.ai/blog-what-is-agent-observability/)
+[9]: [Agent observability: The complete guide for 2026 - Articles ...](https://www.braintrust.dev/articles/agent-observability-complete-guide-2026)
+[10]: [OpenObserve 1.0 agent tracing tools](https://agentry.news/openobserve-10-ships-agent-tracing-and-llm-evaluation)
 [11]: [The Anatomy of Agentic Observability | Safe and Sound AI Podcast](https://www.fiddler.ai/podcasts/anatomy-agentic-observability)
-[^5f4qhl]: [Setting Up AI Agent Observability](https://www.confident-ai.com/knowledge-base/playbook/ai-agent-observability)
-[^481y9o]: [One post tagged with "best practices for agent observability"](https://mlflow.org/articles/tags/best-practices-for-agent-observability/)
-[^g9xrfs]: [Hybrid Ml And Llm Platforms](https://montecarlo.ai/blog-agent-observability-tools)
-[^pqynx6]: [14 Best AI Observability Tools for Agents in 2026 | Arize](https://arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026/)
+[12]: [Setting Up AI Agent Observability](https://www.confident-ai.com/knowledge-base/playbook/ai-agent-observability)
+[13]: [One post tagged with "best practices for agent observability"](https://mlflow.org/articles/tags/best-practices-for-agent-observability/)
+[14]: [Hybrid Ml And Llm Platforms](https://montecarlo.ai/blog-agent-observability-tools)
+[15]: [14 Best AI Observability Tools for Agents in 2026 | Arize](https://arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026/)
 - Transcript: [[Anthropic Just Revealed 10 NEW Rules for Claude Skills]] — source: https://youtu.be/VQyYzLJ6xos?si=byCBh7uAVLXqVRRO

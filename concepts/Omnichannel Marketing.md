@@ -163,7 +163,7 @@ The convergence of artificial intelligence, first-party data capabilities, priva
 
 [^rl39mq]: UniformMarket. "Omnichannel Statistics For Retailers And Marketers (2025)." Retrieved from https://www.uniformmarket.com/statistics/omnichannel-shopping-statistics
 
-[^ypa8pi]pa8pi]: Emerald. "Unveiling retail omnichannel challenges." Retrieved from https://www.emerald.com/ijrdm/article/53/13/1/1267276/
+[^ypa8pi]: Emerald. "Unveiling retail omnichannel challenges." Retrieved from https://www.emerald.com/ijrdm/article/53/13/1/1267276/
 
 [^i73i62]: Omnisend. "Best omnichannel platforms for 2025: detailed overview." Retrieved from https://www.omnisend.com/blog/omnichannel-platform/
 
@@ -191,9 +191,9 @@ The convergence of artificial intelligence, first-party data capabilities, priva
 
 [^0qqpf1]: TeamAllegiance. "Uncovering Your Omni-Channel ROI Through Attribution." Retrieved from https://teamallegiance.com/resources/uncovering-your-omni-channel-roi-through-attribution-podcast/
 
-[^fo1lqm]1lqm]: Fuzey. "Is omni-channel marketing opt-in legal?" Retrieved from https://www.getfuzey.com/blog/is-omni-channel-marketing-opt-in-legal
+[^fo1lqm]: Fuzey. "Is omni-channel marketing opt-in legal?" Retrieved from https://www.getfuzey.com/blog/is-omni-channel-marketing-opt-in-legal
 
-[^kwh6s8]h6s8]: MoEngage. "Omnichannel Customer Journeys: Challenges & Examples." Retrieved from https://www.moengage.com/learn/omnichannel-customer-journey/
+[^kwh6s8]: MoEngage. "Omnichannel Customer Journeys: Challenges & Examples." Retrieved from https://www.moengage.com/learn/omnichannel-customer-journey/
 
 [^90waaf]: Cometly. "The Key to Mastering Omnichannel Attribution." Retrieved from https://www.cometly.com/post/omnichannel-attribution
 
@@ -201,7 +201,7 @@ The convergence of artificial intelligence, first-party data capabilities, priva
 
 [^8pwyk3]: Firework. "52+ Omnichannel Stats You Can't Afford to Ignore in 2024." Retrieved from https://firework.com/blog/omnichannel-statistics
 
-[^0n2m2h]2m2h]: MarAlytics Blog. "Marketing in the Metaverse: Virtual Reality, AR, and the Immersive Consumer Experience." Retrieved from https://blogs.maralytics.com/marketing-in-the-metaverse-virtual-reality-ar-and-the-immersive-consumer-experience-2/
+[^0n2m2h]: MarAlytics Blog. "Marketing in the Metaverse: Virtual Reality, AR, and the Immersive Consumer Experience." Retrieved from https://blogs.maralytics.com/marketing-in-the-metaverse-virtual-reality-ar-and-the-immersive-consumer-experience-2/
 
 [^z5tnws]: UniformMarket. "Omnichannel Shopping Statistics." Retrieved from https://www.uniformmarket.com/statistics/omnichannel-shopping-statistics
 
@@ -237,7 +237,7 @@ The convergence of artificial intelligence, first-party data capabilities, priva
 
 [^3yah52]: Aspect Consulting. "Top 10 Omnichannel Marketing KPIs to Track in Reporting." Retrieved from https://aspect-consulting.com/top-10-omnichannel-marketing-kpis-to-track-in-reporting/
 
-[^9stvvd]tvvd]: Feedonomics. "11 omnichannel trends shaping the retail landscape in 2025." Retrieved from https://feedonomics.com/blog/omnichannel-trends/
+[^9stvvd]: Feedonomics. "11 omnichannel trends shaping the retail landscape in 2025." Retrieved from https://feedonomics.com/blog/omnichannel-trends/
 
 [^zo5h76]: WayMore. "How Omnichannel marketing helps the hospitality industry in 2024." Retrieved from https://www.waymore.io/blog/omnichannel-marketing-helps-the-hospitality-industry/
 

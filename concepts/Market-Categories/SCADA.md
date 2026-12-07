@@ -104,7 +104,7 @@ The boundary is disputed at the edges: some vendors and analysts include energy-
 **Funding**: Public-company capital structure; no venture funding is applicable. Schneider completed its acquisition of the remaining AVEVA shares in 2023, integrating AVEVA into its industrial-software portfolio. [^31aveh]  
 **Footprint**: Schneider is a global energy-management and automation incumbent with SCADA exposure across utilities, infrastructure, buildings, manufacturing, and process industries; Fortune Business Insights names it among the leading global SCADA vendors. [^5v8mb2]  
 **Why they’re in this category**: Schneider combines EcoStruxure automation and SCADA with AVEVA’s industrial software, historians, engineering, and digital-twin capabilities, giving it a broad platform position rather than a standalone SCADA product. [^5v8mb2] [^31aveh] [^kfuy9n]  
-**Coverage**: [“Utility/Automation/SCADA/ADMS Market Landscape,” VisiMade](https://www.visimade.com/p/utilityautomationscadaadms-acquisition-landscape) [^31aveh]1aveh]
+**Coverage**: [“Utility/Automation/SCADA/ADMS Market Landscape,” VisiMade](https://www.visimade.com/p/utilityautomationscadaadms-acquisition-landscape) [^31aveh]
 
 #### [Siemens](https://www.siemens.com)
 **Stage**: public (XETRA: SIE)  
@@ -150,7 +150,7 @@ The boundary is disputed at the edges: some vendors and analysts include energy-
 **Funding**: Approximately $740 million in reported total funding in the cited industrial-cybersecurity startup compilation. [^ann1ea]  
 **Footprint**: Claroty focuses on industrial control networks and cyber-physical systems, placing it directly in the security layer surrounding SCADA and other OT assets. [^ann1ea]  
 **Why they’re in this category**: Claroty is a challenger because it competes for the growing security budget around SCADA environments rather than replacing the core supervisory-control platform itself. [^ann1ea]  
-**Coverage**: [“Top 11 Industrial Cybersecurity startups,” SaaSStartups](https://www.saastartups.org/top/industrial-cybersecurity/) [^ann1ea]n1ea]n1ea]n1ea]
+**Coverage**: [“Top 11 Industrial Cybersecurity startups,” SaaSStartups](https://www.saastartups.org/top/industrial-cybersecurity/) [^ann1ea]
 
 #### [Dragos](https://www.dragos.com)
 **Stage**: late-stage private / scale-up  

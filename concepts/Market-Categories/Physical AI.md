@@ -105,14 +105,14 @@ The boundary is disputed: some analysts use “physical AI” broadly for any AI
 **Funding**: Public company; market capitalization and revenue should be taken from the latest 2026 quarterly filing rather than private funding disclosures. Nvidia is a strategic participant in Figure and Skild AI financing. [^f3x34y] [^8sappm]  
 **Footprint**: Nvidia’s relevant footprint is its installed base of accelerated-computing hardware and software used to train and deploy AI models, plus its robotics ecosystem and strategic investments; the supplied research identifies Nvidia as a recurring participant in the physical-AI financing stack. [^f3x34y] [^8sappm]  
 **Why they're in this category**: Nvidia supplies the compute, simulation, and software substrate on which robot perception, planning, training, and inference are built, while also taking strategic positions in robot-foundation-model and humanoid companies. [^f3x34y] [^8sappm]  
-**Coverage**: [Reuters, “Robotics startup Figure valued at $39 billion in latest funding round”](https://www.reuters.com/business/robotics-startup-figure-valued-39-billion-latest-funding-round-2025-09-16/). [^f3x34y]3x34y] [TechCrunch, “SoftBank and Nvidia reportedly in talks to fund SkildAI at $14B”](https://techcrunch.com/2025/12/08/softbank-and-nvidia-reportedly-in-talks-to-fund-skildai-at-14b-nearly-tripling-its-value/). [^8sappm]
+**Coverage**: [Reuters, “Robotics startup Figure valued at $39 billion in latest funding round”](https://www.reuters.com/business/robotics-startup-figure-valued-39-billion-latest-funding-round-2025-09-16/). [^f3x34y] [TechCrunch, “SoftBank and Nvidia reportedly in talks to fund SkildAI at $14B”](https://techcrunch.com/2025/12/08/softbank-and-nvidia-reportedly-in-talks-to-fund-skildai-at-14b-nearly-tripling-its-value/). [^8sappm]
 
 #### [Alphabet / Google](https://www.google.com/)
 **Stage**: public (NASDAQ: GOOGL)  
 **Funding**: Public company; [[Tooling/Hardware/Robotics/Apptronik|Apptronik]]’s $350 million financing included participation from Alphabet’s Google. [^j79yha]  
 **Footprint**: Google brings global AI-model, cloud, research, and enterprise distribution capabilities; its specific physical-AI footprint includes strategic participation in Apptronik and the broader robotics research ecosystem. [^j79yha]  
 **Why they're in this category**: Google is combining frontier AI and cloud capabilities with strategic exposure to humanoid robotics rather than approaching the market only as a conventional robot manufacturer. [^j79yha]  
-**Coverage**: [Reuters, “Apptronik raises $350 million to scale production of humanoid robots”](https://www.reuters.com/technology/apptronik-raises-350-million-scale-production-humanoid-robots-2025-02-13/). [^j79yha]79yha]
+**Coverage**: [Reuters, “Apptronik raises $350 million to scale production of humanoid robots”](https://www.reuters.com/technology/apptronik-raises-350-million-scale-production-humanoid-robots-2025-02-13/). [^j79yha]
 
 #### [Tesla](https://www.tesla.com/)
 **Stage**: public (NASDAQ: TSLA)  

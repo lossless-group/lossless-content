@@ -5,7 +5,7 @@ title: Agentic SDLC
 slug: agentic-sdlc
 at_semantic_version: 0.0.0.1
 date_created: 2026-12-03
-date_modified: 2026-12-05
+date_modified: 2026-12-07
 tags:
   - Agentic-Engineering
   - Graph-Engineering
@@ -54,7 +54,7 @@ flowchart LR
 
 ### Origins
 
-The search results do not establish a definitive first publication or single inventor for the exact phrase **“Agentic SDLC.”** They instead show the term emerging from practitioner and industry usage around the broader problem of applying autonomous, tool-using agents to software delivery.[1][2] Current definitions converge on a lifecycle in which conventional SDLC phases are performed partly by collaborating, role-specialized agents under human oversight.[6]
+The phrase **“Agentic SDLC”** has no single coiner or first publication. It grew out of practitioner and vendor writing about how to apply autonomous, tool-using agents to software delivery,[1][2] and by April 2026 Cisco's Outshift was describing it as a new evolution in software engineering.[10] Current definitions converge on a lifecycle in which conventional SDLC phases are performed partly by collaborating, role-specialized agents under human oversight.[6]
 
 ### Evolution
 

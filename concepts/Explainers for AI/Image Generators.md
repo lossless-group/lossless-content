@@ -122,7 +122,7 @@ D --> E["Decoded output image"]
 
 _Image generators are systems that turn learned visual patterns into new images, often from text, reference images, sketches, or other controls._
 
-Image generators are machine-learning models or applications that synthesize visual content rather than merely retrieve existing pictures. Modern systems commonly use diffusion, generative adversarial, autoregressive, or related architectures; text-to-image systems additionally align language with visual con [^9sndmo] [^aj79zu][1][2] They apply when users need novel imagery, variations, edits, mockups, illustrations, or synthetic training data, and they matter because they move parts of visual production from manual construction toward prompt-based generation and iterative sele [^9sndmo]o [^exix41]][14]
+Image generators are machine-learning models or applications that synthesize visual content rather than merely retrieve existing pictures. Modern systems commonly use diffusion, generative adversarial, autoregressive, or related architectures; text-to-image systems additionally align language with visual concepts.[1][2] They apply when users need novel imagery, variations, edits, mockups, illustrations, or synthetic training data, and they matter because they move parts of visual production from manual construction toward prompt-based generation and iterative selection.[14]
 
 ```mermaid
 flowchart LR
@@ -135,43 +135,43 @@ E --> C
 
 # Uses in Context
 
-- In **creative production**, “text-to-image” describes systems that convert natural-language prompts into visual outputs, including DALL-E 2, Stable Diffusion, and I [^6dblzh]en.[3]
+- In **creative production**, “text-to-image” describes systems that convert natural-language prompts into visual outputs, including DALL-E 2, Stable Diffusion, and Imagen.[3]
 - In **design**, image generators are used for ideation, visual exploration, concept art, and rapid variations before a final human-directed design is prod. [^exix41][14]
-- In **image editing**, the same model family can support controlled modification, inpainting, outpainting, and composition changes rather than only generating an image from no [^9sndmo]ng.[1]
-- In **research**, image generators are evaluated as generative models that learn a data distribution and sample new images from it; GANs do this through competition between a generator and discrimi [^aj79zu]o [^3jif6w]][12]
-- In **synthetic-data production**, generated images can provide additional visual examples for computer-vision systems and experiments, although their usefulness depends on fidelity, diversity, and lice [^9sndmo]ng.[1]
-- In **popular culture**, “AI-generated art” commonly refers to images made with systems such as Midjourney, Stable Diffusion, and other prompt-driven tools that became broadly visible in [^7e2v4k]22.[7]
+- In **image editing**, the same model family can support controlled modification, inpainting, outpainting, and composition changes rather than only generating an image from nothing.[1]
+- In **research**, image generators are evaluated as generative models that learn a data distribution and sample new images from it; GANs do this through competition between a generator and discriminator.[12]
+- In **synthetic-data production**, generated images can provide additional visual examples for computer-vision systems and experiments, although their usefulness depends on fidelity, diversity, and licensing.[1]
+- In **popular culture**, “AI-generated art” commonly refers to images made with systems such as Midjourney, Stable Diffusion, and other prompt-driven tools that became broadly visible in 2022.[7]
 
 # History of Use
 
 ## Origins
 
-- The modern technical lineage includes variational autoencoders, generative adversarial networks, normalizing flows, autoregressive models, transformers, and diffusion me [^9sndmo]ds.[1]
-- Ian Goodfellow and collaborators introduced **generative adversarial networks** in the 2014 paper *Generative Adversarial Nets*. The approach uses a generator that creates samples and a discriminator that attempts to distinguish generated samples from real [^6dblzh]t [^3jif6w]][12]
-- Diffusion-based generation was introduced in foundational form by Sohl-Dickstein and collaborators in 2015, while denoising diffusion probabilistic models later provided a practical route to high-quality image synth [^sdxgd6] [^exix41]][14]
-- Early AI visual-art work also predates contemporary neural image generators: Harold Cohen began developing the AARON system in the late [^7e2v4k]0s.[7]
+- The modern technical lineage includes variational autoencoders, generative adversarial networks, normalizing flows, autoregressive models, transformers, and diffusion methods.[1]
+- Ian Goodfellow and collaborators introduced **generative adversarial networks** in the 2014 paper *Generative Adversarial Nets*. The approach uses a generator that creates samples and a discriminator that attempts to distinguish generated samples from real data.[12]
+- Diffusion-based generation was introduced in foundational form by Sohl-Dickstein and collaborators in 2015, while denoising diffusion probabilistic models later provided a practical route to high-quality image synthesis.[14]
+- Early AI visual-art work also predates contemporary neural image generators: Harold Cohen began developing the AARON system in the late 1960s.[7]
 
 ## Evolution
 
-- **2014 — Adversarial generation:** GANs made it possible to generate visually convincing images by training a generator and discriminator in competition, though training could be unstable and prone to mode collap[^z [^6dblzh]mq][3][9]
-- **2020–2021 — Diffusion and language–vision alignment:** DDPM-style denoising and language–image representation methods established the technical basis for later high-quality text-to-image system [^exix41]][14]
-- **2022 — Consumer-scale text-to-image generation:** DALL-E 2, Imagen, Midjourney, and Stable Diffusion brought prompt-driven image synthesis into widespread public use; Stable Diffusion’s latent-diffusion approach was released through work involving Stability AI, CompVis, and Runwa [^exix41]][14]
+- **2014 — Adversarial generation:** GANs made it possible to generate visually convincing images by training a generator and discriminator in competition, though training could be unstable and prone to mode collapse.[3][9]
+- **2020–2021 — Diffusion and language–vision alignment:** DDPM-style denoising and language–image representation methods established the technical basis for later high-quality text-to-image systems.[14]
+- **2022 — Consumer-scale text-to-image generation:** DALL-E 2, Imagen, Midjourney, and Stable Diffusion brought prompt-driven image synthesis into widespread public use; Stable Diffusion’s latent-diffusion approach was released through work involving Stability AI, CompVis, and Runway.[14]
 
 # Best Real-World Examples
 
-- [Stable Diffusion](https://stability.ai/) — a source-available latent-diffusion image generator associated with Stability AI, CompVis, and R [^7e2v4k]ay.[7]
-- [Midjourney](https://www.midjourney.com/) — a 2022 text-to-image service that helped popularize prompt-driven visual cre [^7e2v4k]on.[7]
-- [DALL-E](https://openai.com/dall-e-3) — an autoregressive and later diffusion-based family demonstrating controlled text-to-image gener [^zubm22]o [^exix41]][14]
-- [Imagen](https://imagen.research.google/) — a text-to-image diffusion system reported by Google researchers in [^aj79zu] [^6dblzh][2][3]
-- [VQGAN-CLIP](https://github.com/nerdyrodent/VQGAN-CLIP) — an open-source approach that combined a visual generator with CLIP-based text guidance and influenced early creator experiment [^7e2v4k]on.[7]
+- [Stable Diffusion](https://stability.ai/) — a source-available latent-diffusion image generator associated with Stability AI, CompVis, and Runway.[7]
+- [Midjourney](https://www.midjourney.com/) — a 2022 text-to-image service that helped popularize prompt-driven visual creation.[7]
+- [DALL-E](https://openai.com/dall-e-3) — an autoregressive and later diffusion-based family demonstrating controlled text-to-image generation.[14]
+- [Imagen](https://imagen.research.google/) — a text-to-image diffusion system reported by Google researchers in 2022.[2][3]
+- [VQGAN-CLIP](https://github.com/nerdyrodent/VQGAN-CLIP) — an open-source approach that combined a visual generator with CLIP-based text guidance and influenced early creator experimentation.[7]
 - [GANs](https://papers.nips.cc/paper/5423-generative-adversarial-nets) — the generator–discriminator framework that shaped image synthesis research during the 2. [^3jif6w][12]
 - [DreamFusion](https://dreamfusion3d.github.io/) — a research finding showing how a pretrained text-to-image model could guide optimization of 3D representations from . [^sdxgd6][10]
 
 # Case Studies
 
-**Stable Diffusion and the shift from laboratory research to accessible tooling.** In 2022, Stable Diffusion emerged from latent-diffusion research associated with the CompVis group, Stability AI, and R [^7e2v4k]ay.[7] Latent diffusion reduces the computational burden by performing the denoising process in a compressed representation rather than directly in full-resolution pixel space, while retaining text conditioning through language–image representa [^zubm22]n [^exix41]][14] Its source-available distribution enabled broader experimentation, customization, and fine-tuning than a purely closed hosted service, including later use of techniques such as LoRA for adapta. [^2awiud][15] The case shows how an open or source-available release can change an image generator from a specialist research artifact into a general-purpose creative platform.
+**Stable Diffusion and the shift from laboratory research to accessible tooling.** In 2022, Stable Diffusion emerged from latent-diffusion research associated with the CompVis group, Stability AI, and Runway.[7] Latent diffusion reduces the computational burden by performing the denoising process in a compressed representation rather than directly in full-resolution pixel space, while retaining text conditioning through language–image representations.[14] Its source-available distribution enabled broader experimentation, customization, and fine-tuning than a purely closed hosted service, including later use of techniques such as LoRA for adapta. [^2awiud][15] The case shows how an open or source-available release can change an image generator from a specialist research artifact into a general-purpose creative platform.
 
-**GANs and the first major neural image-generation paradigm.** Goodfellow and collaborators’ 2014 work framed image synthesis as a minimax game: the generator sought to produce convincing samples while the discriminator sought to identify generated [^aj79zu]e [^3jif6w]][12] This design produced strikingly realistic outputs, particularly in constrained domains such as human faces, but adversarial training could be unstable and susceptible to mode collap[^z [^6dblzh]mq][3][9] Diffusion models later displaced GANs as the dominant approach for many high-quality image-generation tasks because iterative denoising offered a more stable and scalable training pa[^z [^2kq2na]mq][8][9] The case illustrates that “image generator” names a changing family of methods rather than one permanent architecture.
+**GANs and the first major neural image-generation paradigm.** Goodfellow and collaborators’ 2014 work framed image synthesis as a minimax game: the generator sought to produce convincing samples while the discriminator sought to identify generated images.[12] This design produced strikingly realistic outputs, particularly in constrained domains such as human faces, but adversarial training could be unstable and susceptible to mode collapse.[3][9] Diffusion models later displaced GANs as the dominant approach for many high-quality image-generation tasks because iterative denoising offered a more stable and scalable training path.[8][9] The case illustrates that “image generator” names a changing family of methods rather than one permanent architecture.
 
 **Text-to-image systems and mass adoption in 2022.** DALL-E 2, Imagen, Midjourney, and Stable Diffusion appeared or gained major visibility during the same period, combining language conditioning with generative image synthesis.[ [^exix41]][14] Their significance was not only technical performance: natural-language prompting made visual generation accessible to people without conventional illustration or 3D-production skills. The resulting transition expanded image generators from research benchmarks into design ideation, entertainment, marketing, and everyday creative experimentation, while also raising questions about training data, authorship, resemblance, and the boundary between generation and editing.
 
@@ -200,9 +200,9 @@ E --> C
 
 - [IMAGE 1: A text-to-image generation interface showing a prompt, model settings, and several generated outputs]
 - _Image generators turn written or other structured instructions into visual outputs by learning statistical patterns from image–text data._
-- An image generator is an artificial-intelligence system that creates or transforms images from inputs such as text prompts, reference images, masks, sketches, or structured controls. Modern systems commonly use diffusion: they begin with noise and iteratively denoise it into a coh [^aj79zu] [^2kq2na]image.[2][8]
-- Diffusion models became prominent because their iterative denoising process offered greater training stability and image quality than earlier generative [^aj79zu]proaches.[2]
-- The concept applies to illustration, photography simulation, design exploration, editing, visualization, and research; its importance lies in lowering the cost and technical barrier of producing visual drafts while raising questions about authorship, training data, and market subs[^zubm22 [^6dblzh] [^sdxgd6][3][6][10]
+- An image generator is an artificial-intelligence system that creates or transforms images from inputs such as text prompts, reference images, masks, sketches, or structured controls. Modern systems commonly use diffusion: they begin with noise and iteratively denoise it into a coherent image.[2][8]
+- Diffusion models became prominent because their iterative denoising process offered greater training stability and image quality than earlier generative approaches.[2]
+- The concept applies to illustration, photography simulation, design exploration, editing, visualization, and research; its importance lies in lowering the cost and technical barrier of producing visual drafts while raising questions about authorship, training data, and market substitution.[3][6][10]
 
 ```mermaid
 flowchart LR
@@ -215,11 +215,11 @@ R --> O
 
 # Uses in Context
 
-- **Creative ideation:** Designers and artists invoke image generators to produce rapid visual alternatives before committing to a final composition; diffusion systems are especially suited to iterative synthesis [^aj79zu] [^2kq2na]noise.[2][8]
-- **Text-to-image production:** A user describes a scene, subject, style, or composition in natural language, and the system generates candidate images from that [^7ejg0d]cription.[5]
-- **Image editing:** Systems can modify an existing image through masking, conditioning, or related controls rather than creating an entirely [^aj79zu]w canvas.[2]
-- **Commercial visualization:** Organizations use generated imagery for concepts, advertising experiments, product mockups, and other visual-development tasks; the resulting use can create legal questions when training data or outputs resemble protect[^z [^6dblzh]22]works.[3][6]
-- **Public discourse about authorship:** The phrase often appears in debates over whether prompting constitutes sufficient human creativity, with legal outcomes differing across jurisdi [^7ejg0d]dxgd6]ns.[5][10]
+- **Creative ideation:** Designers and artists invoke image generators to produce rapid visual alternatives before committing to a final composition; diffusion systems are especially suited to iterative synthesis from noise.[2][8]
+- **Text-to-image production:** A user describes a scene, subject, style, or composition in natural language, and the system generates candidate images from that description.[5]
+- **Image editing:** Systems can modify an existing image through masking, conditioning, or related controls rather than creating an entirely new canvas.[2]
+- **Commercial visualization:** Organizations use generated imagery for concepts, advertising experiments, product mockups, and other visual-development tasks; the resulting use can create legal questions when training data or outputs resemble protected works.[3][6]
+- **Public discourse about authorship:** The phrase often appears in debates over whether prompting constitutes sufficient human creativity, with legal outcomes differing across jurisdictions.[5][10]
 
 # History of Use
 
@@ -227,31 +227,31 @@ R --> O
 
 - Diffusion-based image generation grew from work on stochastic processes and non-equilibrium thermodynamics, later adapted into machine learning; Ho and collaborators formalized a practical framework in *Denoising Diffusion Probabilis [^2kq2na] Models*.[8]
 - Ho et al.’s 2020 work introduced diffusion models as an image-generation approach based on iterative denoising, while later work by Dhariwal and Nichol demonstrated that diffusion models could surpass GANs in im [^aj79zu] quality.[2]
-- Early high-capacity systems required substantial computing resources, which initially concentrated development among organizations able to train large models; later open-source releases broadened access to th [^aj79zu]echnique.[2]
+- Early high-capacity systems required substantial computing resources, which initially concentrated development among organizations able to train large models; later open-source releases broadened access to the technique.[2]
 
 ## Evolution
 
-- **2020–2021 — Diffusion becomes a leading image-synthesis method:** The denoising formulation of Ho et al. and subsequent quality improvements established diffusion as a central approach to image [^aj79zu] [^2kq2na]ation.[2][8]
-- **2021–2022 — Text conditioning expands the medium:** Systems such as DALL-E and other text-to-image models connected natural-language prompts with image synthesis, making image generation accessible beyond specialist machine-learnin [^aj79zu]orkflows.[2]
-- **2022 onward — Open and commercial ecosystems mature:** Stable Diffusion helped make text-to-image generation available through an open model ecosystem, while disputes over scraped training images, attribution, and output copyright became central to t [^zubm22]field [^7e2v4k]dxgd6][6][7][10]
+- **2020–2021 — Diffusion becomes a leading image-synthesis method:** The denoising formulation of Ho et al. and subsequent quality improvements established diffusion as a central approach to image generation.[2][8]
+- **2021–2022 — Text conditioning expands the medium:** Systems such as DALL-E and other text-to-image models connected natural-language prompts with image synthesis, making image generation accessible beyond specialist machine-learning workflows.[2]
+- **2022 onward — Open and commercial ecosystems mature:** Stable Diffusion helped make text-to-image generation available through an open model ecosystem, while disputes over scraped training images, attribution, and output copyright became central to the field.[6][7][10]
 
 # Best Real-World Examples
 
-- [Stable Diffusion](https://stability.ai/stable-image) — an open model ecosystem that made text-to-image generation broadly accessible and became a focal point in copyright li [^zubm22] [^7ejg0d]e2v4k]on.[5][6][7]
-- [DALL-E](https://openai.com/dall-e-3) — a text-to-image system representing the transition from research-scale generation to widely used prompt-based ima [^aj79zu]creation.[2]
-- [Midjourney](https://www.midjourney.com/) — a commercial image-generation service frequently discussed alongside Stability AI and other model developers in disputes over training data and art [^zubm22]ic style.[6]
-- [Imagen](https://imagen.research.google/) — a diffusion-based text-to-image research system cited as an important example of high-quality text-conditione [^w27tlx]ynthesis.[4]
+- [Stable Diffusion](https://stability.ai/stable-image) — an open model ecosystem that made text-to-image generation broadly accessible and became a focal point in copyright litigation.[5][6][7]
+- [DALL-E](https://openai.com/dall-e-3) — a text-to-image system representing the transition from research-scale generation to widely used prompt-based image creation.[2]
+- [Midjourney](https://www.midjourney.com/) — a commercial image-generation service frequently discussed alongside Stability AI and other model developers in disputes over training data and artistic style.[6]
+- [Imagen](https://imagen.research.google/) — a diffusion-based text-to-image research system cited as an important example of high-quality text-conditioned synthesis.[4]
 - [DreamFusion](https://dreamfusion3d.github.io/) — a research finding that used a pretrained 2D diffusion model to guide 3D generation without an explicit 3D-im [^w27tlx] dataset.[4]
-- [LAION-5B](https://laion.ai/blog/laion-5b/) — a large image–text dataset associated with the open model ecosystem and cited in litigation concerning the use of internet-scraped artworks f [^zubm22]training.[6]
-- [Beijing Internet Court Stable Diffusion case](https://www.wipo.int/web-publications/learning-machines-an-introduction-to-ai-and-ip-for-small-and-medium-sized-enterprises/en/the-ai-and-ip-landscape.html) — a legal example in which the court treated a prompted AI-generated image as an original work under Chinese copy [^sdxgd6]t law.[10]
+- [LAION-5B](https://laion.ai/blog/laion-5b/) — a large image–text dataset associated with the open model ecosystem and cited in litigation concerning the use of internet-scraped artworks for training.[6]
+- [Beijing Internet Court Stable Diffusion case](https://www.wipo.int/web-publications/learning-machines-an-introduction-to-ai-and-ip-for-small-and-medium-sized-enterprises/en/the-ai-and-ip-landscape.html) — a legal example in which the court treated a prompted AI-generated image as an original work under Chinese copyright law.[10]
 
 # Case Studies
 
-**Stable Diffusion and the opening of image generation.** Stability AI’s Stable Diffusion exemplified a shift from closed, resource-intensive systems toward a more accessible model ecosystem. Its use of text prompts to produce images made the technology available to a much wider group of artists, developers, and small teams, while also enabling derivative tools and workflows built around an openly distribut[^z [^7ejg0d]22]model.[5][6] The same openness intensified disputes about training data: artists alleged that models connected with Stability AI, Midjourney, DeviantArt, and Runway had been trained on billions of scraped artworks, including material associated wi [^zubm22]LAION-5B.[6] The case shows that democratizing access to a generative tool can expand experimentation while transferring unresolved questions about consent, provenance, and compensation into the wider ecosystem.
+**Stable Diffusion and the opening of image generation.** Stability AI’s Stable Diffusion exemplified a shift from closed, resource-intensive systems toward a more accessible model ecosystem. Its use of text prompts to produce images made the technology available to a much wider group of artists, developers, and small teams, while also enabling derivative tools and workflows built around an openly distributed model.[5][6] The same openness intensified disputes about training data: artists alleged that models connected with Stability AI, Midjourney, DeviantArt, and Runway had been trained on billions of scraped artworks, including material associated with LAION-5B.[6] The case shows that democratizing access to a generative tool can expand experimentation while transferring unresolved questions about consent, provenance, and compensation into the wider ecosystem.
 
 **Diffusion models and the replacement of GAN-centered workflows.** Ho et al.’s 2020 diffusion formulation reframed image synthesis as a controlled denoising process, and later work by Dhariwal and Nichol showed that diffusion models could achieve superior image qual [^aj79zu] [^2kq2na] GANs.[2][8] This technical progression changed the field’s default architecture: rather than treating image generation primarily as one-shot adversarial competition, researchers increasingly treated it as iterative refinement from noise. The case demonstrates how an academic method can become an industry-wide paradigm when it combines stable optimization with strong percept [^aj79zu] results.[2]
 
-**Stable Diffusion and authorship in court.** In a 2023 Beijing Internet Court case, a plaintiff used Stable Diffusion to create a portrait through multiple positive and negative textual prompts, published it online, and later challenged another person’s reuse of the [^7ejg0d]dxgd6]ge.[5][10] The court treated the generated image as copyrightable and recognized the prompting process as evidence of human creative contribution under Chine [^7ejg0d]dxgd6]aw.[5][10] This outcome does not establish a universal rule: legal treatment varies by jurisdiction, and other disputes focus on whether training models on copyrighted works or generating substantially similar outputs infringes existin[^z [^6dblzh]22] [^7e2v4k]ts.[3][6][7] The case illustrates that image generators are not merely production tools; they also test established definitions of authorship, originality, copying, and fair use.
+**Stable Diffusion and authorship in court.** In a 2023 Beijing Internet Court case, a plaintiff used Stable Diffusion to create a portrait through multiple positive and negative textual prompts, published it online, and later challenged another person’s reuse of the image.[5][10] The court treated the generated image as copyrightable and recognized the prompting process as evidence of human creative contribution under Chinese law.[5][10] This outcome does not establish a universal rule: legal treatment varies by jurisdiction, and other disputes focus on whether training models on copyrighted works or generating substantially similar outputs infringes existing rights.[3][6][7] The case illustrates that image generators are not merely production tools; they also test established definitions of authorship, originality, copying, and fair use.
 
 
 ***

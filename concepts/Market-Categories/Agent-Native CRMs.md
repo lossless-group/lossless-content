@@ -138,7 +138,7 @@ The boundary is disputed at three edges: some operators include sales-intelligen
 **Funding**: The cited search results do not provide a current total-raised figure or most recent round, so those figures should be verified against current company or financial-news sources before publication.  
 **Footprint**: Gong is positioned as a revenue-intelligence platform rather than a system-of-record CRM; its relevance comes from analyzing customer conversations and feeding insights into sales execution and CRM workflows. [^gx19c5]  
 **Why they're in this category**: Gong challenges native CRM vendors by owning a high-value decision layer—what happened in customer conversations, what changed in a deal, and what action should follow—rather than owning the entire customer database. [^gx19c5]  
-**Coverage**: [“The 10 Best AI Tools for Sales in 2026,” Superkind](https://superkind.ai/blog/ai-sales-tools) [^gx19c5]x19c5]x19c5]
+**Coverage**: [“The 10 Best AI Tools for Sales in 2026,” Superkind](https://superkind.ai/blog/ai-sales-tools) [^gx19c5]
 
 #### [Clay](https://www.clay.com)
 **Stage**: scale-up challenger  
