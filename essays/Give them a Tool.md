@@ -71,7 +71,7 @@ This works through **heuristic steering**:
 | **Default bias** | Opt-out organ donation | 90% vs 15% participation |
 | **Social proof** | "Most guests reuse towels" | 33% reduction in laundry |
 | **Loss aversion** | "You lose $350 without insulation" | 3× uptake vs gain framing | 
-[^s0b35n]b35n]: [^8okzh5] [^wcc5g7] 
+[^s0b35n]: [^8okzh5] [^wcc5g7] 
 
 Critically, these tools succeed precisely because they avoid explicit teaching, instead embedding desired cognition in environmental structures . [^wcc5g7]
 
@@ -108,28 +108,28 @@ However, the passive consumption of tool outputs without cognitive engagement ri
 ---
 
 ### Sources  
-[^dimw8p]imw8p]: Clark & Chalmers (1998). The Extended Mind. *Analysis*  
-[^x1bhmj]1bhmj]: Newmetrics (2025). Designing Cognitive CX  
-[^e16yfq]16yfq]: Oliveira (2025). Trust and Glue Criteria in Extended Mind  
-[^l6srop]6srop]: Monitask (2024). Cognitive Offloading Definition  
-[^9pqxk1]pqxk1]: Taskade (2025). Cognitive Offloading Mechanisms  
-[^kf3xhr]3xhr]: BCL Training (2025). Distributed Cognition Framework  
-[^w3rehw]rehw]: Cultural Analytics (2024). Distributed Cognition Th[^s0b35n]  
+[^dimw8p]: Clark & Chalmers (1998). The Extended Mind. *Analysis*  
+[^x1bhmj]: Newmetrics (2025). Designing Cognitive CX  
+[^e16yfq]: Oliveira (2025). Trust and Glue Criteria in Extended Mind  
+[^l6srop]: Monitask (2024). Cognitive Offloading Definition  
+[^9pqxk1]: Taskade (2025). Cognitive Offloading Mechanisms  
+[^kf3xhr]: BCL Training (2025). Distributed Cognition Framework  
+[^w3rehw]: Cultural Analytics (2024). Distributed Cognition Th[^s0b35n]  
 [^s0b35n]: Octet Design (2025). Nudge Theory Principles  
-[^pa7t4u]7t4u]: EBSCO (2025). Nudge Theory Mechanisms  
-[^wcc5g7]c5g7]: Voltage Control (2025). Nudging in Behavioral Economics  
-[^1nokyn]okyn]: Candeloro (2024). Extended Mind in Urban Planning  
-[^yh6hyr]6hyr]: Jacobs et al. (2024). Extended Mind in Healthcare  
-[^drbik8]bik8]: Clark (2025). Extending Minds with Generative AI  
-[^y0u3i8]u3i8]: Simply Psychology (2025). Vygotsky's Sociocultural Theory  
-[^ozxz1i]xz1i]: Simply Psychology (2025). Zone of Proximal Development  
-[^tqsvm8]svm8]: Number Analytics (2025). Vygotsky's Tool-Mediated Learning  
-[^awzg4q]zg4q]: Melo & March (2023). Authentic Learning with Mindtools  
-[^lkjer9]jer9]: Alameddine (2024). Teaching Critical Thinking with Mindtools  
-[^9tb307]b307]: HSA Tutoring (2025). Google Effect on Memory  
-[^jbc7xc]c7xc]: Time (2025). MIT Study on ChatGPT and Cognition  
-[^6v4s1q]4s1q]: MIT Media Lab (2025). EEG Study of LLM Writing  
-[^yxv349]v349]: Ali et al. (2024). Digital Dementia Review
+[^pa7t4u]: EBSCO (2025). Nudge Theory Mechanisms  
+[^wcc5g7]: Voltage Control (2025). Nudging in Behavioral Economics  
+[^1nokyn]: Candeloro (2024). Extended Mind in Urban Planning  
+[^yh6hyr]: Jacobs et al. (2024). Extended Mind in Healthcare  
+[^drbik8]: Clark (2025). Extending Minds with Generative AI  
+[^y0u3i8]: Simply Psychology (2025). Vygotsky's Sociocultural Theory  
+[^ozxz1i]: Simply Psychology (2025). Zone of Proximal Development  
+[^tqsvm8]: Number Analytics (2025). Vygotsky's Tool-Mediated Learning  
+[^awzg4q]: Melo & March (2023). Authentic Learning with Mindtools  
+[^lkjer9]: Alameddine (2024). Teaching Critical Thinking with Mindtools  
+[^9tb307]: HSA Tutoring (2025). Google Effect on Memory  
+[^jbc7xc]: Time (2025). MIT Study on ChatGPT and Cognition  
+[^6v4s1q]: MIT Media Lab (2025). EEG Study of LLM Writing  
+[^yxv349]: Ali et al. (2024). Digital Dementia Review
 
 ## Sources
 
