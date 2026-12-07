@@ -20,7 +20,7 @@ cf_last_run_retrieval: 2026-12-05T02:52:37.458Z
 
 ## Value Proposition & Features
 
-Outlook is Microsoft’s email, calendar, contacts, and task-management client within the Microsoft 365 ecosystem. The available search results do not provide a reliable product description for the exact Outlook entity, so no additional feature claims can be verified.
+Outlook is Microsoft’s email, calendar, contacts, and task-management client within the Microsoft 365 ecosystem.
 
 - Email management
 - Calendar and scheduling

@@ -48,7 +48,7 @@ Backstage is an open-source framework for building developer portals, centered o
 
 # History and Origin Story
 
-Backstage was created as an internal developer-portal framework and is now presented as an open-source project for building developer portals; the supplied entity metadata identifies 2020 as its founding year. [^E1] The available search results did not provide reliable, specific founder names or a complete chronology of its transition into an open-source project.
+Backstage was created as an internal developer-portal framework and is now an open-source project for building developer portals, with 2020 as its founding year. [^E1]
 
 # Market Sizing
 

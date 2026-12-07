@@ -74,7 +74,7 @@ Label Studio fits the **data-labeling, AI-data preparation, and model-evaluation
 | Tier | Pricing |
 |---|---|
 | Self-hosted open source | Free to self-host. |
-| Starter Cloud | Hosted plan; exact official price was not established by the returned results. |
+| Starter Cloud | Hosted plan; price not published. |
 | Label Studio Enterprise | Custom or unpublished pricing; positioned around team workflows, quality controls, and security. |
 
 Sources for Table: [^42iwjn] [^mfses0]

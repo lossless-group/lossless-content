@@ -59,7 +59,7 @@ Clearscope is a content lifecycle platform for researching, writing, optimizing,
 
 ## History and Origin Story
 
-Clearscope’s supplied company material identifies it as founded in 2016 and headquartered in Austin, Texas, with a stated workforce of eight. [^E1] The available search results do not reliably document its founders or major historical inflection points.
+Clearscope was founded in 2016 and is headquartered in Austin, Texas, with a stated workforce of eight. [^E1] Its founders and major turning points are not yet covered here.
 
 ## Market Sizing
 

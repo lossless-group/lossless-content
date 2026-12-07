@@ -72,7 +72,7 @@ Scratchpad was **founded in 2019 by Pouyan Salehi** to address inefficiencies an
 | Series B  | Jan 1, 2022 | $33M     | Craft Ventures     |
 | **Total** | —           | **$50M** | —                  |
 
-[^5rifsg]ifsg]: [^h5dm3g] [^96amad] [^49fbkt]
+[^5rifsg]: [^h5dm3g] [^96amad] [^49fbkt]
 
 Investors (alphabetical, across rounds): [^5rifsg] [^h5dm3g] [^96amad]  
 - Arman [^5rifsg] [^h5dm3g] [^96amad]  

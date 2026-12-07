@@ -48,7 +48,7 @@ They’re related, but aimed at different workflows.
 
 Gemini CLI is a **terminal-only interface** to Gemini models and “agentic” tasks. It runs in any shell and talks directly to Google’s Gemini backend via API keys. [^3dk98a]
 
-Key characteristics: [^3dk98a]dk98a] [^pfzh03]  
+Key characteristics: [^3dk98a] [^pfzh03]  
 - **Text / terminal focused**  
   - Run commands like `gemini chat`, `gemini code`, `gemini run`, etc., in a regular terminal.
 - **Single-agent, request–response feel**  
