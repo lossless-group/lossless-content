@@ -66,7 +66,7 @@ Vanderbilt University was founded in Nashville in 1873 and developed as a privat
 
 ## Financials and Funding
 
-No reliable current endowment, annual operating budget, or research-expenditure figure was found in the available search results.
+Current endowment, operating-budget and research-expenditure figures are not yet recorded here.
 
 ## Milestones and Signature Output
 
@@ -114,7 +114,7 @@ As of 2026-12-05,
   - Founded in 1873, Vanderbilt is a long-established American research university whose current trajectory emphasizes geographically distributed research partnerships and technology translation. [^30a2yg] [^fm2hmv]
 
 - **Criticisms and controversies**
-  - The available results document a 2026 cybersecurity incident affecting Vanderbilt technology and Vanderbilt Health connectivity, but do not establish its cause, scope of data exposure, or final institutional findings. [^is0ent]
+  - A 2026 cybersecurity incident disrupted Vanderbilt technology and Vanderbilt Health connectivity; the coverage cited here does not give its cause, the scope of any data exposure, or the university's final findings. [^is0ent]
 
 ## Adjacent Entries
 
