@@ -211,7 +211,7 @@ Analog Compute-in-Memory represents the most radical architectural shift, perfor
 **Offering**: Aspirare builds analog AI accelerators that deliver sustainable computing solutions for AI workloads across data centers, edge devices, and IoT environments by leveraging spiking neural networks with minimal energy consumption. [^ezqe3v] [^2ymk9e]  
 **Funding**: Undisclosed seed funding from Canadian venture capital firms, with operations based in Toronto. [^ezqe3v]  
 **Why they matter**: Aspirare's approach fundamentally rethinks the energy equation for AI by mimicking biological neural efficiency, targeting applications where traditional digital architectures cannot meet power constraints. [^ezqe3v] [^2ymk9e]  
-**Coverage**: [Top 7 Neuromorphic Computing Companies (2026)](https://www.startus-insights.com/innovators-guide/neuromorphic-computing-companies/)[^ezqe3v]zqe3v]zqe3v]zqe3v]zqe3v]zqe3v].
+**Coverage**: [Top 7 Neuromorphic Computing Companies (2026)](https://www.startus-insights.com/innovators-guide/neuromorphic-computing-companies/)[^ezqe3v].
 
 #### [Vivum Computing](https://startus-insights.com/innovators-guide/neuromorphic-computing-companies/)
 **Offering**: Vivum creates biologically-inspired dynamic neural models using spiking networks and FPGAs to deliver real-time autonomous intelligence for unmanned systems and edge applications requiring low-power operation. [^ezqe3v] [^wwb112]  
@@ -263,13 +263,13 @@ Analog Compute-in-Memory represents the most radical architectural shift, perfor
 **Offering**: Celero developed optical interconnect technology for high-bandwidth data center applications, securing $100 million Series B funding led by Alphabet's CapitalG in Q4 2025. [^e07kix]  
 **Funding**: $140 million total funding including $100 million Series B led by Alphabet's CapitalG, with participation from Sutter Hill Ventures and Valor Equity Partners. [^e07kix]  
 **Why they matter**: Celero addresses the critical challenge of optical-electrical-optical conversion overhead by developing integrated solutions that work directly with AI chip architectures rather than as standalone components. [^e07kix] [^tia8sy]  
-**Coverage**: [Startup Funding: Q4 2025](https://semiengineering.com/startup-funding-q4-2025/)[^e07kix]7kix]7kix]7kix].
+**Coverage**: [Startup Funding: Q4 2025](https://semiengineering.com/startup-funding-q4-2025/)[^e07kix].
 
 #### [Speedata](https://aimultiple.com/ai-chip-makers)
 **Offering**: Speedata develops an Analytics Processing Unit (APU) designed specifically to accelerate big data analytics and AI workloads through optimized data movement. [^zsd7ue] [^zsd7ue]  
 **Funding**: $114 million total funding, including $44 million Series B in June 2025 led by Walden Catalyst Ventures. [^zsd7ue]  
 **Why they matter**: Speedata tackles the data movement bottleneck from the software perspective, creating hardware-aware algorithms that minimize data transfer requirements for analytics workloads. [^zsd7ue] [^zsd7ue]  
-**Coverage**: [Top 25+ AI Chip Makers: NVIDIA & Its Competitors](https://aimultiple.com/ai-chip-makers)[^zsd7ue]d7ue].
+**Coverage**: [Top 25+ AI Chip Makers: NVIDIA & Its Competitors](https://aimultiple.com/ai-chip-makers)[^zsd7ue].
 
 #### [Fabric8Labs](https://semiengineering.com/startup-funding-q4-2025/)
 **Offering**: Fabric8Labs creates chiplet-ready, software-defined unified fabric solutions enabling efficient data movement and scalable, high-performance AI systems through advanced interconnect architectures. [^2tdvm9] [^e07kix]  
@@ -303,7 +303,7 @@ Analog Compute-in-Memory represents the most radical architectural shift, perfor
 **Offering**: Antmicro provides RISC-V based solutions for AI and edge computing applications, with extensive open-source contributions to the RISC-V ecosystem. [^5u9uq0]  
 **Funding**: Bootstrap operation with corporate partnerships, not VC-backed. [^5u9uq0]  
 **Why they matter**: Antmicro bridges the gap between RISC-V architecture and practical AI deployment through open-source tools and reference designs, accelerating adoption across the ecosystem. [^5u9uq0]  
-**Coverage**: [aolofsson/awesome-semiconductor-startups](https://github.com/aolofsson/awesome-semiconductor-startups)[^5u9uq0]9uq0]9uq0].
+**Coverage**: [aolofsson/awesome-semiconductor-startups](https://github.com/aolofsson/awesome-semiconductor-startups)[^5u9uq0].
 
 #### [SymbiFlow](https://aolofsson.github.io/awesome-semiconductor-startups/)
 **Offering**: SymbiFlow develops open-source FPGA toolchain supporting RISC-V based acceleration, enabling customizable AI hardware without proprietary vendor lock-in. [^5u9uq0]  

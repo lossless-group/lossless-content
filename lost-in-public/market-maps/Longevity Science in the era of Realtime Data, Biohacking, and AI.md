@@ -159,123 +159,123 @@ The technologies, biomarkers, and therapeutic approaches emerging from longevity
 
 ## References
 
-[^mc2d3b]c2d3b]: - Biohacking Meets AI: Using Digital Tools to Track and Enhance Vitality (worldhealth.net)
+[^mc2d3b]: - Biohacking Meets AI: Using Digital Tools to Track and Enhance Vitality (worldhealth.net)
 
-[^99hjwk]9hjwk]: - Explainable machine learning framework for biomarker discovery (Nature, 2025)
+[^99hjwk]: - Explainable machine learning framework for biomarker discovery (Nature, 2025)
 
-[^sw9i0o]w9i0o]: - The longevity tech market map (CB Insights Research)
+[^sw9i0o]: - The longevity tech market map (CB Insights Research)
 
-[^fichj4]ichj4]: - Longevity seekers misunderstand a fundamental truth about biology (STAT News, May 2025)
+[^fichj4]: - Longevity seekers misunderstand a fundamental truth about biology (STAT News, May 2025)
 
-[^x93sws]93sws]: - Biomarkers of Aging Challenge Series (Aging Consortium, 2024-2025)
+[^x93sws]: - Biomarkers of Aging Challenge Series (Aging Consortium, 2024-2025)
 
-[^1m7g33]m7g33]: - 13 anti-aging biotech companies leading longevity in 2025 (Labiotech.eu)
+[^1m7g33]: - 13 anti-aging biotech companies leading longevity in 2025 (Labiotech.eu)
 
-[^mbk3zw]bk3zw]: - A blood-based epigenetic clock for intrinsic capacity predicts mortality (Nature, 2025)
+[^mbk3zw]: - A blood-based epigenetic clock for intrinsic capacity predicts mortality (Nature, 2025)
 
-[^ojjf2j]jjf2j]: - Wearable Tech 2.0: Beyond Step Counters to Real-Time Health Monitoring (Longevity Direct)
+[^ojjf2j]: - Wearable Tech 2.0: Beyond Step Counters to Real-Time Health Monitoring (Longevity Direct)
 
-[^ireqw1]reqw1]: - Senolytics: from pharmacological inhibitors to immunotherapies (Nature, 2024)
+[^ireqw1]: - Senolytics: from pharmacological inhibitors to immunotherapies (Nature, 2024)
 
-[^52d1v6]d1v6]: - Epigenetic Clocks: Beyond Biological Age, Using the Past to Predict (Aging and Disease)
+[^52d1v6]: - Epigenetic Clocks: Beyond Biological Age, Using the Past to Predict (Aging and Disease)
 
-[^kol9kq]l9kq]: - From lab to life: how wearable devices can improve health equity (Nature, 2023)
+[^kol9kq]: - From lab to life: how wearable devices can improve health equity (Nature, 2023)
 
-[^k98l8l]8l8l]: - Senolytics and cell senescence: historical and evolutionary perspectives (Oxford Academic, 2024)
+[^k98l8l]: - Senolytics and cell senescence: historical and evolutionary perspectives (Oxford Academic, 2024)
 
-[^7vavl3]avl3]: - Deep learning and generative artificial intelligence in biomarker discovery (Aging-US, 2024)
+[^7vavl3]: - Deep learning and generative artificial intelligence in biomarker discovery (Aging-US, 2024)
 
-[^f9xz85]xz85]: - Optimizing metabolic health with digital twins (Nature npj Aging, 2025)
+[^f9xz85]: - Optimizing metabolic health with digital twins (Nature npj Aging, 2025)
 
-[^b9t0sh]t0sh]: - Artificial Intelligence in Software as a Medical Device (FDA)
+[^b9t0sh]: - Artificial Intelligence in Software as a Medical Device (FDA)
 
-[^tq2dvi]2dvi]: - Unlocking the potential: multimodal AI in biotechnology and digital health (Nature, 2025)
+[^tq2dvi]: - Unlocking the potential: multimodal AI in biotechnology and digital health (Nature, 2025)
 
-[^44hncu]hncu]: - Precision Nutrition and Omics Unveiled (Cardiometabolic Health Organization)
+[^44hncu]: - Precision Nutrition and Omics Unveiled (Cardiometabolic Health Organization)
 
-[^8su1ak]u1ak]: - Artificial Intelligence for Drug Development (FDA CDER)
+[^8su1ak]: - Artificial Intelligence for Drug Development (FDA CDER)
 
-[^wr81g7]81g7]: - Longevity Investment More Than Doubled to $8.5bn in 2024 (Lifespan.io, May 2025)
+[^wr81g7]: - Longevity Investment More Than Doubled to $8.5bn in 2024 (Lifespan.io, May 2025)
 
-[^z21c1m]1c1m]: - Aging Hallmarks and Progression and Age-Related Diseases (ACS Chemical Neuroscience)
+[^z21c1m]: - Aging Hallmarks and Progression and Age-Related Diseases (ACS Chemical Neuroscience)
 
-[^0x5ld3]5ld3]: - The impact of GDPR on Artificial Intelligence (European Parliament)
+[^0x5ld3]: - The impact of GDPR on Artificial Intelligence (European Parliament)
 
-[^w9wwjf]wwjf]: - The Global Longevity Investment Landscape (Longevity Investors)
+[^w9wwjf]: - The Global Longevity Investment Landscape (Longevity Investors)
 
-[^ix6jnr]6jnr]: - Four years of GDPR: New tech testing data privacy laws (ComplianceWeek)
+[^ix6jnr]: - Four years of GDPR: New tech testing data privacy laws (ComplianceWeek)
 
-[^zr4b0v]4b0v]: - Targeting NAD+: is it a common strategy to delay heart aging? (Nature)
+[^zr4b0v]: - Targeting NAD+: is it a common strategy to delay heart aging? (Nature)
 
-[^uf92my]92my]: - Anti-aging effects of stem cells (DVC Stem)
+[^uf92my]: - Anti-aging effects of stem cells (DVC Stem)
 
-[^5vuglg]uglg]: - Digital health application integrating wearable data and behavioral change (Nature Digital Medicine, 2023)
+[^5vuglg]: - Digital health application integrating wearable data and behavioral change (Nature Digital Medicine, 2023)
 
-[^quz7s2]z7s2]: - Boosting NAD+ for Anti-Aging: Mechanisms, Interventions, and Opportunities (ChemRxiv)
+[^quz7s2]: - Boosting NAD+ for Anti-Aging: Mechanisms, Interventions, and Opportunities (ChemRxiv)
 
-[^240lf2]0lf2]: - Longeveron Granted U.S. Patent for Method of Treating Aging-related Frailty (Longeveron, 2025)
+[^240lf2]: - Longeveron Granted U.S. Patent for Method of Treating Aging-related Frailty (Longeveron, 2025)
 
-[^w089cy]89cy]: - Using continuous glucose monitoring to measure and improve health (JMCP, 2024)
+[^w089cy]: - Using continuous glucose monitoring to measure and improve health (JMCP, 2024)
 
-[^58bxib]bxib]: - Turning Lifespan into Healthspan: The Future of Longevity (7Wire Ventures)
+[^58bxib]: - Turning Lifespan into Healthspan: The Future of Longevity (7Wire Ventures)
 
-[^7njwj7]jwj7]: - Health inequities are shortening lives by decades (WHO, May 2025)
+[^7njwj7]: - Health inequities are shortening lives by decades (WHO, May 2025)
 
-[^k1dua2]dua2]: - Blockchain for Health Data: Risks, Benefits, and Policy Considerations (CTEL)
+[^k1dua2]: - Blockchain for Health Data: Risks, Benefits, and Policy Considerations (CTEL)
 
-[^wu2v9w]2v9w]: - Future-Proofing the Longevity Economy: Innovations and Key Trends (WEF, March 2025)
+[^wu2v9w]: - Future-Proofing the Longevity Economy: Innovations and Key Trends (WEF, March 2025)
 
-[^zfgf4h]gf4h]: - Deeply entrenched racial and geographic health disparities (Health Data Institute)
+[^zfgf4h]: - Deeply entrenched racial and geographic health disparities (Health Data Institute)
 
-[^16sbj9]sbj9]: - Blockchain for Healthcare Data Security (Identity Management Institute)
+[^16sbj9]: - Blockchain for Healthcare Data Security (Identity Management Institute)
 
-[^rh6x37]6x37]: - Targeting the hallmarks of aging: mechanisms and therapeutic approaches (Frontiers Cardiovascular Medicine, 2025)
+[^rh6x37]: - Targeting the hallmarks of aging: mechanisms and therapeutic approaches (Frontiers Cardiovascular Medicine, 2025)
 
-[^ds1ktw]1ktw]: - Exosomes released from senescent cells and circulatory markers (Aging-US)
+[^ds1ktw]: - Exosomes released from senescent cells and circulatory markers (Aging-US)
 
-[^ls1abz]1abz]: - Rapamycin for longevity: the pros, the cons, and future perspectives (Frontiers Aging, 2025)
+[^ls1abz]: - Rapamycin for longevity: the pros, the cons, and future perspectives (Frontiers Aging, 2025)
 
-[^p3kxmx]kxmx]: - Hallmarks and mechanisms of cellular senescence in aging (Nature, 2025)
+[^p3kxmx]: - Hallmarks and mechanisms of cellular senescence in aging (Nature, 2025)
 
-[^g1p1u7]p1u7]: - Extracellular vesicles as tools and targets in therapy (Nature Communications)
+[^g1p1u7]: - Extracellular vesicles as tools and targets in therapy (Nature Communications)
 
-[^4mam3z]am3z]: - Participatory Evaluation of Aging With Rapamycin for Longevity Study (ClinicalTrials.gov)
+[^4mam3z]: - Participatory Evaluation of Aging With Rapamycin for Longevity Study (ClinicalTrials.gov)
 
-[^58bt8h]bt8h]: - Direct-to-Consumer Healthcare, Personalized Medicine, and the Digital Revolution (MCG)
+[^58bt8h]: - Direct-to-Consumer Healthcare, Personalized Medicine, and the Digital Revolution (MCG)
 
-[^gt2gp4]2gp4]: - Sleep Strengthens Memory for Life Events Over a Year Later (Neuroscience News)
+[^gt2gp4]: - Sleep Strengthens Memory for Life Events Over a Year Later (Neuroscience News)
 
-[^oh0j89]0j89]: - Insights into healthy aging: A story as told by gut microbiome (ISAPP)
+[^oh0j89]: - Insights into healthy aging: A story as told by gut microbiome (ISAPP)
 
-[^47d51b]d51b]: - Consumers' knowledge, attitudes and engagement with genomic services (Nature, 2025)
+[^47d51b]: - Consumers' knowledge, attitudes and engagement with genomic services (Nature, 2025)
 
-[^4pvajj]vajj]: - Sleep for cognitive enhancement (Frontiers Systems Neuroscience)
+[^4pvajj]: - Sleep for cognitive enhancement (Frontiers Systems Neuroscience)
 
-[^ad28ft]28ft]: - The gut microbiota and aging: interactions and implications (Frontiers Aging, 2025)
+[^ad28ft]: - The gut microbiota and aging: interactions and implications (Frontiers Aging, 2025)
 
-[^6vrlpk]rlpk]: - Small extracellular vesicles from young plasma reverse age-related declines (Nature Aging, 2024)
+[^6vrlpk]: - Small extracellular vesicles from young plasma reverse age-related declines (Nature Aging, 2024)
 
-[^pxl2n5]l2n5]: - What is really known about the effects of nicotinamide riboside (Science Advances)
+[^pxl2n5]: - What is really known about the effects of nicotinamide riboside (Science Advances)
 
-[^6inwv4]nwv4]: - Spermidine is essential for fasting-mediated autophagy and longevity (Nature)
+[^6inwv4]: - Spermidine is essential for fasting-mediated autophagy and longevity (Nature)
 
-[^ab3rx8]3rx8]: - Small extracellular vesicles from young plasma reverse functional declines (Nature Aging, 2024)
+[^ab3rx8]: - Small extracellular vesicles from young plasma reverse functional declines (Nature Aging, 2024)
 
-[^nr88g6]88g6]: - Safety and Efficacy of an NAD+ Boosting Product (ClinicalTrials.gov)
+[^nr88g6]: - Safety and Efficacy of an NAD+ Boosting Product (ClinicalTrials.gov)
 
-[^92rlca]rlca]: - Intermittent fasting: cellular cleansing to improve health (Institut Pasteur)
+[^92rlca]: - Intermittent fasting: cellular cleansing to improve health (Institut Pasteur)
 
-[^yq0aho]0aho]: - Machine learning approaches for biomarker discovery (Nature Scientific Reports, 2023)
+[^yq0aho]: - Machine learning approaches for biomarker discovery (Nature Scientific Reports, 2023)
 
-[^jo07nf]07nf]: - Who Owns Your DNA? The Privacy Nightmare of At-Home Genetic Tests (UCI PCL)
+[^jo07nf]: - Who Owns Your DNA? The Privacy Nightmare of At-Home Genetic Tests (UCI PCL)
 
-[^9z0yw2]0yw2]: - The Quantified Self: How Biohackers Use Wearable Tech (Tomorrow Bio)
+[^9z0yw2]: - The Quantified Self: How Biohackers Use Wearable Tech (Tomorrow Bio)
 
-[^1qku0p]ku0p]: - The impact of artificial intelligence on biomarker discovery (Portland Press)
+[^1qku0p]: - The impact of artificial intelligence on biomarker discovery (Portland Press)
 
-[^ggfm8i]fm8i]: - Privacy in Genomics (Genome.gov)
+[^ggfm8i]: - Privacy in Genomics (Genome.gov)
 
-[^8yt7i8]t7i8]: - 7 Best Smart Rings For Tracking Your Biohacking Progress (DIY Genius)
+[^8yt7i8]: - 7 Best Smart Rings For Tracking Your Biohacking Progress (DIY Genius)
 
 ### Citations
 

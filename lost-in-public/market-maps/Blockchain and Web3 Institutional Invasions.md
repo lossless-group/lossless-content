@@ -346,66 +346,66 @@ For financial institutions and service providers, the strategic imperative is cl
 
 ## References Cited
 
-[^2jmkm0]jmkm0]: Ledger Academy - Rollups Meaning
-[^vd7nbd]d7nbd]: Stripe - Integrated Financial Services Guide
-[^byee35]yee35]: The Crypto Recruiters - Layer 2 Scaling Solutions Guide
-[^3x9d5m]x9d5m]: Cyfrin - Blockchain Rollups Guide
-[^p18bpj]18bpj]: EUVIC - Finance System Integration Companies
-[^xaeq7k]aeq7k]: Gemini - Layer-2 Scaling: zk-Rollups and Optimistic Rollups
-[^52dtks]2dtks]: Stripe - API Banking 101
-[^zqalt6]qalt6]: McKinsey - Stablecoins Payments Infrastructure
-[^p4fpzi]4fpzi]: ARK Invest - DeFi Following SaaS and Fintech Playbooks
-[^s5m0fn]m0fn]: MX Technologies - Role of Interoperability in Open Banking
-[^qovrm4]vrm4]: JPMorgan - Kinexys Digital Payments
-[^13esin]esin]: Zeeve - Smart Contract and Sovereign Rollups
-[^e6llop]llop]: CoinGecko - Top Layer 2 Chains by TVL
-[^e0ds1o]ds1o]: Tenderly - Ethereum Dual Scaling for Global Adoption
-[^zis9qd]s9qd]: Northwest Education - Digital Transformation in Finance
-[^3b6stl]6stl]: L2BEAT - Total Value Secured
-[^9hr8uz]r8uz]: Coin Metrics - Scaling for Next Wave of Demand
-[^nswp1k]wp1k]: EY - Digitalization Impact on Financial Services
-[^8yfgy0]fgy0]: StarkWare - ZK Rollups vs Optimistic Rollups
-[^8g317o]317o]: Learn Crypto - Arbitrum vs Optimism vs zkSync vs Polygon
-[^tp5ed3]5ed3]: GBA Global - Rollup Use Cases for DeFi
-[^6o3hlx]3hlx]: Coinbase - Optimistic Rollups vs ZK-Rollups
-[^vi4lc4]4lc4]: Coin Bureau - Which Layer 2 is Best
-[^ftewo7]ewo7]: Proviroll - Use Cases in Gaming, NFTs, and Supply Chain
-[^urnr94]nr94]: Quadrant Regulatory - SEC Compliance Challenges
-[^98xz6d]xz6d]: European Banking Authority - PSD2 and MiCA Interplay
-[^9h1du5]1du5]: Datos Insights - Bitcoin Institutional Adoption
-[^gjt2af]t2af]: SEC - Meeting with Lagrange Labs
-[^9jb0rq]b0rq]: Morgan Lewis - E-Money Tokens PSD2-MiCA
-[^w4gm05]gm05]: GFMA - Impact of DLT in Capital Markets
-[^ls1sad]1sad]: Chainlink - Cross-Chain Bridge Vulnerabilities
-[^2sejd0]ejd0]: Symphony AI - AI Integration in Legacy Banking
-[^9dcv2y]cv2y]: Wolters Kluwer - Fintech Trends 2026
-[^mvhl00]hl00]: Jumper Exchange - DeFi Bridging Risks
-[^7binw6]inw6]: LSEG - Legacy Tech for Financial Services
-[^2wl5qe]l5qe]: Payments Cards and Mobile - Banking Fintech Trends 2026
-[^601gsq]1gsq]: World Economic Forum - Asset Tokenization
-[^ex2dw5]2dw5]: Infosys - Settlement Systems Through DLT
-[^r9r3z3]r3z3]: Chainlink - Maximal Extractable Value
-[^se05ic]05ic]: IOSCO - Tokenization of Financial Assets
-[^ngdm3p]dm3p]: BPI - DLT and Regulatory Approach for Banks
-[^hstiu9]tiu9]: ESMA - MEV Implications for Crypto Markets
-[^ez7wxu]7wxu]: CoinLaw - Layer 2 Adoption Statistics 2025
-[^khrr2e]rr2e]: Nacha - Afinis Interoperability Standards APIs
-[^tgb221]b221]: Ethereum Research - Based Sequencing Decentralization
-[^gx5m3m]5m3m]: insights4.vc - 2025 TradFi Blockchain Playbook
-[^k4q7d6]q7d6]: Profisee - Data Interoperability Overview
-[^bbaef0]aef0]: Blockworks - L2 Centralization Risks
-[^7y32yq]32yq]: Dock Labs - Zero-Knowledge Proofs Guide
-[^hkg2da]g2da]: Blockchain Technology News - Environmental Impact
-[^88j9ju]j9ju]: arXiv - Offline CBDC Transactions and Privacy
-[^c0qict]qict]: ACM Digital Library - Zero-Knowledge Privacy-Preserving Protocols
-[^t8xzwc]xzwc]: CIGI - Environmental Impact of Cryptocurrency
-[^09k3y7]k3y7]: SEC - Modular Consent Mechanism for Digital Assets
-[^ypxox4]xox4]: McKinsey - Stablecoin Payments Infrastructure
-[^53mdsv]mdsv]: Intellivon - Blockchain Trends 2026
-[^v9t0bc]t0bc]: The Digital Banker - Future of Bitcoin Treasury
-[^l23aef]3aef]: BVNK - Swift Alternatives for Cross-Border Payments
-[^j850sy]50sy]: Bernard Marr - Banking and Fintech Trends 2026
-[^u50zy4]0zy4]: Deloitte - Corporate Cryptocurrency Adoption 2027
+[^2jmkm0]: Ledger Academy - Rollups Meaning
+[^vd7nbd]: Stripe - Integrated Financial Services Guide
+[^byee35]: The Crypto Recruiters - Layer 2 Scaling Solutions Guide
+[^3x9d5m]: Cyfrin - Blockchain Rollups Guide
+[^p18bpj]: EUVIC - Finance System Integration Companies
+[^xaeq7k]: Gemini - Layer-2 Scaling: zk-Rollups and Optimistic Rollups
+[^52dtks]: Stripe - API Banking 101
+[^zqalt6]: McKinsey - Stablecoins Payments Infrastructure
+[^p4fpzi]: ARK Invest - DeFi Following SaaS and Fintech Playbooks
+[^s5m0fn]: MX Technologies - Role of Interoperability in Open Banking
+[^qovrm4]: JPMorgan - Kinexys Digital Payments
+[^13esin]: Zeeve - Smart Contract and Sovereign Rollups
+[^e6llop]: CoinGecko - Top Layer 2 Chains by TVL
+[^e0ds1o]: Tenderly - Ethereum Dual Scaling for Global Adoption
+[^zis9qd]: Northwest Education - Digital Transformation in Finance
+[^3b6stl]: L2BEAT - Total Value Secured
+[^9hr8uz]: Coin Metrics - Scaling for Next Wave of Demand
+[^nswp1k]: EY - Digitalization Impact on Financial Services
+[^8yfgy0]: StarkWare - ZK Rollups vs Optimistic Rollups
+[^8g317o]: Learn Crypto - Arbitrum vs Optimism vs zkSync vs Polygon
+[^tp5ed3]: GBA Global - Rollup Use Cases for DeFi
+[^6o3hlx]: Coinbase - Optimistic Rollups vs ZK-Rollups
+[^vi4lc4]: Coin Bureau - Which Layer 2 is Best
+[^ftewo7]: Proviroll - Use Cases in Gaming, NFTs, and Supply Chain
+[^urnr94]: Quadrant Regulatory - SEC Compliance Challenges
+[^98xz6d]: European Banking Authority - PSD2 and MiCA Interplay
+[^9h1du5]: Datos Insights - Bitcoin Institutional Adoption
+[^gjt2af]: SEC - Meeting with Lagrange Labs
+[^9jb0rq]: Morgan Lewis - E-Money Tokens PSD2-MiCA
+[^w4gm05]: GFMA - Impact of DLT in Capital Markets
+[^ls1sad]: Chainlink - Cross-Chain Bridge Vulnerabilities
+[^2sejd0]: Symphony AI - AI Integration in Legacy Banking
+[^9dcv2y]: Wolters Kluwer - Fintech Trends 2026
+[^mvhl00]: Jumper Exchange - DeFi Bridging Risks
+[^7binw6]: LSEG - Legacy Tech for Financial Services
+[^2wl5qe]: Payments Cards and Mobile - Banking Fintech Trends 2026
+[^601gsq]: World Economic Forum - Asset Tokenization
+[^ex2dw5]: Infosys - Settlement Systems Through DLT
+[^r9r3z3]: Chainlink - Maximal Extractable Value
+[^se05ic]: IOSCO - Tokenization of Financial Assets
+[^ngdm3p]: BPI - DLT and Regulatory Approach for Banks
+[^hstiu9]: ESMA - MEV Implications for Crypto Markets
+[^ez7wxu]: CoinLaw - Layer 2 Adoption Statistics 2025
+[^khrr2e]: Nacha - Afinis Interoperability Standards APIs
+[^tgb221]: Ethereum Research - Based Sequencing Decentralization
+[^gx5m3m]: insights4.vc - 2025 TradFi Blockchain Playbook
+[^k4q7d6]: Profisee - Data Interoperability Overview
+[^bbaef0]: Blockworks - L2 Centralization Risks
+[^7y32yq]: Dock Labs - Zero-Knowledge Proofs Guide
+[^hkg2da]: Blockchain Technology News - Environmental Impact
+[^88j9ju]: arXiv - Offline CBDC Transactions and Privacy
+[^c0qict]: ACM Digital Library - Zero-Knowledge Privacy-Preserving Protocols
+[^t8xzwc]: CIGI - Environmental Impact of Cryptocurrency
+[^09k3y7]: SEC - Modular Consent Mechanism for Digital Assets
+[^ypxox4]: McKinsey - Stablecoin Payments Infrastructure
+[^53mdsv]: Intellivon - Blockchain Trends 2026
+[^v9t0bc]: The Digital Banker - Future of Bitcoin Treasury
+[^l23aef]: BVNK - Swift Alternatives for Cross-Border Payments
+[^j850sy]: Bernard Marr - Banking and Fintech Trends 2026
+[^u50zy4]: Deloitte - Corporate Cryptocurrency Adoption 2027
 
 ### Citations
 

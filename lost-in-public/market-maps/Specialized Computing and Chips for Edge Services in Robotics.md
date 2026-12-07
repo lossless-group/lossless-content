@@ -193,9 +193,9 @@ The specialized computing and chips market for edge robotics has naturally segme
 
 #### [Qualcomm Robotics RB6 Platform](https://www.qualcomm.com/news/releases/2026/01/qualcomm-introduces-a-full-suite-of-robotics-technologies-power)
 **Offering**: A comprehensive robotics platform integrating Qualcomm's Hexagon processor with dedicated vision and AI accelerators, enabling real-time perception, navigation, and human interaction capabilities for service robots, industrial automation systems, and humanoid platforms. [^pmu8or]  
-**Funding**: Developed as part of Qualcomm's $1.2 billion robotics initiative announced in January 2026, representing one of the largest dedicated investments in robotics hardware platforms by any semiconductor company [^pmu8or]u8or].  
+**Funding**: Developed as part of Qualcomm's $1.2 billion robotics initiative announced in January 2026, representing one of the largest dedicated investments in robotics hardware platforms by any semiconductor company [^pmu8or].  
 **Why they matter**: They pioneered the integration of 5G connectivity with edge AI processing in a single robotics platform, enabling novel applications in telepresence robotics and collaborative human-robot teams that require both ultra-low latency communication and local processing capabilities. [^pmu8or]  
-**Coverage**: [Qualcomm Newsroom, "Qualcomm Introduces a Full Suite of Robotics Technologies, Powering Physical AI from Household Robots up to Full-Size Humanoids"](https://www.qualcomm.com/news/releases/2026/01/qualcomm-introduces-a-full-suite-of-robotics-technologies-power)[^pmu8or]u8or]
+**Coverage**: [Qualcomm Newsroom, "Qualcomm Introduces a Full Suite of Robotics Technologies, Powering Physical AI from Household Robots up to Full-Size Humanoids"](https://www.qualcomm.com/news/releases/2026/01/qualcomm-introduces-a-full-suite-of-robotics-technologies-power)[^pmu8or]
 
 #### [GreenWaves Technologies GAP9](https://greenwaves-technologies.com)
 **Offering**: An ultra-low-power RISC-V based multicore processor featuring 9 compute cores optimized for always-on vision applications, delivering industry-leading energy efficiency for battery-operated robots requiring continuous visual perception capabilities. [^0sywec]  

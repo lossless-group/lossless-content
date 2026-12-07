@@ -212,14 +212,14 @@ On the market intelligence side, Fortune Business Insights offers quantitative a
 **Offering**: AI Benchmark is a project that evaluates deep neural network performance on Android smartphones, providing a suite of tests that run DNN models on-device to measure metrics like speed and memory usage across different smartphones and chipsets. [^y1mflw]  
 **Funding**: The AI Benchmark paper does not foreground funding on the abstract page, but the work appears to be an academic–industry collaboration focused on mobile AI performance. [^y1mflw]  
 **Why they matter**: AI Benchmark matters because it demonstrates how holistic evaluation can be tailored to a specific deployment context—mobile devices—capturing system-level performance constraints that are invisible in cloud-based benchmarks. [^y1mflw]  
-**Coverage**: [arXiv, “AI Benchmark: Running Deep Neural Networks on Android Smartphones”](https://arxiv.org/abs/1810.01109). [^y1mflw]mflw]  
+**Coverage**: [arXiv, “AI Benchmark: Running Deep Neural Networks on Android Smartphones”](https://arxiv.org/abs/1810.01109). [^y1mflw]  
 
 #### [Clinical AI Benchmarking Analysis (PubMed)](https://pubmed.ncbi.nlm.nih.gov/36539106/)
 
 **Offering**: This PubMed-indexed analysis examines benchmark datasets used for AI development in clinical settings and concludes that AI benchmarks of direct clinical relevance are scarce and fail to cover most work activities that clinicians want automated, particularly routine documentation and patient data administration workflows. [^d6wokr]  
 **Funding**: The article does not detail funding in the abstract, but as a medical informatics study it likely draws on academic and healthcare research funding rather than commercial sponsorship. [^d6wokr]  
 **Why they matter**: The study matters because it highlights a misalignment between popular AI benchmarks and the tasks clinicians consider high value, arguing that currently available benchmarks are improperly aligned with desired automation targets and calling for novel, domain-specific benchmarks. [^d6wokr]  
-**Coverage**: [PubMed, “Benchmark datasets driving artificial intelligence development fail to represent the intended clinical context of use”](https://pubmed.ncbi.nlm.nih.gov/36539106/). [^d6wokr]wokr]  
+**Coverage**: [PubMed, “Benchmark datasets driving artificial intelligence development fail to represent the intended clinical context of use”](https://pubmed.ncbi.nlm.nih.gov/36539106/). [^d6wokr]  
 
 ### Summary Table: Holistic Foundation Model Evaluation Frameworks
 
@@ -285,7 +285,7 @@ On the market intelligence side, Fortune Business Insights offers quantitative a
 **Offering**: Braintrust is described in a 2025 article as “the enterprise-grade platform built for production AI,” focused on helping organizations evaluate LLMs and LLM-powered applications in production-like environments and make data-driven decisions about model selection and prompt design. [^3xwz6a]  
 **Funding**: The article does not specify funding details for Braintrust, indicating that while it is positioned as an enterprise-grade platform, its financing is not the focus of the coverage. [^3xwz6a]  
 **Why they matter**: Braintrust matters because it explicitly targets the gap between offline benchmarks and production behavior, providing tooling that allows enterprises to run evaluations on realistic workloads, monitor model performance, and iterate quickly, which is critical as organizations move beyond experimentation. [^3xwz6a]  
-**Coverage**: [Braintrust, “Best LLM evaluation platforms 2025”](https://www.braintrust.dev/articles/best-llm-evaluation-platforms-2025). [^3xwz6a]xwz6a]xwz6a]  
+**Coverage**: [Braintrust, “Best LLM evaluation platforms 2025”](https://www.braintrust.dev/articles/best-llm-evaluation-platforms-2025). [^3xwz6a]  
 
 #### [LangSmith (LangChain)](https://www.braintrust.dev/articles/best-llm-evaluation-platforms-2025)
 

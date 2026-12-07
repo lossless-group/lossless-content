@@ -162,7 +162,7 @@ China has implemented a coordinated industrial policy strategy that has accelera
 **Offering**: General-purpose humanoid robot designed for home assistance but adapted for warehouse applications with capabilities including lifting up to 150 pounds and pre-order pricing of $20,000 or $499 monthly subscription. [^oh8wlx] [^zh1ctq]
 **Funding**: $300 million Series C funding round in Q1 2026, with strategic investment from logistics provider DHL for warehouse deployment trials. [^oh8wlx] [^ae463t]
 **Why they matter**: 1X Neo's hybrid teleoperation-autonomy model represents a pragmatic pathway to commercialization where robots perform tasks with human oversight while collecting data to improve autonomous capabilities. [^oh8wlx] [^rnp185]
-**Coverage**: [WSJ, "I Tried the First Humanoid Home Robot. It Got Weird."](https://www.wsj.com/tech/ai/1x-neo-humanoid-robot-review-2026)[^oh8wlx]8wlx].
+**Coverage**: [WSJ, "I Tried the First Humanoid Home Robot. It Got Weird."](https://www.wsj.com/tech/ai/1x-neo-humanoid-robot-review-2026)[^oh8wlx].
 
 #### [Fourier Intelligence](https://www.fourierintel.com)
 **Offering**: Chinese robotics company producing the GR-1 humanoid platform designed specifically for logistics applications with capabilities demonstrated in factory environments for assembly tasks. [^4gtny0]

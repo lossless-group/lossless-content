@@ -104,7 +104,7 @@ The integrative and innovative segment is therefore defined less by clear regula
 **Offering**: ALK-Abelló develops and markets allergy immunotherapy products, including subcutaneous and sublingual allergen extracts that treat respiratory allergies such as allergic rhinitis and asthma, with mold allergens among the inhalant profiles covered in its portfolio. [^0w8qex]  
 **Funding**: ALK-Abelló is a publicly listed company with an established revenue base in allergy immunotherapy; market analyses position it as a leading player in the subcutaneous immunotherapy segment, which generated USD 1,062.5 million in revenue in 2019. [^0w8qex]  
 **Why they matter**: ALK’s focus on standardized, evidence-based allergen immunotherapy and its expansion into more convenient sublingual formulations make it a key reference operator for how mold-related allergy treatments can scale within regulatory and reimbursement frameworks. [^0w8qex]  
-**Coverage**: [Grand View Research, Allergy Immunotherapy Market Size & Share Report, 2030] [^0w8qex]8qex]8qex]8qex]
+**Coverage**: [Grand View Research, Allergy Immunotherapy Market Size & Share Report, 2030] [^0w8qex]
 
 #### [Stallergenes Greer](https://www.stallergenesgreer.com)
 
@@ -159,14 +159,14 @@ The integrative and innovative segment is therefore defined less by clear regula
 **Offering**: Pfizer markets systemic antifungal agents that are standard-of-care for invasive mold infections, including products used to treat aspergillosis and other invasive fungal diseases in immunocompromised patients. [^jeq25n] [^dvi2y9]  
 **Funding**: Pfizer is a global, publicly traded biopharmaceutical company with substantial internal R&D funding and revenues, and antifungal drugs represent a portion of its infectious-disease portfolio as captured in antifungal market analyses. [^jeq25n] [^dvi2y9]  
 **Why they matter**: Pfizer’s scale and capacity to conduct large clinical trials and global distribution make it a critical backbone provider of antifungal therapy, influencing treatment algorithms for severe mold-related disease. [^jeq25n] [^dvi2y9]  
-**Coverage**: [Grand View Research, Antifungal Drugs Market Size And Share Report, 2026-2033] [^jeq25n]eq25n]eq25n]; [DelveInsight, Anti Fungal Drugs Market Size and Share Analysis] [^dvi2y9]
+**Coverage**: [Grand View Research, Antifungal Drugs Market Size And Share Report, 2026-2033] [^jeq25n]; [DelveInsight, Anti Fungal Drugs Market Size and Share Analysis] [^dvi2y9]
 
 #### [Merck & Co.](https://www.merck.com)
 
 **Offering**: Merck & Co. produces systemic antifungals, including agents used for prophylaxis and treatment of invasive mold infections in high-risk populations such as transplant recipients, contributing significantly to antifungal market revenues. [^jeq25n] [^dvi2y9]  
 **Funding**: As a large, established pharmaceutical company, Merck funds its antifungal programs from internal R&D budgets and has products spanning multiple therapeutic areas, with antifungals forming a core segment in infectious disease. [^jeq25n] [^dvi2y9]  
 **Why they matter**: Merck’s role in expanding antifungal indications and optimizing dosing regimens makes it a key innovator in improving outcomes for patients with severe mold-related infections, especially in hospital settings. [^jeq25n] [^dvi2y9]  
-**Coverage**: [Grand View Research, Antifungal Drugs Market Size And Share Report, 2026-2033][8]; [DelveInsight, Anti Fungal Drugs Market Size and Share Analysis] [^dvi2y9]i2y9]
+**Coverage**: [Grand View Research, Antifungal Drugs Market Size And Share Report, 2026-2033][8]; [DelveInsight, Anti Fungal Drugs Market Size and Share Analysis] [^dvi2y9]
 
 #### [Astellas Pharma](https://www.astellas.com)
 
@@ -194,7 +194,7 @@ The integrative and innovative segment is therefore defined less by clear regula
 **Offering**: Academic research groups examining antifungal therapy for chronic rhinosinusitis critically evaluate whether topical or systemic antifungals improve clinical outcomes in patients with sinonasal inflammation, often concluding that evidence is mixed and controversy persists. [^0b2trd]  
 **Funding**: These groups rely on institutional and grant funding to perform randomized trials and observational studies comparing antifungal regimens to standard care. [^0b2trd]  
 **Why they matter**: By highlighting the limited and conflicting evidence for antifungal therapy in chronic rhinosinusitis, these researchers caution against overmedicalization of mold colonization and help delimit appropriate antifungal use. [^0b2trd]  
-**Coverage**: [Antifungal therapy for chronic rhinosinusitis: the controversy persists] [^0b2trd]2trd]
+**Coverage**: [Antifungal therapy for chronic rhinosinusitis: the controversy persists] [^0b2trd]
 
 #### Severe Mold-Related Lung Disease and Antifungal Therapeutics Summary Table
 
@@ -261,7 +261,7 @@ The integrative and innovative segment is therefore defined less by clear regula
 **Offering**: Eurofins Scientific provides comprehensive mycotoxin testing services for food and feed, employing chromatographic and immunoassay methods to detect aflatoxins, ochratoxin A, fumonisins, and other mycotoxins associated with mold contamination. [^22aqxa]  
 **Funding**: Eurofins is a global laboratory group operating as a publicly traded company, with diversified revenues across testing domains, including a significant share in the mycotoxin testing market that is projected to grow to USD 3.6 billion by 2033. [^22aqxa]  
 **Why they matter**: Eurofins’s global footprint and broad assay menu make it a default choice for food producers needing compliance with stringent mycotoxin regulations, thereby anchoring the industrial management of mold-related ingestion risks. [^22aqxa]  
-**Coverage**: [Persistence Market Research, Mycotoxin Testing Market Trends & Forecast to 2032] [^22aqxa]aqxa]aqxa]aqxa]aqxa]
+**Coverage**: [Persistence Market Research, Mycotoxin Testing Market Trends & Forecast to 2032] [^22aqxa]
 
 #### [SGS](https://www.sgs.com)
 
@@ -315,7 +315,7 @@ The integrative and innovative segment is therefore defined less by clear regula
 **Offering**: Knox Wellness Experience is an integrative clinic that explicitly markets strategies to strengthen the immune system after mold exposure, including the use of peptides such as Thymosin Alpha-1 and BPC-157 to support immune modulation, tissue repair, and inflammation reduction. [^yyqp9e]  
 **Funding**: As a private clinic, Knox Wellness appears to be bootstrapped or clinic-revenue funded, focusing on personalized functional medicine services. [^yyqp9e]  
 **Why they matter**: Knox Wellness exemplifies how integrative and longevity-focused practices are incorporating peptide-based medicine into mold-related care, positioning these therapies as solutions to chronic inflammation and immune dysregulation despite mainstream skepticism. [^cllk6j] [^yyqp9e]  
-**Coverage**: [Knox Wellness Experience, How to Strengthen Your Immune System After Mold Exposure] [^yyqp9e]qp9e]
+**Coverage**: [Knox Wellness Experience, How to Strengthen Your Immune System After Mold Exposure] [^yyqp9e]
 
 #### [Antifungal Therapy in Chronic Rhinosinusitis Innovators](/)
 
