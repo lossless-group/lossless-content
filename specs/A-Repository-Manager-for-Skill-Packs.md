@@ -2,20 +2,20 @@
 title: "A Repository Manager for Skill Packs"
 lede: "See who changed which agent skill, what the change means, and which copy on your machine is the real one."
 date_created: 2026-12-03
-date_modified: 2026-12-03
+date_modified: 2026-12-07
 date_authored_initial_draft: 2026-12-03
 date_authored_current_draft: 2026-12-03
 date_authored_final_draft:
 date_first_published:
-date_last_updated: 2026-12-03
-at_semantic_version: 0.0.0.10
+date_last_updated: 2026-12-07
+at_semantic_version: 0.0.1.1
 authors:
   - Michael Staton
 augmented_with:
   - Claude Code on Claude Opus 5.5
 category: Open-Specification
 type: Specs
-status: Draft
+status: Spiked
 publish: false
 site_uuid: afbb79a7-a929-44bd-921e-2ee101084d49
 hex_code: cd8j5z
@@ -235,7 +235,7 @@ It also suits a different problem. Scion serves one huge repo with computers tha
 
 ## Shape of the tool
 
-- **A core library** reads git and the disk, and outputs JSON. It calls `git` directly.
+- **A core library** reads git and the disk, and outputs JSON. The prototype reads and writes git through gitoxide and runs the `git` command only to push, because gitoxide can't push yet.
 - **A command line** for agents and developers.
 - **A local web page** for people, reading the same JSON.
 - **A public, read-only pack page** later, on the `lossless-agent-skills` site.
@@ -282,6 +282,25 @@ Start with the fixtures: 30 past skill changes for B, labeled with a kind and a 
 
 **First real case for Spike H:** two client copies of a `twenty-interface` CRM skill. Of 106 lines, 7 differ: the client's name and server address. So it's one Public skill plus a few lines at the Organization level, not two skills with two names. The test must also prove an agent never uses one client's connection for another, and stops to ask when it can't tell which client it's working for.
 
+## Prototype result (2026-12-03)
+
+A Rust prototype of the whole idea lives in `ai-labs/skill-packs-hub` (`src/`). Round two's spikes and results are in [[Round-Two-Spikes-A-Skill-Repository-with-Contributor-History]] there. It builds with gitoxide and reads and writes [git-ai](https://github.com/git-ai-project/git-ai)'s open authorship notes, so each line records which person or agent wrote it. It passed 21 Rust tests and a 29-step browser test.
+
+**What it does**
+- Pages for each pack and each skill, served on this computer.
+- Make an edit, offer it to the next level, and accept, decline, or keep both.
+- Compare any two levels, labeled by kind of edit.
+- Switch between sample people to see each one's version of a skill.
+- Spike H passed on real data: both client `twenty-interface` skills now build from one Public skill, one Community layer and two Organization layers, and both rebuild exactly. Neither client's server address showed up for the other client.
+
+**Tools**
+- **gitoxide fits.** It can't push yet, so people can clone a pack over HTTP but can't send changes back with git.
+- **git-ai: use its format, not its code.** Its code brings a background service and a database.
+
+**Not real yet:** sign-in (pick a name from a menu), people (made-up samples), agents (Claude, Hermes and Gemini haven't loaded these skills), the privacy check (it misses a secret reworded in other language), and saving (two programs saving at once could lose a change).
+
+**Learned:** each level needs its own hidden repo. Otherwise anyone who clones a pack gets everyone's private layers.
+
 **After the spikes:** keep what passed, agree on one JSON format, and build `doctor` and `status` first. They fix a problem we have today.
 
 ## Decisions still open
@@ -290,7 +309,10 @@ Start with the fixtures: 30 past skill changes for B, labeled with a kind and a 
 2. **Whose changes can it see?** Public forks can be listed. Private ones must be shared with us.
 3. **Can a wider level lock a rule?** For example, an organization's compliance rule that a person can't override.
 4. **Ours only, or a product?** Build for ourselves first.
-5. **What's it called?**
+5. **What's it called?** The repo is `skills-packs-hub` for now.
+6. **Where does Lossless belong?** We run CRMs for several clients, so we aren't one Organization. The prototype makes us a Community.
+7. **Can an edit skip levels?** Getting an edit from one person to Public takes four offers. Proposal: choose the final level in one offer, and each level still approves.
+8. **Does every accepted nuance load for everyone?** Today it does, which makes skills longer. Proposal: load only the nuances that apply to that person.
 
 ## Risks
 
