@@ -380,12 +380,12 @@ The field is `corpus_role` and not `origin`, because one of the three source-fil
 
 ## Outlines: what every research and writing agent follows
 
-Every agent that researches or writes follows an outline: the grower writing a Concept or Issue entry, the Drafter writing a post, and every later output (a video script, a LinkedIn post). An outline says what the piece contains, section by section. The audience says how it sounds. The two stay apart, the way MemoPop keeps a memo's outline separate from the firm's brand config, so one outline can serve several audiences and one audience can use several outlines.
+Every agent that researches or writes follows an outline: the grower writing a Concept or Issue entry, the Drafter writing a post, and every later output (a video script, a LinkedIn post). An outline says what the piece must cover: the questions to answer, the points to hit, the words to use and the framing or perspective to take, arranged in sections. The audience says how it sounds. The two stay apart, the way MemoPop keeps a memo's outline separate from the firm's brand config, so one outline can serve several audiences and one audience can use several outlines.
 
 **The format is Perplexed's directory template.** An outline is a markdown file anyone can edit in Obsidian:
 
-- **Frontmatter** names the outline, the `kind` of piece it writes, and `applies-to-paths` globs that match it to the files it fills.
-- **A `cft` fence** holds the settings for the whole piece: the system prompt, capabilities (search, read), search queries, excluded domains and vocabulary to avoid.
+- **Frontmatter** names the outline, the `kind` of piece it writes, `applies-to-paths` globs that match it to the files it fills, and its `adherence`.
+- **A `cft` fence** holds the settings for the whole piece: the system prompt (the framing and perspective), capabilities (search, read), search queries, excluded domains, and vocabulary to use and to avoid.
 - **The heading skeleton** below the fence is the outline itself. Each heading is a section, and the bullets under it are instructions to the writer, not output.
 - **A `cft-section` fence** under any heading adds MemoPop's per-section fields: target length, guiding questions, required elements, its own searches and preferred or excluded sources.
 - **`{{include: name}}`** pulls in a shared partial, so rules every outline needs (citation format, unsupported-claim notes, words to avoid) live in one file.
@@ -393,9 +393,11 @@ Every agent that researches or writes follows an outline: the grower writing a C
 
 **The outline drives research as well as writing.** Each section's guiding questions and searches become queries, the source judge rates each candidate against the sections it could support, and the writer gets its sources grouped by section. A section with nothing to support it says so in a `%% Unsupported %%` note instead of padding.
 
-**How binding an outline is** is a setting, from Perplexed's adherence modes: *strict* (every section, in order, nothing added), *inclusive* (every section, plus what the research warrants; the default) or *loose* (shape and emphasis only). The modes are partials, so their wording can be tuned without a code change. A finished piece records the outline and mode it was written under.
+**How binding an outline is** is `adherence:` in its frontmatter, adapted from Perplexed's adherence modes. `"Inclusive"` is the default, including when the key is missing: the writer covers everything the outline asks for and builds beyond it where the sources warrant. The outline is the floor, not the limit. `"Strict"` keeps to the outline's sections, in order, with nothing added. A piece's own frontmatter can set `adherence:` to override its outline, and a finished piece records the outline and adherence it was written under.
 
 **Outlines resolve most specific first:** an `outline:` named in the target file's frontmatter, then the outline whose `applies-to-paths` match the file, then the default outline for the piece's `kind`.
+
+**Every piece ends the Lossless way.** After the body comes a `***` divider, then a `# Sources` heading, then one full citation per source cited, in the form cite-wide and Perplexed write: `[^hex]: 2026, Jun 22. [publisher.com](https://publisher.com/). [Title](url). Generated: 2026, Dec 09. [Context.dev](https://context.dev/) API response.` The publish date appears only when the page states it, and the provider is named because a citation records what that provider returned for that page.
 
 **A section can be redone on its own.** When a reviewer asks for one section again, the writer re-researches that heading using its instructions and replaces only that section, and only if a person hasn't edited it since it was written.
 
