@@ -2,16 +2,16 @@
 title: "Lasso: A Self-Generating Content Farm for Content Marketing"
 lede: Watch the sources an audience cares about, draft what matters to them with real citations, and put every draft in front of a human before it publishes, without anyone opening a terminal.
 date_authored_initial_draft: 2025-09-18
-date_authored_current_draft: 2026-11-26
+date_authored_current_draft: 2026-12-09
 date_authored_final_draft:
 date_first_published:
-date_last_updated: 2026-11-26
-at_semantic_version: 0.0.5.0
+date_last_updated: 2026-12-09
+at_semantic_version: 0.0.6.0
 augmented_with:
   - Claude Code on Claude Opus 5.5
 category: Open-Specification
 date_created: 2026-11-22
-date_modified: 2026-12-02
+date_modified: 2026-12-09
 status: Draft
 publish: true
 site_uuid: c6c032fb-2a8f-457b-9f36-d5173ad8133f
@@ -378,6 +378,29 @@ The rules:
 
 The field is `corpus_role` and not `origin`, because one of the three source-file schemas corpora-builder is reconciling already uses `origin` for search provenance ([Source File Schema Reconciliation](../../ai-labs/corpora-builder/context-v/blueprints/Source-File-Schema-Reconciliation.md)). Adding `corpus_role` there is a proposal for corpora-builder, not something this spec can decide alone.
 
+## Outlines: what every research and writing agent follows
+
+Every agent that researches or writes follows an outline: the grower writing a Concept or Issue entry, the Drafter writing a post, and every later output (a video script, a LinkedIn post). An outline says what the piece contains, section by section. The audience says how it sounds. The two stay apart, the way MemoPop keeps a memo's outline separate from the firm's brand config, so one outline can serve several audiences and one audience can use several outlines.
+
+**The format is Perplexed's directory template.** An outline is a markdown file anyone can edit in Obsidian:
+
+- **Frontmatter** names the outline, the `kind` of piece it writes, and `applies-to-paths` globs that match it to the files it fills.
+- **A `cft` fence** holds the settings for the whole piece: the system prompt, capabilities (search, read), search queries, excluded domains and vocabulary to avoid.
+- **The heading skeleton** below the fence is the outline itself. Each heading is a section, and the bullets under it are instructions to the writer, not output.
+- **A `cft-section` fence** under any heading adds MemoPop's per-section fields: target length, guiding questions, required elements, its own searches and preferred or excluded sources.
+- **`{{include: name}}`** pulls in a shared partial, so rules every outline needs (citation format, unsupported-claim notes, words to avoid) live in one file.
+- Anything below `***` is notes for the person editing the outline and never reaches the model.
+
+**The outline drives research as well as writing.** Each section's guiding questions and searches become queries, the source judge rates each candidate against the sections it could support, and the writer gets its sources grouped by section. A section with nothing to support it says so in a `%% Unsupported %%` note instead of padding.
+
+**How binding an outline is** is a setting, from Perplexed's adherence modes: *strict* (every section, in order, nothing added), *inclusive* (every section, plus what the research warrants; the default) or *loose* (shape and emphasis only). The modes are partials, so their wording can be tuned without a code change. A finished piece records the outline and mode it was written under.
+
+**Outlines resolve most specific first:** an `outline:` named in the target file's frontmatter, then the outline whose `applies-to-paths` match the file, then the default outline for the piece's `kind`.
+
+**A section can be redone on its own.** When a reviewer asks for one section again, the writer re-researches that heading using its instructions and replaces only that section, and only if a person hasn't edited it since it was written.
+
+The implementation plan is `ai-labs/lasso-agents/context-v/plans/2026-12-09_Outlines-for-Every-Research-and-Writing-Agent.md`.
+
 ## Tools: a polyglot library, set up one common way
 
 Every stage above calls tools: search, scrape, crawl, extract, feeds, brand assets, CRM. No one provider is right for all of them, providers change their APIs and prices, and the agents calling them run in different languages and harnesses. A system that's meant to run itself needs one common way to set a tool up, so that it can add, check and repair tools without us.
@@ -599,7 +622,7 @@ The first row is the watcher spec's original scope, so it's the natural pilot.
 - Where does it run: a Cloudflare Worker on a cron (as kay-os does for mail), GitHub Actions, or a local agent loop?
 - Is the review queue a web page, a pull request, or a folder in an Obsidian vault? Probably all three, rendered from the same change record.
 - How is "sounds like us" specified: a voice guide per audience, examples, a `humanizer` pass?
-   - Follow content outlines for each content type, such as found in Perplexed, MemoPop Orchestrator.
+   - Content outlines per kind of piece settle the structure; see [Outlines](#outlines-what-every-research-and-writing-agent-follows). Voice stays per audience.
 - What gets measured after publishing, and does it feed back into relevance?
 - Should `corpus_role` become part of corpora-builder's source file model, or live only in this system's records?
 - Is the tool manifest our own format, or do we adopt goose's extension config or Tome's plugin manifest?
