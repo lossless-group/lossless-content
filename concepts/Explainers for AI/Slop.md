@@ -1,6 +1,6 @@
 ---
 date_created: 2024-08-22
-date_modified: 2025-09-27
+date_modified: 2026-12-07
 authors:
   - Michael Staton
   - Tanuj Siripurapu
@@ -13,6 +13,8 @@ at_semantic_version: 0.0.1.1
 aliases: [AI Slop, Creative Slop]
 tags: [Generative-AI]
 ---
+
+https://youtu.be/e4fd9cG3N2Q?si=XUSlesvdneePi30c
 
 ***
 > [!info] **Perplexity Deep Research Query** (2025-09-26T23:35:53.661Z)

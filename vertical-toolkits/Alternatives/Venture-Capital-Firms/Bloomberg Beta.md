@@ -36,7 +36,7 @@ Bloomberg Beta's investments are defined by specific core focus areas, notable p
 ### 1. Core Focus Areas (The Investment Thesis)
 Bloomberg Beta primarily invests in early-stage startups (often leading Seed rounds) that align with two major pillars:
 * **The Future of Work:** They focus on companies that "make business work better". This includes enterprise software, developer tools, collaborative software, workplace productivity, and automation.
-* **Machine Intelligence (AI/ML):** Long before the modern AI boom, Bloomberg Beta was recognized as a pioneer in AI investing. [[Sources/CB Insights|CB Insights]] historically ranked them as the #2 investor in AI. They are also well-known for creating and publishing an annual **Machine Intelligence Landscape** map to track the evolution of the AI startup ecosystem.
+* **Machine Intelligence (AI/ML):** Long before the modern AI boom, Bloomberg Beta was recognized as a pioneer in AI investing. [[Sources/Data-Services/CB Insights|CB Insights]] historically ranked them as the #2 investor in AI. They are also well-known for creating and publishing an annual **Machine Intelligence Landscape** map to track the evolution of the AI startup ecosystem.
 
 ---
 

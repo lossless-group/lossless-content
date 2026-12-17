@@ -8,7 +8,7 @@ og_site_name: Future Market Insights
 og_type: website
 og_last_fetch: 2026-10-10T04:28:57.316Z
 date_created: 2026-10-10
-date_modified: 2026-10-10
+date_modified: 2026-12-07
 aliases:
   - Future Market Insights, Inc
 tags:
@@ -49,7 +49,7 @@ This source is itself a continually updated catalog of market studies rather tha
 
 ## Why It Matters to Innovators
 
-- **Market sizing and timing:** FMI reports are designed to identify demand trends, market opportunities, segment growth, and forecasts over a stated time horizon—useful inputs for [[concepts/Market Sizing]], [[concepts/Opportunity Assessment]], and [[concepts/Explainers for Tooling/Go-to-Market Platforms|Go-to-Market Platforms]].[^bu7xgy][^xe6iag]
+- **Market sizing and timing:** FMI reports are designed to identify demand trends, market opportunities, segment growth, and forecasts over a stated time horizon—useful inputs for [[Market Sizing]], [[Opportunity Assessment]], and [[concepts/Explainers for Tooling/Go-to-Market Platforms|Go-to-Market Platforms]].[^bu7xgy][^xe6iag]
 - **Triangulated evidence:** FMI describes a methodology that combines primary interviews and surveys with regulator records, institutional data, trade series, production data, logistics records, tender filings, company disclosures, industry publications, and subscription databases.[^p7oq3m]
 - **Model transparency:** Its methodology says markets are defined before analysis, estimates are built company by company, and final totals are checked against capital expenditure, output growth, and historical demand relationships.[^p7oq3m]
 - **Decision-oriented research:** FMI offers both syndicated research and custom studies designed around a client’s specific business problem, including buyer interviews, surveys, qualitative analysis, market sizing, and forecasts.[^262cjt][^yofz40]
@@ -65,11 +65,10 @@ This source is itself a continually updated catalog of market studies rather tha
 ## Adjacent Sources
 
 - [[organizations/Grand View Research|Grand View Research]]
-- [[Sources/MarketsandMarkets|MarketsandMarkets]]
+- [[Sources/Data-Services/MarketsandMarkets|MarketsandMarkets]]
 - [[Data-Sources/Euromonitor International]]
-- [[Data-Sources/Statista]]
 - [[concepts/Market Sizing]]
-- [[concepts/Opportunity Assessment]]
+- [[Opportunity Assessment]]
 
 
 ***

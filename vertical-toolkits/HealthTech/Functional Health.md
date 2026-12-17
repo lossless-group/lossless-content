@@ -351,7 +351,7 @@ Aglaé Ventures
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Andreessen Horowitz|Andreessen Horowitz]] Cultural Leadership Fund  
 [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Battery Ventures|Battery Ventures]]  
 Blake Griffin  
-[[BroadLight Capital]]   
+[[vertical-toolkits/Alternatives/Venture-Capital-Firms/BroadLight Capital]]   
 Caleb Williams  
 Claire Hughes Johnson  
 Colin Kaepernick  

@@ -5,7 +5,7 @@ tags:
   - State-of-the-Art
   - Technology-Trends
 date_created: 2025-12-05
-date_modified: 2026-08-23
+date_modified: 2026-12-07
 for_clients:
   - Laerdal
   - Param
@@ -20,6 +20,8 @@ slug: harness-engineering
 at_semantic_version: 0.0.1.1
 augmented_with: Perplexity AI using Sonar Pro
 ---
+
+https://youtu.be/tYchws8hpd8?si=89jLU_0XGTa83KDO
 
 https://youtu.be/I82j7AzMU80?si=Q9Vpe6v3wxCLNzgL
 

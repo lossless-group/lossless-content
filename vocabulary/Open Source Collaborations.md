@@ -7,14 +7,18 @@ aliases:
   - Open-Source Collaborations
   - Open Source Projects
   - Open-source projects
+  - Open-source
 date_created: 2026-06-02
-date_modified: 2026-12-04
-tags: [Open-Source, Open-Source-Collaborations, Open-Source-Foundations]
-cf_last_run: "2026-11-18T21:32:57.047Z"
-cf_last_run_model: "Perplexity sonar-pro"
+date_modified: 2026-12-09
+tags:
+  - Open-Source
+  - Open-Source-Collaborations
+  - Open-Source-Foundations
+cf_last_run: 2026-11-18T21:32:57.047Z
+cf_last_run_model: Perplexity sonar-pro
 site_uuid: 95553d45-a2ef-40b1-b91b-5efdae4cb252
 publish: true
-title: "Open-Source Collaborations"
+title: Open-Source Collaborations
 slug: open-source-collaborations
 at_semantic_version: 0.0.0.1
 ---

@@ -93,8 +93,8 @@ Because the site structures content as an ongoing feed of deal stories and inves
 ## Adjacent Sources
 
 - [[Sources/Media/TechCrunch|TechCrunch]] — Another venture and startup news outlet with heavy funding-round coverage, useful as a mainstream comparison point.
-- [[sources/Crunchbase]] — A structured data platform for startup funding rounds that complements Silicon Valley Investclub’s narrative deal analysis.
-- [[Sources/CB Insights|CB Insights]] — Research and data provider on venture trends and markets, offering deeper quantitative context to match Investclub’s deal stories.
+- [[Sources/Data-Services/Crunchbase]] — A structured data platform for startup funding rounds that complements Silicon Valley Investclub’s narrative deal analysis.
+- [[Sources/Data-Services/CB Insights|CB Insights]] — Research and data provider on venture trends and markets, offering deeper quantitative context to match Investclub’s deal stories.
 - [[sources/Andreessen Horowitz – a16z Podcast]] — A venture firm’s own media arm, giving a GP-centric perspective on similar categories.
 - [[concepts/Fundraising Strategy]]
 - [[concepts/Unicorns and Decacorns]]

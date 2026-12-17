@@ -1,6 +1,6 @@
 ---
 date_created: 2025-03-29
-date_modified: 2026-11-19
+date_modified: 2026-12-08
 site_uuid: 2742fe0c-7bee-4f2c-9cee-b0630f9be3e3
 aliases:
   - Models
@@ -10,7 +10,10 @@ aliases:
 tags:
   - AI-Models
   - Foundation-Models
+  - LLMs
 ---
+https://youtu.be/V6yVZbr5794?is=3jxhhXtGoEAWGdMe
+
 https://youtu.be/ncqVZnot99c?si=I3QhZqPIh6umTibW
 
 https://youtu.be/8BD6w5wELRo?si=sYv1sROlEcPYKWwO

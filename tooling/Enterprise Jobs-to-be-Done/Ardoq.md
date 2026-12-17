@@ -9,7 +9,7 @@ og_screenshot_url: 'https://ik.imagekit.io/xvpgfijuw/_uploads_lossless_screensho
 jina_last_request: '2025-03-09T06:45:18.236Z'
 jina_error: 'Error occurred'
 og_last_fetch: '2025-03-07T05:19:01.830Z'
-date_modified: 2025-05-27
+date_modified: 2026-12-08
 date_created: 2025-03-30
 tags:
   - Enterprise-Jobs-To-Be-Done
@@ -17,3 +17,5 @@ tags:
 
 [[Vocabulary/Data Models]], [[Enterprise SaaS]]
 ![[Screenshot 2025-02-11 at 4.02.47 PM_Ardoq--Hero.png]]
+[^1bpc6q]: Ardoq. "[The Conversational AI Playbook | Ardoq](https://content.ardoq.com/ai-prompting-guide)". [Content on Ardoq, Docs](https://content.ardoq.com). Accessed 2026, Dec 07. 
+

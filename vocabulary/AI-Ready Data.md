@@ -16,7 +16,7 @@ tags:
 Relates to [[Data Governance]] and [[Vocabulary/Data Pipelines|Data Pipelines]].
 
 [[Tooling/Data Utilities/LakeFS|LakeFS]]
-[[AI Readiness]]
+[[concepts/Explainers for AI/AI Readiness]]
 
 ***
 > [!info] **Perplexity Deep Research Query** (2025-09-26T16:13:41.738Z)

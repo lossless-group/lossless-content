@@ -58,7 +58,7 @@ V --> F["Final outcome"]
 
 ## Origins
 
-- The modern technical idea descends from **[[Vocabulary/Multi-Agent Automation|Multi-Agent Systems]]**, distributed-artificial-intelligence research, and market-based task allocation. Reid Smith’s [[Contract Net Protocol]], published in 1980 and based on his 1978 Stanford dissertation, described distributed nodes announcing tasks, bidding for them, and awarding contracts to one another. [^aw6gs9]
+- The modern technical idea descends from **[[Vocabulary/Multi-Agent Automation|Multi-Agent Systems]]**, distributed-artificial-intelligence research, and market-based task allocation. Reid Smith’s [[concepts/Explainers for AI/Contract Net Protocol]], published in 1980 and based on his 1978 Stanford dissertation, described distributed nodes announcing tasks, bidding for them, and awarding contracts to one another. [^aw6gs9]
 - The phrase **agent orchestration** is newer than the underlying research tradition. Current usage generally applies orchestration to the coordination layer that decomposes work, delegates subtasks, manages communication, and aggregates results across autonomous agents. [^w37qyi] [^59xn2b]
 - In contemporary generative-AI engineering, orchestration became a practical framework concern as developers began combining language models with tools, memory, persistent state, routing, and multiple specialized agents. [^xe9g4h] [^7p97mk] [^i8tvnh]
 

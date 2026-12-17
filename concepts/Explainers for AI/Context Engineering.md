@@ -1,11 +1,11 @@
 ---
 date_created: 2025-06-02
-date_modified: 2026-07-07
+date_modified: 2026-12-09
 site_uuid: 953476bb-eadb-4c70-95c3-b6de5c15001e
 title: Context Engineering
 lede: When Vibe Planning gets as hard as Software Engineering
 slug: context-engineering
-at_semantic_version: 0.0.1.1
+at_semantic_version: 0.0.1.2
 authors:
   - Michael Staton
 augmented_with: Perplexity AI
@@ -20,8 +20,14 @@ tags:
   - Software-Development
   - Code-Generators
   - Lossless-Thinking
+  - Context-Engineering
+  - Context-Engineering-Kits
+  - Technology-Trends
+  - Market-Standard-Practices
 ---
-An advanced stage of [[concepts/Explainers for AI/Prompt Engineering|Prompt Engineering]] and [[concepts/Explainers for AI/Vibe Planning|Vibe Planning]] for [[Vocabulary/Vibe Coding|Vibe Coding]], leading to [[concepts/Explainers for AI/Agentic Engineering|Agentic Engineering]]. [[Sources/People/Andrej Karpathy|Andrej Karpathy]]
+An advanced stage of [[concepts/Explainers for AI/Prompt Engineering|Prompt Engineering]] and [[concepts/Explainers for AI/Vibe Planning|Vibe Planning]] for [[Vocabulary/Vibe Coding|Vibe Coding]], leading to [[concepts/Explainers for AI/Agentic Engineering|Agentic Engineering]]. [[Sources/People/Andrej Karpathy|Andrej Karpathy]], [[Sources/People/Influencers/Matt Pocock|Matt Pocock]].
+
+https://youtube.com/shorts/AfHU2BL-Bjs?is=cda1Bm4HKszMLi_1
 
 https://youtu.be/mM_Wxemh3lU?is=VTZ1KIGL2pfTgMj_
 
@@ -69,7 +75,7 @@ At its core, **context engineering** involves curating everything surrounding an
 - **Healthcare** organizations report diagnostic accuracy improvements of 20–30% when AI systems incorporate comprehensive patient context—history, medications, and guidelines. [^1ryrx2] [^w91w65]
 - In **customer support**, chatbots equipped with context engineering access prior tickets and account info, delivering personalized and frictionless service without repeatedly asking for user details. [^w91w65]
 
-*Benefits and Applications*
+### *Benefits and Applications*
 
 The adoption of context engineering brings substantial benefits:
 - **Reliability**: Systems generate consistent, accurate, and relevant outputs, minimizing errors and regulatory risks. [^919cdp]
@@ -82,9 +88,7 @@ However, context engineering introduces some challenges:
 - **Information Overload**: Too much context can overwhelm models or lead to irrelevant responses—intelligent filtering and context formatting are necessary. [^w91w65] [^x1r8n1]
 - **Maintenance**: As requirements evolve, systems must continuously update and monitor context flows to remain effective. [^w91w65]
 
-![Context Engineering practical example or use case](https://www.llamaindex.ai/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F7m9jw85w%2Fproduction%2F93824ab037787b5d496d7380cfdf0da8ee6f9f31-734x379.png%3Ffit%3Dmax%26auto%3Dformat&w=1920&q=75)
-
-*Current State and Trends*
+### *Current State and Trends*
 
 By mid-2025, **context engineering** has become a defining skill in AI product development, especially as businesses replace prompt engineering with systematic context assembly for greater reliability and personalization. [^w91w65] [^69ohuy] Enterprise adoption is accelerating, with major players like Harvey AI, ChemCrow, and leading healthcare and financial platforms reporting significant value creation. [^1ryrx2] [^w91w65] Technologies enabling context engineering include:
 - **[[Vocabulary/Retrieval-Augmented Generation|Retrieval-Augmented Generation]] (RAG)**
@@ -93,13 +97,11 @@ By mid-2025, **context engineering** has become a defining skill in AI product d
 
 Recent developments focus on refining context flows, optimizing information formatting, and aligning AI behavior to regulatory and security standards. [^w91w65] [^919cdp] The industry is also advancing dynamic context retrieval tools that tailor context in real time, improving both accuracy and adaptability. [^w91w65]
 
-![Context Engineering future trends or technology visualization](https://media.licdn.com/dms/image/v2/D5612AQGvwiFke3IpOw/article-cover_image-shrink_720_1280/B56Ze3cj7oH8AM-/0/1751129410292?e=1782950400&v=beta&t=gRCpGrFJNC5zACU6F9Zf67FVBf-tRZYtjt6gJmfliF4)
-
-*Future Outlook*
+## *Future Outlook*
 
 In the coming years, **context engineering** is poised to revolutionize how AI systems are built and integrated. Continued progress in dynamic context management, autonomous agent architectures, and explainable AI will empower organizations to deploy ever-more intelligent, reliable, and user-centric solutions. The ability to engineer and control context will increasingly separate successful AI deployments from failures, affecting industries from law and healthcare to ecommerce and finance.
 
-*Conclusion*
+## *Conclusion*
 
 Context engineering is fast becoming the new foundation for building intelligent, reliable AI systems. As real-world adoption grows, mastering this discipline will be critical to unlocking the true potential of artificial intelligence in the years ahead.
 
@@ -123,7 +125,7 @@ This shift reflects a crucial insight: in production AI systems, the quality of 
 
 Modern context engineering systems consist of four primary layers: [^r0t0l0] [^xaion1] 
 
-**1. Information Architecture**: The foundational structure organizing domain knowledge, user data, and system capabilities into accessible formats.
+**1. [[Information Architecture]]**: The foundational structure organizing domain knowledge, user data, and system capabilities into accessible formats.
 
 **2. Dynamic Context Management**: Real-time systems that gather, filter, and prioritize information based on current user needs and system state.
 
@@ -133,7 +135,7 @@ Modern context engineering systems consist of four primary layers: [^r0t0l0] [^x
 
 ### Key Technical Strategies
 
-**Retrieval-Augmented Generation (RAG)** forms the backbone of most context engineering implementations. Modern RAG systems employ sophisticated strategies for managing context length: [^n9bssi] [^2fp6rx] 
+**[[Vocabulary/Retrieval-Augmented Generation|Retrieval-Augmented Generation]] (RAG)** forms the backbone of most context engineering implementations. Modern RAG systems employ sophisticated strategies for managing context length: [^n9bssi] [^2fp6rx] 
 
 - **Document Chunking**: Breaking large documents into semantically coherent segments while preserving contextual boundaries
 - **Selective Retrieval**: Filtering large document sets to include only the most relevant information
@@ -265,7 +267,7 @@ Organizations implementing context engineering for customer support report signi
 
 Context engineering enables support systems to automatically gather customer history, product information, and relevant knowledge base articles, providing agents with comprehensive context before each interaction.
 
-### Enterprise Knowledge Management
+### [[Vocabulary/Enterprise Knowledge Management|Enterprise Knowledge Management]]
 
 Companies deploying context engineering for internal knowledge systems achieve:
 - **40-70% faster** information discovery and retrieval
@@ -311,7 +313,7 @@ For teams beginning their context engineering journey:
 
 **3. Invest in Infrastructure**: Context engineering requires robust data infrastructure. Prioritize vector databases, embedding pipelines, and retrieval systems as foundational investments.
 
-**4. Build Cross-Functional Teams**: Success requires collaboration between ML engineers, data engineers, product managers, and domain experts. Establish clear communication channels and shared success metrics.
+**4. Build [[Vocabulary/Cross-Functional Teams]]**: Success requires collaboration between ML engineers, data engineers, product managers, and domain experts. Establish clear communication channels and shared success metrics.
 
 **5. Iterate Based on Usage**: Context engineering is inherently iterative. Plan for continuous optimization based on real user interactions and system performance data.
 

@@ -5,7 +5,7 @@ title: Prefactor
 slug: prefactor
 at_semantic_version: 0.0.0.1
 date_created: 2026-10-02
-date_modified: 2026-12-05
+date_modified: 2026-12-09
 url: https://prefactor.tech/
 og_title: Agent Evaluation Runtime
 og_description: Prefactor evaluates every agent run against your company's own knowledge and context, so you know your agents are doing the job and where they need to improve.
@@ -29,20 +29,20 @@ cf_last_run_retrieval: 2026-12-05T02:57:29.535Z
 [[Vocabulary/Agentic AI|Agentic AI]]
 [[concepts/Explainers for AI/Artificial Intelligence|Enterprise AI]]
 
-Prefactor evaluates AI-agent runs against company-specific knowledge and context, combining observability, quality scoring, and runtime controls for teams operating agents in production. [1]
+Prefactor evaluates AI-agent runs against company-specific knowledge and context, combining observability, quality scoring, and runtime controls for teams operating agents in production. [^lv02jq]
 
 ## Value Proposition & Features
 
-Prefactor is positioned as an evaluation layer that scores agent runs in real time, detects quality regressions and drift, and helps engineering teams understand performance at scale. [1] Its evaluations use company-defined criteria, producing a verdict and explanation for each completed run. [1]
+Prefactor is positioned as an evaluation layer that scores agent runs in real time, detects quality regressions and drift, and helps engineering teams understand performance at scale. [^lv02jq] Its evaluations use company-defined criteria, producing a verdict and explanation for each completed run. [^lv02jq]
 
-- **Run-level evaluation:** Judges score completed agent runs against organization-specific standards. [1]
-- **Step-level evaluation:** Individual spans—including retrievals, tool calls, and intermediate generations—can be scored before failures compound. [2][3]
-- **Trace and span instrumentation:** The system records inputs, outputs, tool arguments, responses, and execution metadata at the span level. [1][3]
-- **Schema validation:** Activity schemas validate whether each workflow step and handoff meets expected requirements. [3][4]
-- **Tool-call verification:** Prefactor compares tool-call arguments and actual return payloads with the agent’s subsequent claims. [1][4]
-- **Quality and risk scoring:** Traces can receive configurable quality and risk scores for individual steps. [3]
-- **Runtime policies:** Evaluation results can trigger blocking, throttling, sandboxing, or escalation before an action executes. [1]
-- **Approval routing:** High-risk actions can be held for the appropriate reviewer with the run context attached. [1][5]
+- **Run-level evaluation:** Judges score completed agent runs against organization-specific standards. [^lv02jq]
+- **Step-level evaluation:** Individual spans—including retrievals, tool calls, and intermediate generations—can be scored before failures compound. [^p1wzpl] [^ekjv3n]
+- **Trace and span instrumentation:** The system records inputs, outputs, tool arguments, responses, and execution metadata at the span level. [^lv02jq] [^ekjv3n]
+- **Schema validation:** Activity schemas validate whether each workflow step and handoff meets expected requirements. [^ekjv3n] [^dsc1cy]
+- **Tool-call verification:** Prefactor compares tool-call arguments and actual return payloads with the agent’s subsequent claims. [^lv02jq] [^dsc1cy]
+- **Quality and risk scoring:** Traces can receive configurable quality and risk scores for individual steps. [^ekjv3n]
+- **Runtime policies:** Evaluation results can trigger blocking, throttling, sandboxing, or escalation before an action executes. [^lv02jq]
+- **Approval routing:** High-risk actions can be held for the appropriate reviewer with the run context attached. [^lv02jq] [^7sof3u]
 
 ## Screenshots
 
@@ -70,15 +70,15 @@ The retrieved company record reports total funding of $1,233,576 and lists San F
 
 ## Category, Market Size, and Category Growth
 
-Prefactor fits the **AI-agent evaluation, observability, and runtime governance** category because its documented capabilities cover trace instrumentation, per-run and per-step scoring, drift detection, schema validation, and policy enforcement. [1][2][3] No credible market-size or category-growth estimate specific to this segment was available in the retrieved material.
+Prefactor fits the **AI-agent evaluation, observability, and runtime governance** category because its documented capabilities cover trace instrumentation, per-run and per-step scoring, drift detection, schema validation, and policy enforcement. [^lv02jq] [^p1wzpl] [^ekjv3n] No credible market-size or category-growth estimate specific to this segment was available in the retrieved material.
 
 # Competitive Landscape
 
 ## Who it's for, who it's not for
 
-Prefactor is aimed at engineering teams shipping multi-step AI agents to customers, especially workflows involving tool calls, retrieval, irreversible actions, or production-scale quality and risk requirements. [1][2][4]
+Prefactor is aimed at engineering teams shipping multi-step AI agents to customers, especially workflows involving tool calls, retrieval, irreversible actions, or production-scale quality and risk requirements. [^lv02jq] [^p1wzpl] [^dsc1cy]
 
-It is not clearly aimed at casual chatbot users, teams that only need offline prompt experiments, or organizations unwilling to instrument agent traces and define workflow-specific evaluation criteria. The latter follows from its documented reliance on span instrumentation, activity schemas, and step-level assertions. [2][3]
+It is not clearly aimed at casual chatbot users, teams that only need offline prompt experiments, or organizations unwilling to instrument agent traces and define workflow-specific evaluation criteria. The latter follows from its documented reliance on span instrumentation, activity schemas, and step-level assertions. [^p1wzpl] [^ekjv3n]
 
 ## Viable Alternatives
 
@@ -105,11 +105,11 @@ No source in the available results directly compares these products with Prefact
 
 # Sources
 
-[1]: 2026, Nov 07. [prefactor.tech](https://prefactor.tech/). [Tool-Use Hallucination: Detecting When Agents Fake Execution Without Triggering Alerts](https://prefactor.tech/blog/tool-use-hallucination-silent-execution-failures). Updated: 2026, Nov 30. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
-[2]: 2026, Nov 09. [prefactor.tech](https://prefactor.tech/). [Cascade Evaluation: Detecting Step-Level Failures Before They Compound in Production](https://prefactor.tech/blog/cascade-evaluation-step-level-failure-detection-production-agents). Updated: 2026, Nov 21. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
-[3]: 2026, Nov 21. [prefactor.tech](https://prefactor.tech/). [Why Cascading Agent Failures Pass Benchmarks but Wreck Production: Step-Level Evaluation Gap](https://prefactor.tech/blog/cascading-failures-step-level-evaluation-gap). Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
-[4]: 2026, Nov 14. [prefactor.tech](https://prefactor.tech/). [False Confidence and Irreversible Actions: Detecting When Agents Claim Success They Haven't Achieved](https://prefactor.tech/blog/false-confidence-irreversible-actions-silent-decision-verification). Updated: 2026, Nov 28. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
-[5]: 2026, Nov 28. [prefactor.tech](https://prefactor.tech/). [Agent Confidence Mismatch in Production: When Validation Passes but Agents Fail Silently](https://prefactor.tech/blog/agent-confidence-calibration-production-failures). Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
+[^lv02jq]: 2026, Nov 07. [prefactor.tech](https://prefactor.tech/). [Tool-Use Hallucination: Detecting When Agents Fake Execution Without Triggering Alerts](https://prefactor.tech/blog/tool-use-hallucination-silent-execution-failures). Updated: 2026, Nov 30. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
+[^p1wzpl]: 2026, Nov 09. [prefactor.tech](https://prefactor.tech/). [Cascade Evaluation: Detecting Step-Level Failures Before They Compound in Production](https://prefactor.tech/blog/cascade-evaluation-step-level-failure-detection-production-agents). Updated: 2026, Nov 21. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
+[^ekjv3n]: 2026, Nov 21. [prefactor.tech](https://prefactor.tech/). [Why Cascading Agent Failures Pass Benchmarks but Wreck Production: Step-Level Evaluation Gap](https://prefactor.tech/blog/cascading-failures-step-level-evaluation-gap). Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
+[^dsc1cy]: 2026, Nov 14. [prefactor.tech](https://prefactor.tech/). [False Confidence and Irreversible Actions: Detecting When Agents Claim Success They Haven't Achieved](https://prefactor.tech/blog/false-confidence-irreversible-actions-silent-decision-verification). Updated: 2026, Nov 28. Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
+[^7sof3u]: 2026, Nov 28. [prefactor.tech](https://prefactor.tech/). [Agent Confidence Mismatch in Production: When Validation Passes but Agents Fail Silently](https://prefactor.tech/blog/agent-confidence-calibration-production-failures). Generated: 2026, Dec 04. [Perplexity](https://www.perplexity.ai/) API response.
 
 ## Sources (retrieved)
 

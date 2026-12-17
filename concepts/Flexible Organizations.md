@@ -10,7 +10,7 @@ The [[client-content/Laerdal/Primers/The Tidal Wave of AI|rise of AI]] assures t
 
 We believe a necessary step is to separate status, pay, and the chain of command from distinct roles. 
 
-[[Reed Hoffman]] wrote an influential management book called [[The Alliance]], which prodded businesses to rethink how people were hired and managed. He recommended thinking about jobs and roles as a "Tour of Duty" with a specific mission that people are prone to push through and complete.  
+[[Sources/People/Influencers/Reid Hoffman]] wrote an influential management book called [[The Alliance]], which prodded businesses to rethink how people were hired and managed. He recommended thinking about jobs and roles as a "Tour of Duty" with a specific mission that people are prone to push through and complete.  
 
 
 ### Flexibility comes from a Separation of Rank & Pay, Role & Duty

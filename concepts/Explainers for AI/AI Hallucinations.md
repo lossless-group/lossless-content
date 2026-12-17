@@ -1,14 +1,27 @@
 ---
 date_created: 2025-03-28
-date_modified: 2026-05-09
+date_modified: 2026-12-08
 site_uuid: 89cb2a60-6f64-418d-a3b9-deba5b817fbe
 aliases:
   - Hallucinations
   - Hallucination
   - Hallucinating
+publish: true
+title: AI Hallucinations
+slug: ai-hallucinations
+at_semantic_version: 0.0.0.1
+for_clients:
+  - Laerdal
+  - Param
 ---
 [[concepts/Explainers for AI/AI Safety|AI Safety]]
 [[Tooling/AI-Toolkit/Model Producers/Safe Superintelligence|Safe Superintelligence]]
+[[Vocabulary/Large Language Models|Large Language Models]]
+
+https://youtube.com/shorts/H-JHumbpORI?is=LurVJXtK6jPXyEla
+
+
+
 ***
 > [!info] **Perplexity Query** (2025-08-12T03:41:34.237Z)
 > **Question:**

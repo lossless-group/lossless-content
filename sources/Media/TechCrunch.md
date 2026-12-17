@@ -82,7 +82,7 @@ TechCrunch is a **digital technology news publication** focused on startups, ven
 
 - [[concepts/Startup ecosystems]]  
 - [[concepts/Venture capital]]  
-- [[sources/Crunchbase]]  
+- [[Sources/Data-Services/Crunchbase]]  
 - [[concepts/Minimum Viable Product]]  
 - [[sources/Andreessen Horowitz a16z blog]]  
 - [[sources/YC’s The Macro / Y Combinator content]]

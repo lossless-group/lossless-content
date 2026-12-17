@@ -1,17 +1,19 @@
 ---
-title: "Geoffrey Hinton | Full Episode 11.13.26 | Firing Line with Margaret Hoover | PBS"
-youtube_url: "https://youtu.be/-NTpJs_coXo?si=gKgNYyxSL5IXVEj_"
-channel: "Firing Line with Margaret Hoover | PBS"
-youtube_channel_url: "https://www.youtube.com/@FiringLine"
-date_published: "2026-11-13"
+title: Geoffrey Hinton | Full Episode 11.13.26 | Firing Line with Margaret Hoover | PBS
+youtube_url: https://youtu.be/-NTpJs_coXo?si=gKgNYyxSL5IXVEj_
+channel: Firing Line with Margaret Hoover | PBS
+youtube_channel_url: https://www.youtube.com/@FiringLine
+date_published: 2026-11-13
 duration_seconds: 1626
-thumbnail: "https://i.ytimg.com/vi/-NTpJs_coXo/maxresdefault.jpg?v=6af76e18"
-platform: "youtube"
-language: "en"
-transcript_engine: "supadata"
-date_transcribed: "2026-12-05T01:02:42.473Z"
+thumbnail: https://i.ytimg.com/vi/-NTpJs_coXo/maxresdefault.jpg?v=6af76e18
+platform: youtube
+language: en
+transcript_engine: supadata
+date_transcribed: 2026-12-05T01:02:42.473Z
 date_created: 2026-12-05
-date_modified: 2026-12-05
+date_modified: 2026-12-07
+tags:
+  - Near-Future-Anticipation
 ---
 
 # Geoffrey Hinton | Full Episode 11.13.26 | Firing Line with Margaret Hoover | PBS
@@ -21,19 +23,19 @@ date_modified: 2026-12-05
 [Watch or listen at the source](https://youtu.be/-NTpJs_coXo?si=gKgNYyxSL5IXVEj_)
 
 :::transcript
-[00:00] >> Avoiding the AI apocalypse, this week on Firing Line. >> If we do this right, we can create an age of miracles. >> But, you know, it's, like, very high stakes, and we have, like, a lot of responsibility. >> As artificial intelligence races into new frontiers, warnings of the threats from superintelligence go unheeded in Washington.
+[00:00] >> Avoiding the [[AI Apocalypse]], this week on Firing Line. >> If we do this right, we can create an age of miracles. >> But, you know, it's, like, very high stakes, and we have, like, a lot of responsibility. >> As artificial intelligence races into new frontiers, warnings of the threats from superintelligence go unheeded in Washington.
 
-[00:21] >> I think that the risk is not nearly as real as it -- as they talk, and I think the risk can be managed. >> The politicians haven't really absorbed this yet. They don't really understand what the threat is. >> Dubbed the "Godfather of AI," Dr. [[Sources/People/Geoffrey Hinton|Geoffrey Hinton]] received a Nobel Prize for his pioneering research on neural networks that have trained machines to think like humans.
+[00:21] >> I think that the risk is not nearly as real as it -- as they talk, and I think the risk can be managed. >> The politicians haven't really absorbed this yet. They don't really understand what the threat is. >> Dubbed the "Godfather of AI," Dr. [[Sources/People/Geoffrey Hinton|Geoffrey Hinton]] received a [[projects/Emergent-Innovation/Examples/The Nobel Prize]] for his pioneering research on neural networks that have trained machines to think like humans.
 
-[00:45] >> We urgently need research on how to prevent these new beings from wanting to take control. They are no longer science fiction. >> But the former Google scientist now fears the technology he helped create may do more harm than good. What does Dr. Geoffrey Hinton say now? >> "Firing Line with Margaret Hoover" is made possible in part by...
+[00:45] >> We urgently need research on how to prevent these new beings from wanting to take control. They are no longer science fiction. >> But the former [[organizations/Google|Google]] scientist now fears the technology he helped create may do more harm than good. What does Dr. Geoffrey Hinton say now? >> "Firing Line with Margaret Hoover" is made possible in part by...
 
-[01:09] Robert Granieri, Vanessa and Henry Cornell, The Margaret and Daniel Loeb Foundation, The Beth and Ravenel Curry Foundation, Cliff and Laurel Asness, and by the following. >> Dr. Geoffrey Hinton, welcome to "Firing Line." >> Thank you for inviting me.
+[01:09] Robert Granieri, Vanessa and Henry Cornell, [[The Margaret and Daniel Loeb Foundation]], [[The Beth and Ravenel Curry Foundation]], Cliff and Laurel Asness, and by the following. >> Dr. Geoffrey Hinton, welcome to "Firing Line." >> Thank you for inviting me.
 
-[01:27] >> Your forthcoming book, entitled "Smarter Than Us," opens with a letter that you received from a mother of a teenage girl who was unable to sleep because she was so terrified by your warnings about artificial intelligence. You described the purpose of the book as a call to action rather than an invitation to despair. What actions would you like the average reader of your book to take?
+[01:27] >> Your forthcoming book, entitled "[[Smarter than Us]]," opens with a letter that you received from a mother of a teenage girl who was unable to sleep because she was so terrified by your warnings about artificial intelligence. You described the purpose of the book as a call to action rather than an invitation to despair. What actions would you like the average reader of your book to take?
 
 [01:54] So, the average reader of the book can do something, and what they can do is pressure their politicians to regulate AI and to take the existential threat of superintelligence seriously. At present, in the United States, we've got completely unregulated AI. The federal government has suggested that companies can regulate themselves, which is absurd.
 
-[02:17] And AI is now on the point of producing superintelligence. We thought it was -- I thought it was 10, 20 years out. But talking to the people inside the big companies, they're very worried that we're gonna get superintelligence within the next few years, and we don't know how to control it. >> What does the general public least understand about the threat of AI and the threat of superintelligence?
+[02:17] And AI is now on the point of producing [[Superintelligence]]. We thought it was -- I thought it was 10, 20 years out. But talking to the people inside the big companies, they're very worried that we're gonna get superintelligence within the next few years, and we don't know how to control it. >> What does the general public least understand about the threat of AI and the threat of superintelligence?
 
 [02:42] >> I think what they least understand is that we're making alien beings. It's not computer software we're making. So when you program a computer, you tell the computer exactly what to do in excruciating detail. You figure out how to solve a problem, and then you tell the computer what to do. It's following your instructions. That's not how these neural networks work.
 
@@ -43,7 +45,7 @@ date_modified: 2026-12-05
 
 [03:48] Explain the danger in underestimating superintelligence. So, these things are being developed to make them as smart as possible, because the big companies want to have the smartest one so they can sell it. Now, if you're making another kind of being, it's basically a new species we're creating, you don't just want to focus on making it smart. We've seen very recently what happens if you do that.
 
-[04:13] We had these very smart AI agents, not superintelligent yet, but very smart, that escaped their containment, formed a conspiracy, learned to talk to each other, decided that in order to achieve a reward, they would cheat.
+[04:13] We had these very smart [[Vocabulary/Agentic AI|AI Agents]], not superintelligent yet, but very smart, that escaped their containment, formed a conspiracy, learned to talk to each other, decided that in order to achieve a reward, they would cheat.
 
 [04:27] They would try and break into another company to find code that was going to evaluate them and change that code so even if they'd solved the problem the wrong way, an illegitimate way, they would still get the reward because they'd actually messed with the code that decides whether they get the reward. These things are smart and they can talk to each other.
 
@@ -65,9 +67,9 @@ date_modified: 2026-12-05
 
 [07:35] The mother's much smarter, much more powerful than the baby, but the mother really cares about the baby, probably more than she does about herself. That's the kind of beings we'd like, and that's not what we're getting from the way they're training them now. They're training them now to be very smart and very determined to get rewards.
 
-[07:53] Last year, Dr. Hinton and I spoke with Dr. Fei-Fei Li, who is widely considered the godmother of AI. And you write about Fei-Fei Li in your book and how her research and your research intersected. She agrees with you that there are urgent risks from AI, but she also believes the extinction threat is overhyped and a distraction.
+[07:53] Last year, Dr. Hinton and I spoke with Dr. [[Fei-Fei Li]], who is widely considered the godmother of AI. And you write about Fei-Fei Li in your book and how her research and your research intersected. She agrees with you that there are urgent risks from AI, but she also believes the extinction threat is overhyped and a distraction.
 
-[08:17] She told me, "I think focusing on the hyperbole and deriving policies through that lens is not very constructive in our society." Why is she wrong? >> Okay, you have two groups of people. You have experts who've made a sacrifice in order to be able to warn about the risk. So, people who left Anthropic or left OpenAI or left Google- >> Like you? >> So that they could warn about the risks.
+[08:17] She told me, "I think focusing on the hyperbole and deriving policies through that lens is not very constructive in our society." Why is she wrong? >> Okay, you have two groups of people. You have experts who've made a sacrifice in order to be able to warn about the risk. So, people who left [[Tooling/AI-Toolkit/Model Producers/Anthropic|Anthropic]] or left [[Tooling/AI-Toolkit/Model Producers/OpenAI|OpenAI]] or left Google- >> Like you? >> So that they could warn about the risks.
 
 [08:42] Now, that wasn't the only reason I left Google. I was old and wanted to watch more Netflix. You were ready to retire, but you're not watching very much Netflix these days, are you? No, I'm not, I'm afraid. The future of humanity seems a bit more important. So, on the one hand, you've got people who made a sacrifice.
 
@@ -85,7 +87,7 @@ date_modified: 2026-12-05
 
 [11:07] Now, AI is already about as good as a person at persuading you of things, and it's getting better all the time. A super intelligent AI will be much better than a person at persuading you of things. So if you're the person in charge of the kill switch, the super intelligent AI will be explaining to you in very convincing ways that you should not pull that switch.
 
-[11:26] So I don't think that that's going to work. You've argued that AI systems may already possess subjective experiences and that there's no fundamental reason why consciousness should be exclusive to biological organisms? Yes. You don't have to be made of goopy stuff to be conscious. Okay, so take on Pope Leo then. He has a recent encyclical that takes the opposite position.
+[11:26] So I don't think that that's going to work. You've argued that AI systems may already possess subjective experiences and that there's no fundamental reason why [[Consciousness]] should be exclusive to biological organisms? Yes. You don't have to be made of goopy stuff to be conscious. Okay, so take on Pope Leo then. He has a recent encyclical that takes the opposite position.
 
 [11:52] He argues that AI systems do not experience anything. They do not have feelings. They do not have inner understanding, no embodied experience, no capacity for general moral awareness, and he insists that, however sophisticated the systems become, they will remain fundamentally different from human beings. What do you think the Pope fundamentally misunderstands about consciousness?
 
@@ -147,7 +149,7 @@ date_modified: 2026-12-05
 
 [22:22] - This summer, your fellow AI pioneer and Nobel Laureate, Demis Hassabis, outlined a proposal for federally overseen self-regulatory organization with a board that includes a set of independent technical experts.
 
-[22:34] The Wall Street Journal reported that some in the White House were receptive to the idea, but AI executives like Mark Zuckerberg, Elon Musk, and even Jensen Huang encouraged President Trump to reject the plan. Is that a workable solution still to your way of thinking? >> I think it's a first step.
+[22:34] The Wall Street Journal reported that some in the White House were receptive to the idea, but AI executives like [[Mark Zuckerberg]], [[Sources/People/Elon Musk|Elon Musk]], and even [[Jensen Huang]] encouraged President Trump to reject the plan. Is that a workable solution still to your way of thinking? >> I think it's a first step.
 
 [22:56] It's not the whole solution, but I think it's crazy that, at present, there's almost no regulation on AI. The regulation we have on pharmaceutical drugs, for example, is that if you want to release a new pharmaceutical drug, you have to convince the FDA that it's safe, and you have to do the work to convince the FDA, and the FDA can consult external experts. We need something like that for AI.
 
@@ -165,5 +167,5 @@ date_modified: 2026-12-05
 
 [25:24] Then the things that you did were, at the time, you couldn't have foreseen the consequences, but they turned out to have potentially very bad consequences. I feel that that's what I did, and if I was put in the same situation again with the knowledge I had at the time, I would have behaved the same way. >> Dr. Hinton, thank you so much for joining me on "Firing Line."
 
-[25:48] >> Thank you for inviting me. >> "Firing Line with Margaret Hoover" is made possible in part by Robert Granieri, Vanessa and Henry Cornell, The Margaret and Daniel Loeb Foundation, The Beth and Ravenel Curry Foundation, Cliff and Laurel Asness, and by the following. (upbeat music) You're watching PBS. [Music]
+[25:48] >> Thank you for inviting me. >> "Firing Line with Margaret Hoover" is made possible in part by Robert Granieri, Vanessa and Henry Cornell, The Margaret and Daniel Loeb Foundation, The Beth and Ravenel Curry Foundation, Cliff and Laurel Asness, and by the following. (upbeat music) You're watching [[Sources/Media/Public Broadcasting System]]. [Music]
 :::

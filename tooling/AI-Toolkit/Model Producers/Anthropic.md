@@ -10,7 +10,7 @@ zinger: A better future with AI
 favicon: https://www.anthropic.com/favicon.ico
 og_fetched_url: https://www.anthropic.com
 og_last_fetch: 2025-05-28T22:49:53.467Z
-date_modified: 2026-12-04
+date_modified: 2026-12-09
 date_created: 2025-03-31
 og_screenshot_url: https://ik.imagekit.io/xvpgfijuw/uploads/lossless/screenshots/20250528_Anthropic_og_screenshot.jpeg
 og_image: https://cdn.prod.website-files.com/67ce28cfec624e2b733f8a52/68309ab48369f7ad9b4a40e1_open-graph.jpg
@@ -30,13 +30,15 @@ github_profile_url: https://github.com/anthropics
 [[concepts/Explainers for AI/Constitutional AI|Constitutional AI]]
 [[Tooling/AI-Toolkit/Generative AI/Code Generators/Claude Code|Claude Code]]
 [[concepts/Explainers for AI/Foundation Models in AI|Foundation Models]]
-[[Tooling/Software Development/DevOps/Anthropic Scion]]
+[[Tooling/Software Development/DevOps/Anthropic Scion|Anthropic Scion]]
 
 https://youtu.be/1jPdehG3Hms?si=uPcvLFdr0YVKjCB1
 
 https://youtu.be/9N3jEavj5Ps?si=UPTcWg4Cb8xYhE7d
 
 https://youtu.be/0RxMj0L0-fY?is=hWOPek0CsFDiC9PL
+
+
 
 ## [[organizations/Perplexity AI|Perplexity AI]] Explains
 
@@ -65,6 +67,7 @@ Anthropic, an AI safety and research company, has released several notable AI mo
 ![[20250125_Errors - Anthropic.jpeg]]
 
 
+
 ***
 # Sources
 
@@ -76,3 +79,4 @@ Anthropic, an AI safety and research company, has released several notable AI mo
 [^re5yb5]: [Introducing the next generation of Claude - Anthropic](https://www.anthropic.com/news/claude-3-family)
 [^e1kmxh]: [Introducing Claude 3.5 Sonnet - Anthropic](https://www.anthropic.com/news/claude-3-5-sonnet)
 [^w1enav]: [Home \ Anthropic](https://www.anthropic.com)
+[^xhf9wa]: 2026, Nov 30. [Amy D. Marcus]((https://www.theinformation.com/u/amymarcus) "[Anthropic Wants Drug Data. Biotechs Don’t Want to Give It to Them.](https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them)". [The Information](https://www.theinformation.com).

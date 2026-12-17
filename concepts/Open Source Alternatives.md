@@ -18,7 +18,7 @@ for_clients:
   - Laerdal
 ---
 
-[[Sources/OpenAlternative|OpenAlternative]]
+[[Sources/Industry-Hubs/OpenAlternative|OpenAlternative]]
 [[Tooling/AI-Toolkit/Generative AI/Code Generators/Zed|Zed]]
 [[Tooling/Web Browsers/Zen Browser|Zen]]
 [[Tooling/Productivity/Web Meetings/Jitsi|Jitsi]]

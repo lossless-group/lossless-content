@@ -2,7 +2,7 @@
 cf_last_run: 2026-06-07T01:45:16.661Z
 cf_last_run_model: Perplexity sonar-pro
 date_created: 2026-05-25
-date_modified: 2026-11-06
+date_modified: 2026-12-09
 site_uuid: 34a5baa3-927d-492f-a49e-f7b9d96af3a3
 publish: true
 title: Generative Adversarial Networks
@@ -18,9 +18,11 @@ tags:
   - Explainers
 ---
 
+https://youtu.be/8L11aMN5KY8?si=QwwTU8yRjL99IJXc
+
 _Generative adversarial networks turn neural networks into rivals, using competition between a “forger” and a “detective” to produce strikingly realistic synthetic data. [^wi1587] [^oyum99]_
 
-Generative Adversarial Networks (**GANs**) are a family of deep learning models where two neural networks, a **generator** and a **discriminator**, are trained together in an adversarial game to generate new data that mimics a training distribution. [^wi1587] [^oyum99] [^d7omqa] [^r5bg7i] They apply whenever you want machines to create images, audio, video, or other complex data *from scratch* rather than just classify or predict, and have become central to modern generative AI in computer vision, entertainment, simulation, and data augmentation. [^wi1587] [^oyum99] [^8htaca] [^36eqti] GANs matter because they can “generate new, realistic data by learning from existing data,” enabling synthetic faces, artworks, voices, and environments that are difficult to distinguish from real-world data. [^oyum99] [^36eqti]
+Generative Adversarial Networks (**GANs**) are a family of [[concepts/Explainers for AI/Deep Learning|Deep Learning]] models where two neural networks, a **generator** and a **discriminator**, are trained together in an adversarial game to generate new data that mimics a training distribution. [^wi1587] [^oyum99] [^d7omqa] [^r5bg7i] They apply whenever you want machines to create images, audio, video, or other complex data *from scratch* rather than just classify or predict, and have become central to modern generative AI in computer vision, entertainment, simulation, and data augmentation. [^wi1587] [^oyum99] [^8htaca] [^36eqti] GANs matter because they can “generate new, realistic data by learning from existing data,” enabling synthetic faces, artworks, voices, and environments that are difficult to distinguish from real-world data. [^oyum99] [^36eqti]
 
 ![Conceptual diagram of a GAN with a generator network transforming noise into fake images and a discriminator network comparing fake vs. real images in a feedback loop](https://media.geeksforgeeks.org/wp-content/uploads/20190625151115/gans_gfg1.jpg)
 
@@ -68,7 +70,7 @@ Common characteristics:
 
 ## Evolution
 
-- **2015–2016 – Deep convolutional GANs (DCGANs):** Researchers extended GANs to use convolutional architectures tailored to images, leading to “deep convolutional generative adversarial networks” (DCGANs) that significantly improved stability and image quality, and became a reference design for vision-based GANs. [^8htaca] [^r5bg7i]  
+- **2015–2016 – Deep convolutional GANs (DCGANs):** Researchers extended GANs to use convolutional architectures tailored to images, leading to “[[Deep Convolutional Generative Adversarial Networks]]” (DCGANs) that significantly improved stability and image quality, and became a reference design for vision-based GANs. [^8htaca] [^r5bg7i]  
 - **2017–2018 – Conditional and specialized GANs:** Work on conditional GANs allowed models to “tell your GAN what to generate,” such as specifying a dog breed or adjusting attributes like age in generated faces, greatly expanding control over outputs. [^8htaca] [^r5bg7i]  
 - **Late 2010s – High-fidelity and application-specific GANs:** Subsequent research produced GAN variants for tasks such as super-resolution, image-to-image translation, and realistic face synthesis, enabling applications like “incredibly realistic images” and synthetic media that sparked both enthusiasm and concern about deepfakes. [^8htaca] [^36eqti]  
 

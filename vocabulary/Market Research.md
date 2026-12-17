@@ -15,10 +15,10 @@ tags:
   - Data-Platforms
 ---
 
-[[Sources/MarketsandMarkets|MarketsandMarkets]]
+[[Sources/Data-Services/MarketsandMarkets|MarketsandMarkets]]
 [[Gartner]]
 [[Sources/Media/PitchBook|PitchBook]]
-[[Sources/Crunchbase|Crunchbase]]
+[[Sources/Data-Services/Crunchbase|Crunchbase]]
 [[Cambridge Associates]]
 
 # Defining and Describing Market Research

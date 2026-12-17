@@ -56,7 +56,7 @@ The boundary is fuzzy around hybrid systems and adjacent sodium-based chemistrie
 
 ## CAGR and TAM
 
-- **[[Sources/Future Market Insights]], “Sodium-Ion Batteries Market” (2025)** estimates the global sodium-ion battery market at **$2.5 billion in 2025**, growing to **$11.4 billion by 2035**, equivalent to a **16.4% CAGR**; its framing covers the broader sodium-ion battery market rather than stationary storage alone. [^y38cfc]
+- **[[Sources/Data-Services/Future Market Insights]], “Sodium-Ion Batteries Market” (2025)** estimates the global sodium-ion battery market at **$2.5 billion in 2025**, growing to **$11.4 billion by 2035**, equivalent to a **16.4% CAGR**; its framing covers the broader sodium-ion battery market rather than stationary storage alone. [^y38cfc]
 
 - **The Business Research Company, “Sodium-Ion Battery Global Market Opportunities and Strategies” (2026)** reports a **$930.9 million 2025 market**, a **15.4% CAGR from 2020 to 2025**, and a forecast of **$2.03 billion by 2030**, implying a **16.9% CAGR from 2025 to 2030**. [^dt1ukz]
 

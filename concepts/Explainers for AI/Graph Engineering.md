@@ -9,7 +9,7 @@ tags:
   - Graph-RAG
   - Graph-Engineering
 date_created: 2026-08-21
-date_modified: 2026-08-21
+date_modified: 2026-12-08
 for_clients:
   - Param
   - Laerdal
@@ -27,6 +27,8 @@ cf_last_run_model: Perplexity sonar-pro
 [[concepts/Explainers for AI/Knowledge Graphs|Knowledge Graphs]]
 [[concepts/Explainers for AI/Semantic AI|Semantic AI]]
 
+
+https://x.com/Av1dlive/status/2084685213473653041?a=u018AsbL-RyE1yxYyk0&s=20
 # Defining and Describing Graph Engineering
 
 ![Concept diagram showing an AI system with three overlaid graphs: a knowledge graph of entities, an execution graph of agent tasks, and an experiment graph of runs and results.](https://pbs.twimg.com/media/HOSot74bwAALkOY.jpg)

@@ -1,6 +1,6 @@
 ---
 site_uuid: f9a3d8fa-6342-4f46-9c21-bdd62201145b
-date_modified: 2026-10-04
+date_modified: 2026-12-08
 date_created: 2025-03-30
 tags:
   - AI-Toolkit
@@ -18,6 +18,7 @@ authors:
 ---
 https://youtu.be/4FPjAV3cS50?si=mh8sBhe2bVjDWZaO
 
+[[concepts/Explainers for AI/Low Rank Adaptation (LoRa)|Low Rank Adaptation (LoRa)]]
 
 > [!info] **Perplexity Query** (2025-07-23T09:54:18.236Z)
 > **Question:**
@@ -60,7 +61,7 @@ https://youtu.be/4FPjAV3cS50?si=mh8sBhe2bVjDWZaO
 
 # Fine-Tuning: Unlocking the Power of Pretrained Models
 
-Fine-tuning is a pivotal concept in modern artificial intelligence (AI) and deep learning, referring to the process of taking a previously trained model and adapting it to perform a specific, often specialized, task. [^hm5ltz] [^slq980] This technique has revolutionized how AI solutions are developed, allowing organizations to build advanced, customized models using fewer resources and less data than ever before. [^slq980]
+Fine-tuning is a pivotal concept in modern artificial intelligence (AI) and [[concepts/Explainers for AI/Deep Learning|Deep Learning]], referring to the process of taking a previously trained model and adapting it to perform a specific, often specialized, task. [^hm5ltz] [^slq980] This technique has revolutionized how AI solutions are developed, allowing organizations to build advanced, customized models using fewer resources and less data than ever before. [^slq980]
 
 
 
@@ -101,7 +102,7 @@ The primary benefits of fine-tuning include:
 
 - **Efficiency:** Models require less computational power and training time, as only specific parts are retrained. [^slq980]
 - **Data Savings:** The need for large, labeled datasets is dramatically reduced since the model’s foundational knowledge is reused. [^hm5ltz]
-- **Customization:** Models can be easily tailored for unique tasks or business needs without losing their general capabilities. [^hm5ltz]
+- **Customization:** [[Vocabulary/AI Models|AI Models]] can be easily tailored for unique tasks or business needs without losing their general capabilities. [^hm5ltz]
 
 As a result, fine-tuning is instrumental across a wide range of fields, from financial analysis and scientific research to creative industries and personalized digital assistants. [^x9j9r8] [^slq980]
 
@@ -167,25 +168,25 @@ Fine-tuning an open-source AI model—typically a large language model (LLM)—i
 
 ## Core Technologies & Frameworks for Fine-Tuning LLMs
 
-### 1. **Hugging Face Transformers**
+### 1. **[[Tooling/AI-Toolkit/Hugging Face|Hugging Face]] Transformers**
 - **Website:** huggingface.co/transformers
-- **Differentiators:** Industry-standard library supporting an extensive collection of pre-trained and community models (e.g., LLaMA, Mistral, Mixtral, GPT-2/3).
+- **Differentiators:** Industry-standard library supporting an extensive collection of pre-trained and community models (e.g., LLaMA, [[Tooling/AI-Toolkit/Model Producers/Mistral|Mistral]], Mixtral, GPT-2/3).
 - **Core Competencies:** Easy fine-tuning APIs; seamless integration with Hugging Face Hub datasets and models; large ecosystem and community support; strong documentation.
 - **Target Users:** Researchers, developers, enterprises prototyping or customizing NLP models.
 - **Why use it:** Most documented; broadest ecosystem; cutting-edge innovations appear first here. [^4cxmfm] [^d3afg9]
 
 ---
 
-### 2. **Axolotl**
+### 2. **[[Tooling/AI-Toolkit/AI Infrastructure/Axolotl AI|Axolotl AI]]**
 - **Website:** github.com/OpenAccess-AI-Collective/axolotl
 - **Differentiators:** Streamlined pipeline for fine-tuning LLMs with modern features (e.g., QLoRA, LoRA adapters, multi-GPU, DeepSpeed).
-- **Core Competencies:** Highly configurable YAML-driven workflows; support for parameter-efficient tuning; designed for scaling across GPUs.
+- **Core Competencies:** Highly configurable YAML-driven workflows; support for parameter-efficient tuning; designed for scaling across [[Vocabulary/Graphics Processing Units|GPUs]].
 - **Target Users:** Beginners (for ease-of-use) and advanced users (for distributed training).
 - **Why use it:** Recommended for beginners and for anyone looking to scale training beyond a single GPU. [^yf67h5]
 
 ---
 
-### 3. **Unsloth**
+### 3. **[[Tooling/AI-Toolkit/Unsloth|Unsloth]]**
 - **Website:** github.com/unslothai/unsloth
 - **Differentiators:** Focuses on *memory efficiency* and reducing VRAM requirements when fine-tuning large models.
 - **Core Competencies:** Patch existing Hugging Face models to significantly lower memory overhead; ideal for consumer-grade GPUs.
@@ -232,7 +233,7 @@ Fine-tuning an open-source AI model—typically a large language model (LLM)—i
 ### 8. **LiteLLM and VLLM**
 - **Websites:** github.com/BerriAI/litellm, github.com/vllm-project/vllm
 - **Differentiators:** For *inference* and *serving*; not for fine-tuning itself, but essential for deploying/benchmarking custom models post-tuning.
-- **Core Competencies:** LiteLLM offers OpenAI-style inference endpoints for custom/finetuned models; VLLM shines with throughput and efficient GPU utilization.
+- **Core Competencies:** [[Tooling/AI-Toolkit/AI Interfaces/AI Workspaces/LiteLLM|LiteLLM]] offers OpenAI-style inference endpoints for custom/finetuned models; VLLM shines with throughput and efficient GPU utilization.
 - **Target Users:** Teams and individuals deploying private LLM endpoints.
 - **Why use them:** If you need robust, scalable endpoints for inference on fine-tuned models. [^4cxmfm]
 
@@ -241,7 +242,7 @@ Fine-tuning an open-source AI model—typically a large language model (LLM)—i
 ## Supporting Tools, Web Apps, and Ecosystem Services
 
 - **Weights & Biases** (wandb.ai): Experiment tracking, hyperparameter sweeps, logging. [^4cxmfm]
-- **Comet ML** (comet.ml): Advanced experiment management and collaboration.
+- **[[Tooling/AI-Toolkit/Comet ML]]** (comet.ml): Advanced experiment management and collaboration.
 - **SkyPilot** (skypilot.run): Cloud-native orchestration and cost-optimal multi-cloud training for LLMs. [^4cxmfm]
 - **OpenLLM** (github.com/bentoml/OpenLLM): For production model deployment using open models.
 - **Google Colab and Kaggle Kernels:** Entry-level cloud GPU environments, especially for hobbyists and learners.

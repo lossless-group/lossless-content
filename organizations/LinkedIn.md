@@ -1,1 +1,1 @@
-Founded by [[Reed Hoffman]]. 
+Founded by [[Sources/People/Influencers/Reid Hoffman]]. 

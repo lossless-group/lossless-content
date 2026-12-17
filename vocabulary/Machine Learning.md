@@ -1,10 +1,12 @@
 ---
-date_modified: 2025-11-23
+date_modified: 2026-12-08
 site_uuid: 595dfa81-2379-4f74-ac77-376a3982a100
 date_created: 2025-04-06
-aliases: [ML]
+aliases:
+  - ML
+  - machine-learning
 publish: true
-title: "Machine Learning"
+title: Machine Learning
 slug: machine-learning
 at_semantic_version: 0.0.0.1
 ---

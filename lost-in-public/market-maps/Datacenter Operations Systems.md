@@ -159,7 +159,7 @@ Notes on the hot segments:
 | Hammerhead AI                    | Power orchestration         | Seed, $10M                             | RL controllers, "ORCA"                             |
 | Virtana                          | AI factory observability    | Late-stage private                     | Dell, HPE, Nutanix, AWS integrations in 2026       |
 | MCIM (ex-Fulcrum Collaborations) | Critical-facility CMMS      | Private; rebranded Jan 2026            | Claims 1M+ assets, 7 GW managed                    |
-| [[Claros]]                       | Power electronics           | Seed, $30M                             | Hardware, not software; ecosystem signal           |
+| [[content-areas/AI-Factories-Datacenters/Organizations/Claros]]                       | Power electronics           | Seed, $30M                             | Hardware, not software; ecosystem signal           |
 | Fortiv                           | Business continuity         | Early                                  | Adjacent buyer (resilience), not a facilities tool |
 
 ### 6c. Partner candidates

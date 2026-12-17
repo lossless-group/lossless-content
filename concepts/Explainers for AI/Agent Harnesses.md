@@ -6,7 +6,7 @@ tags:
   - State-of-the-Art
   - Explainers
 date_created: 2026-06-19
-date_modified: 2026-12-02
+date_modified: 2026-12-07
 cf_last_run: 2026-06-22T23:30:34.384Z
 cf_last_run_model: Perplexity sonar-pro
 for_clients:
@@ -20,6 +20,7 @@ title: Agent Harnesses
 slug: agent-harnesses
 at_semantic_version: 0.0.1.1
 ---
+https://youtu.be/qGDtyR4ZSKE?si=vq600y_-RRIeCaqO
 
 https://youtu.be/SyTfzEgzjHs?is=QSINCuj65HnuH6OB
 

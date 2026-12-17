@@ -62,7 +62,7 @@ Because Crunchbase is a **website / data platform**, its “catalog” is best u
 # Adjacent Sources
 
 - [[sources/PitchBook]] — Another major private-company and deal database, often used alongside or as a check against Crunchbase for venture and PE data.
-- [[sources/CB Insights]] — Research and data platform focused on startup, venture, and corporate innovation trends, frequently compared with Crunchbase in terms of coverage and depth.
+- [[Sources/Data-Services/CB Insights]] — Research and data platform focused on startup, venture, and corporate innovation trends, frequently compared with Crunchbase in terms of coverage and depth.
 - [[sources/TechCrunch]] — The tech media outlet that originally created Crunchbase; useful for qualitative context on many of the companies listed.
 - [[concepts/Innovation Ecosystem Mapping]] — Methodologies for mapping startups, incumbents, and investors in a domain, often using Crunchbase as a data backbone.
 - [[concepts/Lead Scoring and Firmographics]] — Use cases where Crunchbase’s company attributes feed B2B lead scoring and outbound targeting.

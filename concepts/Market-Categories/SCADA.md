@@ -57,7 +57,7 @@ The boundary is disputed at the edges: some vendors and analysts include energy-
 
 ## CAGR and TAM
 
-- **[[Sources/MarketsandMarkets|MarketsandMarkets]], “SCADA Market Growth, Key Trends & Future Outlook 2032” (2026)** estimates the global SCADA market at USD 12.89 billion in 2025 and USD 20.05 billion by 2030, implying a 9.2% CAGR for 2025–2030. [^v28fo0]
+- **[[Sources/Data-Services/MarketsandMarkets|MarketsandMarkets]], “SCADA Market Growth, Key Trends & Future Outlook 2032” (2026)** estimates the global SCADA market at USD 12.89 billion in 2025 and USD 20.05 billion by 2030, implying a 9.2% CAGR for 2025–2030. [^v28fo0]
 
 - **[[Fortune Business Insights]], “SCADA Market Size, Share | Industry Report [2026–2034]” (2026)** estimates USD 12.90 billion in 2025, USD 13.87 billion in 2026, and USD 26.59 billion by 2034, implying an 8.5% CAGR; it identifies North America as the largest regional market with a 35.97% share in 2025. [^5v8mb2]
 

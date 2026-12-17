@@ -8,7 +8,7 @@ authors:
   - Matt Pocock
 og_last_fetch: 2026-11-15T23:49:57.266Z
 date_created: 2026-11-15
-date_modified: 2026-11-16
+date_modified: 2026-12-08
 site_uuid: 8b997d02-67e5-48b8-8880-12dd9510c30c
 publish: true
 title: AI Hero
@@ -18,3 +18,5 @@ maintained_by: "[[Sources/People/Influencers/Matt Pocock|Matt Pocock]]"
 github_profile_url: https://github.com/ai-hero-dev
 ---
 [[Sources/People/Influencers/Matt Pocock|Matt Pocock]]
+
+https://youtube.com/shorts/H-JHumbpORI?is=LurVJXtK6jPXyEla

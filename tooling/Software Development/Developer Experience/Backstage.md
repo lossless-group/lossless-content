@@ -26,7 +26,7 @@ cf_last_run_retrieval: 2026-12-04T03:43:40.086Z
 ---
 [[concepts/Platform Engineering|Platform Engineering]]
 [[Vocabulary/Developer Tools|Developer Tools]]
-[[Developer Portals]]
+[[concepts/Explainers for Tooling/Developer Portals]]
 
 ## Value Proposition & Features
 

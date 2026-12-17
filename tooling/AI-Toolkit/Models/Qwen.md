@@ -3,7 +3,7 @@ site_uuid: af0ad643-4a71-4862-8bff-fc4b6b46dd25
 github_repo_url: https://github.com/QwenLM
 parent_org: "[[organizations/Alibaba]]"
 huggingface_url: https://huggingface.co/Qwen
-date_modified: 2026-06-19
+date_modified: 2026-12-09
 date_created: 2025-03-31
 tags:
   - AI-Toolkit
@@ -13,6 +13,8 @@ product_of: "[[Tooling/AI-Toolkit/Model Producers/Cerbras|Cerbras]]"
 cf_last_run: 2026-06-19T18:04:27.930Z
 cf_last_run_model: Perplexity sonar-pro
 ---
+
+https://youtu.be/9cAkSBXcPUk?is=1_e4h2zBjdRAbqM0
 
 https://youtu.be/-_aurwwYeSc?si=fd7zk5AWompT5fhk
 

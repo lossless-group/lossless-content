@@ -27,7 +27,7 @@ cf_last_run_retrieval: 2026-12-05T01:29:22.839Z
 ---
 
 
-[[DevRev]]
+[[Tooling/Software Development/Developer Experience/DevTools/DevRev]]
 
 [[concepts/AI-Powered Prospecting|AI-Powered Prospecting]]
 [[concepts/Account-Based Marketing|Account-Based Marketing]]
@@ -38,7 +38,7 @@ cf_last_run_retrieval: 2026-12-05T01:29:22.839Z
 
 ## Value Proposition & Features
 
-Computer, by [[DevRev]], is an AI-powered customer-data and workflow solution designed to give teams continuous context from live pipeline, deal, and customer-history data. Its stated goal is “less searching, more selling” through native shared memory and context-rich assistance. [^E1]
+Computer, by [[Tooling/Software Development/Developer Experience/DevTools/DevRev]], is an AI-powered customer-data and workflow solution designed to give teams continuous context from live pipeline, deal, and customer-history data. Its stated goal is “less searching, more selling” through native shared memory and context-rich assistance. [^E1]
 
 - Native shared memory for persistent organizational context. [^E1]
 - Customer-data and history management. [^E1]

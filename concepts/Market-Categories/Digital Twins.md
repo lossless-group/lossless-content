@@ -220,7 +220,7 @@ The available search results do not provide reliable round-by-round financial da
 
 - **[Digital Twin Market Growth Driven by Siemens, Microsoft, NVIDIA ...](https://www.marketsandmarkets.com/ResearchInsight/digital-twin-companies.asp)** — MarketsandMarkets — identifies the principal incumbent platforms and emphasizes AI, industrial IoT, cloud, and simulation as the category’s growth vectors.[9]
 
-- **[Digital Twin Industry worth $149.81 billion in 2030](https://www.marketsandmarkets.com/PressReleases/digital-twin.asp)** — [[Sources/MarketsandMarkets|MarketsandMarkets]] — summarizes the market’s application and industry segmentation and repeats the 47.9% forecast CAGR.[5]
+- **[Digital Twin Industry worth $149.81 billion in 2030](https://www.marketsandmarkets.com/PressReleases/digital-twin.asp)** — [[Sources/Data-Services/MarketsandMarkets|MarketsandMarkets]] — summarizes the market’s application and industry segmentation and repeats the 47.9% forecast CAGR.[5]
 
 - **[Digital Twin Market Investment Trends](https://www.marketsandmarkets.com/blog/SE/digital-twin-market-investment-trends)** — MarketsandMarkets — frames the category’s investment outlook around the same 2025–2030 growth trajectory.[7]
 

@@ -42,7 +42,7 @@ date_modified: 2026-12-03
 
 [03:37] And then Scarlet, you gave the Carter overview, but what about your specific role at Carta? >> Yeah, sure. So, um I lead product marketing for C for Carter's investor products, um which includes Carter's plugins for Claude. Uh I've been at Carter for four years. I'm based in New York, but today I'm joining from San Francisco, which is where our headquarters are. Fantastic.
 
-[04:00] And I'm John Ganon, founder and CEO of [[Sources/Venture5]]. I'll be facilitating the conversation. Uh although I think most of the conversation will come between our panelists, which is uh which I'm super excited about. One more thing that I should mention is uh we will probably flash a couple of of demos during this. So uh you know, sort of stay tuned. Yo is going to sort of peel back what he's built.
+[04:00] And I'm John Ganon, founder and CEO of [[Sources/Media/Venture5]]. I'll be facilitating the conversation. Uh although I think most of the conversation will come between our panelists, which is uh which I'm super excited about. One more thing that I should mention is uh we will probably flash a couple of of demos during this. So uh you know, sort of stay tuned. Yo is going to sort of peel back what he's built.
 
 [04:23] Scarlet was just showing us in the green room a little bit of of the Carta AI stuff which was was really cool. And uh I have uh something that I ginned up and clawed uh this morning that shows a little bit about the inside of our workflows with Inventure 5. So uh yeah, why don't we start Yohi? Uh you know, you're you're sort of on the bleeding edge of this stuff.
 
