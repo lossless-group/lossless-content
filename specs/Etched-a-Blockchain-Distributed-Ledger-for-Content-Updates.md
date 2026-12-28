@@ -2,16 +2,17 @@
 title: "Etched: a Blockchain Distributed Ledger for Content Updates"
 lede: A shared ledger that records who wrote and updated which content, and how much it has mattered since, so creators earn ongoing income and AI labs can commission and pay for the content they need.
 date_authored_initial_draft: 2026-11-23
-date_authored_current_draft: 2026-11-23
+date_authored_current_draft: 2026-12-28
 date_authored_final_draft:
 date_first_published:
 date_last_updated:
 at_semantic_version: 0.0.0.1
 augmented_with:
   - Claude Code on Claude Opus 5.5
+  - Claude Code on Claude Opus 5.6
 category: Open-Specification
 date_created: 2026-11-23
-date_modified: 2026-11-24
+date_modified: 2026-12-28
 status: Stub
 publish: true
 site_uuid: 43b2d4f8-bb8c-4df6-9212-0e2787e03c4c
@@ -97,6 +98,16 @@ It may turn out a blockchain isn't needed. But dividend payments to many small c
 | **[[Avalanche Blockchain]]** | Lets a project run its own chain with its own rules and fees, while still connected to the wider network. Useful if Etched needs custom rules for contributions and payouts.                      |
 
 Questions for each: what a payout to thousands of contributors costs, how creators without a wallet get paid, and how a lab pays in ordinary money.
+
+**For the dates alone, look at [[projects/Emergent-Innovation/Standards/Open Timestamps|OpenTimestamps]].** It isn't a platform like the three above: it can't hold balances or pay anyone. It's a free, open standard that proves a file or a signed Git commit existed by a certain date, by recording a fingerprint in the Bitcoin blockchain. Many fingerprints share one transaction, which is how it stays free and could suit small, frequent updates.
+
+If it works for us, Etched wouldn't need its own chain just to prove when each version existed. That would leave the ledger with shares, citations and payments. It has three limits:
+
+- It doesn't prove who wrote something. That would come from signed commits.
+- It doesn't prove who had an idea first, only that this version existed by that date.
+- A proof takes a few hours to be final, and has to be kept with the exact version it covers.
+
+A cheap first test is to timestamp a handful of signed commits to one article, then have someone else check them.
 
 ## Open questions
 
